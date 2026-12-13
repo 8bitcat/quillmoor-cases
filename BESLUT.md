@@ -22,3 +22,7 @@
 - **Kategori:** Spel → Pussel, Casual. Ålder 4+.
 - **Ljudet:** AI-ljudet står på plats 19 i grafikkortskön (flera timmar). Bygge 1 går till TestFlight med spelets inbyggda toner. Inskicket till App Review väntar tills AI-ljudet är inne (grundregel 3), och då görs ett nytt bygge.
 - **GitHub:** repot 8bitcat/quillmoor-cases är publikt (krävs för GitHub Pages: integritetssidan och självuppdateringen), som School Tycoon.
+
+## 13 dec, sent
+- Kartan: ytan under kartan visar nästa olösta fall per stadsdel (ett tryck öppnar fallet; låst stadsdel öppnar köprutan).
+- Avbockat mot APPLE-FEL.md inför inskicket: A (inskickskoll 0 fel på bygge 1, körs igen på bygge 2), B (inga andra plattformars enheter eller varumärken, start utan nät provad med `tools/utan-nat.mjs`: 0,5 s och fall 1 går att öppna, ingen ATT, ingen inloggning, skärmbilder från riktigt spel, köpen i samma inskick), C (Kina av, 174 länder, testare ACCOUNT_HOLDER). Kvar: AI-ljudet (grundregel 3) och bygge 2.
