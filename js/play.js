@@ -131,6 +131,7 @@ function drawSceneTab(c, x, y, w, h) {
 }
 
 // ---------- förhör ----------
+let asking = null; // 'vem:ledtråd' medan frågan ställs
 function showClue(s, id) {
   const st = cur(), list = (st.shown[s.who] ||= []);
   if (list.includes(id)) { react(s, id); return; }
@@ -141,7 +142,9 @@ function react(s, id) {
   const cl = cs.clues[id], r = s.react?.[id], f = fits(cs, id, s.who);
   const nervous = s.who === cs.culprit && f === 1;
   music('forhor');
+  asking = s.who + ':' + id;
   talk([['you', L(['What do you say about this? {0}.', 'Vad säger du om det här? {0}.'], L(cl.name))], [s.who, r || s.shrug, r ? (nervous ? 'nervous' : f === 0 ? 'happy' : 'neutral') : 'neutral']], () => {
+    asking = null;
     music('utredning');
     if (r && cl.trait && learn(s.who, cl.trait)) { play('sida'); say1(L(['Noted: {0} – {1}: {2}', 'Antecknat: {0} – {1}: {2}'], firstName(s.who), L(TRAIT_NAME[cl.trait]).toLowerCase(), L(TRAIT_VAL[CAST[s.who][cl.trait]]))); }
   });
@@ -200,7 +203,8 @@ function drawSuspectsTab(c, x, y, w, h) {
   });
   // svaren hittills: det den misstänkte har sagt om ledtrådarna
   ty += 34;
-  const said = st.shown[s.who] || [];
+  // svaret skrivs upp först när samtalet är slut, annars står det där innan den misstänkte har sagt det
+  const said = (st.shown[s.who] || []).filter((id) => !(talking() && asking === s.who + ':' + id));
   if (said.length && ty + 30 < y + bh) {
     rect(c, ix, ty, iw, 1, PAL.parch2); ty += 5;
     text(c, L(['Answers', 'Svar']), ix, ty, { color: PAL.red3 }); ty += LINE + 2;

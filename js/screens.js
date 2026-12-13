@@ -123,6 +123,20 @@ export function drawMap(c) {
   }
   const py = y0 + sh + 2;
   if (py < V.H - V.bot - 20) para(c, L(['Tap a district to open its case file.', 'Tryck på en stadsdel för att öppna dess fallmapp.']), x + 10, py + 6, w - 20, { color: PAL.fog2, align: 'c' });
+  // nästa fall i varje öppen stadsdel, direkt under kartan
+  let ny = py + 24;
+  for (const id of ['lantern', 'harbor']) {
+    if (ny + 40 > V.H - V.bot - 4) break;
+    const d = DISTRICTS[id], locked = d.product && !owns(d.product), nxt = nextIn(id), n = doneIn(id), tot = CASES[id].length;
+    if (!tot) continue;
+    panel(c, x + 4, ny, w - 8, 36, locked ? 'dark' : 'parch');
+    const tc = locked ? PAL.parch0 : PAL.night1;
+    if (locked) icon(c, 'lock', x + 12, ny + 10); else if (nxt) item(c, nxt.lost || 'letter', x + 8, ny + 6); else icon(c, 'check', x + 12, ny + 10);
+    text(c, `${L(d.name)}  ${n}/${tot}`, x + 38, ny + 6, { color: locked ? PAL.gold1 : PAL.red3 });
+    text(c, locked ? L(['Ten cases by the quay', 'Tio fall vid kajen']) : nxt ? L(['Next: {0}', 'Nästa: {0}'], L(nxt.title)) : L(['Every case solved', 'Alla fall lösta']), x + 38, ny + 18, { color: tc });
+    hit(x + 4, ny, w - 8, 36, () => { if (locked || !nxt) G.show('district', id); else openCase(nxt); });
+    ny += 40;
+  }
 }
 
 // ---------- kontoret ----------
