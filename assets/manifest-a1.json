@@ -1,0 +1,1141 @@
+{
+ "scenes": {
+  "inn": {
+   "file": "scenes/inn.png",
+   "w": 264,
+   "h": 136,
+   "outdoor": false,
+   "spots": [
+    {
+     "id": "s1",
+     "x": 41,
+     "y": 127,
+     "on": "floor"
+    },
+    {
+     "id": "s2",
+     "x": 94,
+     "y": 131,
+     "on": "floor"
+    },
+    {
+     "id": "s3",
+     "x": 146,
+     "y": 132,
+     "on": "floor"
+    },
+    {
+     "id": "s4",
+     "x": 214,
+     "y": 129,
+     "on": "floor"
+    },
+    {
+     "id": "s5",
+     "x": 98,
+     "y": 82,
+     "on": "table"
+    },
+    {
+     "id": "s6",
+     "x": 227,
+     "y": 74,
+     "on": "table"
+    },
+    {
+     "id": "s7",
+     "x": 145,
+     "y": 47,
+     "on": "wall"
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "door",
+     "x": 26,
+     "y": 33,
+     "w": 30,
+     "h": 65
+    },
+    {
+     "id": "window",
+     "x": 66,
+     "y": 14,
+     "w": 41,
+     "h": 40
+    },
+    {
+     "id": "fireplace",
+     "x": 116,
+     "y": 50,
+     "w": 58,
+     "h": 52
+    },
+    {
+     "id": "barrel",
+     "x": 177,
+     "y": 82,
+     "w": 18,
+     "h": 26
+    },
+    {
+     "id": "counter",
+     "x": 196,
+     "y": 72,
+     "w": 68,
+     "h": 33
+    }
+   ],
+   "lights": [
+    {
+     "x": 145,
+     "y": 84,
+     "r": 40,
+     "c": "#f2b134"
+    },
+    {
+     "x": 70,
+     "y": 68,
+     "r": 16,
+     "c": "#ffd98a"
+    },
+    {
+     "x": 187,
+     "y": 20,
+     "r": 20,
+     "c": "#f2b134"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/inn_fire.png",
+     "x": 128,
+     "y": 58,
+     "fw": 36,
+     "fh": 40,
+     "n": 8,
+     "fps": 9
+    },
+    {
+     "file": "scenes/inn_candle.png",
+     "x": 66,
+     "y": 62,
+     "fw": 9,
+     "fh": 10,
+     "n": 4,
+     "fps": 6
+    },
+    {
+     "file": "scenes/inn_lantern.png",
+     "x": 182,
+     "y": 10,
+     "fw": 11,
+     "fh": 18,
+     "n": 2,
+     "fps": 3
+    }
+   ]
+  },
+  "clockshop": {
+   "file": "scenes/clockshop.png",
+   "w": 264,
+   "h": 136,
+   "outdoor": false,
+   "spots": [
+    {
+     "id": "s1",
+     "x": 38,
+     "y": 129,
+     "on": "floor"
+    },
+    {
+     "id": "s2",
+     "x": 82,
+     "y": 127,
+     "on": "floor"
+    },
+    {
+     "id": "s3",
+     "x": 128,
+     "y": 132,
+     "on": "floor"
+    },
+    {
+     "id": "s4",
+     "x": 224,
+     "y": 130,
+     "on": "floor"
+    },
+    {
+     "id": "s5",
+     "x": 135,
+     "y": 80,
+     "on": "table"
+    },
+    {
+     "id": "s6",
+     "x": 226,
+     "y": 76,
+     "on": "table"
+    },
+    {
+     "id": "s7",
+     "x": 38,
+     "y": 36,
+     "on": "wall"
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "door",
+     "x": 25,
+     "y": 36,
+     "w": 27,
+     "h": 62
+    },
+    {
+     "id": "window",
+     "x": 55,
+     "y": 26,
+     "w": 50,
+     "h": 60
+    },
+    {
+     "id": "clock",
+     "x": 182,
+     "y": 18,
+     "w": 23,
+     "h": 85
+    },
+    {
+     "id": "desk",
+     "x": 106,
+     "y": 58,
+     "w": 73,
+     "h": 48
+    },
+    {
+     "id": "counter",
+     "x": 206,
+     "y": 74,
+     "w": 58,
+     "h": 31
+    }
+   ],
+   "lights": [
+    {
+     "x": 115,
+     "y": 67,
+     "r": 24,
+     "c": "#ffd98a"
+    },
+    {
+     "x": 236,
+     "y": 21,
+     "r": 26,
+     "c": "#f2b134"
+    },
+    {
+     "x": 68,
+     "y": 48,
+     "r": 12,
+     "c": "#f2b134"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/clockshop_pendulum.png",
+     "x": 188,
+     "y": 52,
+     "fw": 11,
+     "fh": 30,
+     "n": 8,
+     "fps": 8
+    },
+    {
+     "file": "scenes/clockshop_cuckoo.png",
+     "x": 109,
+     "y": 33,
+     "fw": 9,
+     "fh": 13,
+     "n": 4,
+     "fps": 6
+    },
+    {
+     "file": "scenes/clockshop_school.png",
+     "x": 162,
+     "y": 30,
+     "fw": 7,
+     "fh": 10,
+     "n": 6,
+     "fps": 7
+    },
+    {
+     "file": "scenes/clockshop_lamp.png",
+     "x": 113,
+     "y": 59,
+     "fw": 5,
+     "fh": 12,
+     "n": 4,
+     "fps": 5
+    },
+    {
+     "file": "scenes/clockshop_movement.png",
+     "x": 165,
+     "y": 68,
+     "fw": 13,
+     "fh": 10,
+     "n": 4,
+     "fps": 6
+    },
+    {
+     "file": "scenes/clockshop_dome.png",
+     "x": 248,
+     "y": 68,
+     "fw": 9,
+     "fh": 4,
+     "n": 4,
+     "fps": 4
+    }
+   ]
+  },
+  "bakery": {
+   "file": "scenes/bakery.png",
+   "w": 264,
+   "h": 136,
+   "outdoor": false,
+   "spots": [
+    {
+     "id": "s1",
+     "x": 54,
+     "y": 128,
+     "on": "floor"
+    },
+    {
+     "id": "s2",
+     "x": 100,
+     "y": 132,
+     "on": "floor"
+    },
+    {
+     "id": "s3",
+     "x": 142,
+     "y": 131,
+     "on": "floor"
+    },
+    {
+     "id": "s4",
+     "x": 196,
+     "y": 130,
+     "on": "floor"
+    },
+    {
+     "id": "s5",
+     "x": 139,
+     "y": 80,
+     "on": "table"
+    },
+    {
+     "id": "s6",
+     "x": 187,
+     "y": 77,
+     "on": "table"
+    },
+    {
+     "id": "s7",
+     "x": 228,
+     "y": 36,
+     "on": "wall"
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "oven",
+     "x": 24,
+     "y": 26,
+     "w": 62,
+     "h": 72
+    },
+    {
+     "id": "window",
+     "x": 108,
+     "y": 14,
+     "w": 41,
+     "h": 41
+    },
+    {
+     "id": "table",
+     "x": 105,
+     "y": 72,
+     "w": 48,
+     "h": 35
+    },
+    {
+     "id": "counter",
+     "x": 158,
+     "y": 58,
+     "w": 61,
+     "h": 47
+    },
+    {
+     "id": "door",
+     "x": 223,
+     "y": 36,
+     "w": 27,
+     "h": 62
+    }
+   ],
+   "lights": [
+    {
+     "x": 54,
+     "y": 68,
+     "r": 34,
+     "c": "#f2b134"
+    },
+    {
+     "x": 157,
+     "y": 19,
+     "r": 20,
+     "c": "#ffd98a"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/bakery_oven.png",
+     "x": 40,
+     "y": 54,
+     "fw": 29,
+     "fh": 25,
+     "n": 8,
+     "fps": 8
+    },
+    {
+     "file": "scenes/bakery_steam.png",
+     "x": 119,
+     "y": 33,
+     "fw": 15,
+     "fh": 15,
+     "n": 8,
+     "fps": 6
+    },
+    {
+     "file": "scenes/bakery_lamp.png",
+     "x": 152,
+     "y": 9,
+     "fw": 11,
+     "fh": 18,
+     "n": 2,
+     "fps": 3
+    }
+   ]
+  },
+  "library": {
+   "file": "scenes/library.png",
+   "w": 264,
+   "h": 136,
+   "outdoor": false,
+   "spots": [
+    {
+     "id": "s1",
+     "x": 38,
+     "y": 129,
+     "on": "floor"
+    },
+    {
+     "id": "s2",
+     "x": 68,
+     "y": 132,
+     "on": "floor"
+    },
+    {
+     "id": "s3",
+     "x": 124,
+     "y": 131,
+     "on": "floor"
+    },
+    {
+     "id": "s4",
+     "x": 228,
+     "y": 130,
+     "on": "floor"
+    },
+    {
+     "id": "s5",
+     "x": 121,
+     "y": 87,
+     "on": "table"
+    },
+    {
+     "id": "s6",
+     "x": 177,
+     "y": 79,
+     "on": "table"
+    },
+    {
+     "id": "s7",
+     "x": 160,
+     "y": 52,
+     "on": "wall"
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "door",
+     "x": 24,
+     "y": 35,
+     "w": 27,
+     "h": 63
+    },
+    {
+     "id": "shelf",
+     "x": 52,
+     "y": 9,
+     "w": 48,
+     "h": 90
+    },
+    {
+     "id": "ladder",
+     "x": 70,
+     "y": 20,
+     "w": 19,
+     "h": 87
+    },
+    {
+     "id": "window",
+     "x": 102,
+     "y": 8,
+     "w": 38,
+     "h": 56
+    },
+    {
+     "id": "globe",
+     "x": 192,
+     "y": 64,
+     "w": 20,
+     "h": 43
+    }
+   ],
+   "lights": [
+    {
+     "x": 147,
+     "y": 69,
+     "r": 24,
+     "c": "#ffd98a"
+    },
+    {
+     "x": 181,
+     "y": 16,
+     "r": 22,
+     "c": "#f2b134"
+    },
+    {
+     "x": 37,
+     "y": 21,
+     "r": 14,
+     "c": "#ffd98a"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/library_globe.png",
+     "x": 192,
+     "y": 65,
+     "fw": 20,
+     "fh": 21,
+     "n": 8,
+     "fps": 4
+    },
+    {
+     "file": "scenes/library_cloud.png",
+     "x": 106,
+     "y": 32,
+     "fw": 30,
+     "fh": 6,
+     "n": 8,
+     "fps": 2
+    },
+    {
+     "file": "scenes/library_lamp.png",
+     "x": 143,
+     "y": 67,
+     "fw": 9,
+     "fh": 3,
+     "n": 4,
+     "fps": 4
+    },
+    {
+     "file": "scenes/library_moth.png",
+     "x": 168,
+     "y": 9,
+     "fw": 27,
+     "fh": 10,
+     "n": 8,
+     "fps": 7
+    },
+    {
+     "file": "scenes/library_sconce.png",
+     "x": 36,
+     "y": 18,
+     "fw": 3,
+     "fh": 6,
+     "n": 4,
+     "fps": 6
+    }
+   ]
+  },
+  "townhall": {
+   "file": "scenes/townhall.png",
+   "w": 264,
+   "h": 136,
+   "outdoor": false,
+   "spots": [
+    {
+     "id": "s1",
+     "x": 38,
+     "y": 129,
+     "on": "floor"
+    },
+    {
+     "id": "s2",
+     "x": 66,
+     "y": 126,
+     "on": "floor"
+    },
+    {
+     "id": "s3",
+     "x": 136,
+     "y": 132,
+     "on": "floor"
+    },
+    {
+     "id": "s4",
+     "x": 216,
+     "y": 130,
+     "on": "floor"
+    },
+    {
+     "id": "s5",
+     "x": 136,
+     "y": 79,
+     "on": "table"
+    },
+    {
+     "id": "s6",
+     "x": 212,
+     "y": 76,
+     "on": "table"
+    },
+    {
+     "id": "s7",
+     "x": 78,
+     "y": 68,
+     "on": "wall"
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "door",
+     "x": 24,
+     "y": 28,
+     "w": 29,
+     "h": 70
+    },
+    {
+     "id": "window",
+     "x": 97,
+     "y": 8,
+     "w": 71,
+     "h": 50
+    },
+    {
+     "id": "curtain",
+     "x": 153,
+     "y": 10,
+     "w": 15,
+     "h": 40
+    },
+    {
+     "id": "desk",
+     "x": 92,
+     "y": 78,
+     "w": 90,
+     "h": 27
+    },
+    {
+     "id": "portrait",
+     "x": 188,
+     "y": 14,
+     "w": 25,
+     "h": 33
+    }
+   ],
+   "lights": [
+    {
+     "x": 103,
+     "y": 67,
+     "r": 24,
+     "c": "#ffd98a"
+    },
+    {
+     "x": 179,
+     "y": 24,
+     "r": 20,
+     "c": "#f2b134"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/townhall_fish.png",
+     "x": 228,
+     "y": 67,
+     "fw": 9,
+     "fh": 6,
+     "n": 8,
+     "fps": 4
+    },
+    {
+     "file": "scenes/townhall_lamp.png",
+     "x": 101,
+     "y": 61,
+     "fw": 5,
+     "fh": 10,
+     "n": 4,
+     "fps": 5
+    },
+    {
+     "file": "scenes/townhall_sconce.png",
+     "x": 175,
+     "y": 20,
+     "fw": 9,
+     "fh": 6,
+     "n": 4,
+     "fps": 6
+    },
+    {
+     "file": "scenes/townhall_tower.png",
+     "x": 135,
+     "y": 22,
+     "fw": 9,
+     "fh": 9,
+     "n": 12,
+     "fps": 1
+    }
+   ]
+  },
+  "lighthouse": {
+   "file": "scenes/lighthouse.png",
+   "w": 264,
+   "h": 136,
+   "outdoor": false,
+   "spots": [
+    {
+     "id": "s1",
+     "x": 38,
+     "y": 128,
+     "on": "floor"
+    },
+    {
+     "id": "s2",
+     "x": 68,
+     "y": 132,
+     "on": "floor"
+    },
+    {
+     "id": "s3",
+     "x": 132,
+     "y": 132,
+     "on": "floor"
+    },
+    {
+     "id": "s4",
+     "x": 186,
+     "y": 131,
+     "on": "floor"
+    },
+    {
+     "id": "s5",
+     "x": 95,
+     "y": 88,
+     "on": "table"
+    },
+    {
+     "id": "s6",
+     "x": 193,
+     "y": 81,
+     "on": "table"
+    },
+    {
+     "id": "s7",
+     "x": 228,
+     "y": 58,
+     "on": "wall"
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "door",
+     "x": 25,
+     "y": 39,
+     "w": 25,
+     "h": 60
+    },
+    {
+     "id": "window",
+     "x": 59,
+     "y": 21,
+     "w": 23,
+     "h": 23
+    },
+    {
+     "id": "lens",
+     "x": 106,
+     "y": 10,
+     "w": 53,
+     "h": 93
+    },
+    {
+     "id": "telescope",
+     "x": 52,
+     "y": 57,
+     "w": 30,
+     "h": 48
+    },
+    {
+     "id": "stairs",
+     "x": 208,
+     "y": 72,
+     "w": 54,
+     "h": 44
+    }
+   ],
+   "lights": [
+    {
+     "x": 132,
+     "y": 50,
+     "r": 46,
+     "c": "#ffd98a"
+    },
+    {
+     "x": 250,
+     "y": 35,
+     "r": 16,
+     "c": "#f2b134"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/lighthouse_lens.png",
+     "x": 111,
+     "y": 20,
+     "fw": 43,
+     "fh": 65,
+     "n": 8,
+     "fps": 6
+    },
+    {
+     "file": "scenes/lighthouse_sea.png",
+     "x": 180,
+     "y": 32,
+     "fw": 9,
+     "fh": 8,
+     "n": 6,
+     "fps": 4
+    },
+    {
+     "file": "scenes/lighthouse_ship.png",
+     "x": 63,
+     "y": 28,
+     "fw": 14,
+     "fh": 9,
+     "n": 8,
+     "fps": 1
+    },
+    {
+     "file": "scenes/lighthouse_lantern.png",
+     "x": 245,
+     "y": 26,
+     "fw": 11,
+     "fh": 17,
+     "n": 2,
+     "fps": 3
+    }
+   ]
+  },
+  "warehouse": {
+   "file": "scenes/warehouse.png",
+   "w": 264,
+   "h": 136,
+   "outdoor": false,
+   "spots": [
+    {
+     "id": "s1",
+     "x": 44,
+     "y": 131,
+     "on": "floor"
+    },
+    {
+     "id": "s2",
+     "x": 128,
+     "y": 131,
+     "on": "floor"
+    },
+    {
+     "id": "s3",
+     "x": 172,
+     "y": 129,
+     "on": "floor"
+    },
+    {
+     "id": "s4",
+     "x": 222,
+     "y": 131,
+     "on": "floor"
+    },
+    {
+     "id": "s5",
+     "x": 73,
+     "y": 80,
+     "on": "table"
+    },
+    {
+     "id": "s6",
+     "x": 127,
+     "y": 85,
+     "on": "table"
+    },
+    {
+     "id": "s7",
+     "x": 40,
+     "y": 50,
+     "on": "wall"
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "door",
+     "x": 143,
+     "y": 19,
+     "w": 71,
+     "h": 81
+    },
+    {
+     "id": "window",
+     "x": 64,
+     "y": 12,
+     "w": 29,
+     "h": 26
+    },
+    {
+     "id": "crate",
+     "x": 24,
+     "y": 56,
+     "w": 34,
+     "h": 48
+    },
+    {
+     "id": "barrel",
+     "x": 88,
+     "y": 86,
+     "w": 19,
+     "h": 27
+    },
+    {
+     "id": "rope",
+     "x": 220,
+     "y": 44,
+     "w": 44,
+     "h": 46
+    }
+   ],
+   "lights": [
+    {
+     "x": 143,
+     "y": 43,
+     "r": 26,
+     "c": "#f2b134"
+    },
+    {
+     "x": 98,
+     "y": 20,
+     "r": 22,
+     "c": "#f2b134"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/warehouse_hook.png",
+     "x": 119,
+     "y": 23,
+     "fw": 11,
+     "fh": 35,
+     "n": 6,
+     "fps": 4
+    },
+    {
+     "file": "scenes/warehouse_boat.png",
+     "x": 150,
+     "y": 72,
+     "fw": 36,
+     "fh": 17,
+     "n": 4,
+     "fps": 2
+    },
+    {
+     "file": "scenes/warehouse_moth.png",
+     "x": 136,
+     "y": 34,
+     "fw": 15,
+     "fh": 17,
+     "n": 8,
+     "fps": 7
+    }
+   ]
+  },
+  "office": {
+   "file": "scenes/office.png",
+   "w": 264,
+   "h": 160,
+   "outdoor": false,
+   "slots": [
+    {
+     "x": 76,
+     "y": 16
+    },
+    {
+     "x": 96,
+     "y": 16
+    },
+    {
+     "x": 116,
+     "y": 16
+    },
+    {
+     "x": 136,
+     "y": 16
+    },
+    {
+     "x": 156,
+     "y": 16
+    },
+    {
+     "x": 176,
+     "y": 16
+    },
+    {
+     "x": 76,
+     "y": 40
+    },
+    {
+     "x": 96,
+     "y": 40
+    },
+    {
+     "x": 116,
+     "y": 40
+    },
+    {
+     "x": 136,
+     "y": 40
+    },
+    {
+     "x": 156,
+     "y": 40
+    },
+    {
+     "x": 176,
+     "y": 40
+    },
+    {
+     "x": 76,
+     "y": 64
+    },
+    {
+     "x": 96,
+     "y": 64
+    },
+    {
+     "x": 116,
+     "y": 64
+    },
+    {
+     "x": 136,
+     "y": 64
+    },
+    {
+     "x": 156,
+     "y": 64
+    },
+    {
+     "x": 176,
+     "y": 64
+    }
+   ],
+   "fixtures": [
+    {
+     "id": "shelf",
+     "x": 66,
+     "y": 8,
+     "w": 136,
+     "h": 79
+    },
+    {
+     "id": "desk",
+     "x": 90,
+     "y": 82,
+     "w": 92,
+     "h": 46
+    },
+    {
+     "id": "window",
+     "x": 205,
+     "y": 18,
+     "w": 42,
+     "h": 44
+    }
+   ],
+   "lights": [
+    {
+     "x": 100,
+     "y": 89,
+     "r": 24,
+     "c": "#ffd98a"
+    },
+    {
+     "x": 134,
+     "y": 9,
+     "r": 30,
+     "c": "#f2b134"
+    }
+   ],
+   "anims": [
+    {
+     "file": "scenes/office_lamp.png",
+     "x": 98,
+     "y": 83,
+     "fw": 5,
+     "fh": 10,
+     "n": 4,
+     "fps": 5
+    },
+    {
+     "file": "scenes/office_steam.png",
+     "x": 148,
+     "y": 85,
+     "fw": 8,
+     "fh": 10,
+     "n": 8,
+     "fps": 6
+    },
+    {
+     "file": "scenes/office_beam.png",
+     "x": 219,
+     "y": 32,
+     "fw": 22,
+     "fh": 16,
+     "n": 8,
+     "fps": 3
+    }
+   ]
+  }
+ }
+}

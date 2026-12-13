@@ -1,0 +1,143 @@
+{
+  "trophies": {
+    "trophy_1": {
+      "file": "items/trophy_1.png",
+      "desc": "Small gold pocket watch on a wooden stand (The Missing Pocket Watch)"
+    },
+    "trophy_2": {
+      "file": "items/trophy_2.png",
+      "desc": "Mini prize pumpkin with a blue rosette"
+    },
+    "trophy_3": {
+      "file": "items/trophy_3.png",
+      "desc": "The mayor's feathered hat on a hat stand"
+    },
+    "trophy_4": {
+      "file": "items/trophy_4.png",
+      "desc": "Steaming pie in a brass pie tin"
+    },
+    "trophy_5": {
+      "file": "items/trophy_5.png",
+      "desc": "Gold key mounted in a wooden frame on blue velvet"
+    },
+    "trophy_6": {
+      "file": "items/trophy_6.png",
+      "desc": "Miniature red-and-white lighthouse with a lit lamp"
+    },
+    "trophy_7": {
+      "file": "items/trophy_7.png",
+      "desc": "Ship in a bottle on a wooden cradle"
+    },
+    "trophy_8": {
+      "file": "items/trophy_8.png",
+      "desc": "Teal book with gold corners and a red wax seal"
+    },
+    "trophy_9": {
+      "file": "items/trophy_9.png",
+      "desc": "Arrow weathervane with a compass cross"
+    },
+    "trophy_10": {
+      "file": "items/trophy_10.png",
+      "desc": "Golden quill standing in a black inkwell"
+    },
+    "trophy_11": {
+      "file": "items/trophy_11.png",
+      "desc": "Brass compass with a red and blue needle"
+    },
+    "trophy_12": {
+      "file": "items/trophy_12.png",
+      "desc": "Brass ship's bell hanging in a wooden frame"
+    },
+    "trophy_13": {
+      "file": "items/trophy_13.png",
+      "desc": "Gilded anchor"
+    },
+    "trophy_14": {
+      "file": "items/trophy_14.png",
+      "desc": "Pink-ribbed scallop shell"
+    },
+    "trophy_15": {
+      "file": "items/trophy_15.png",
+      "desc": "Silver fish trophy on a wooden base with a brass plate"
+    },
+    "trophy_16": {
+      "file": "items/trophy_16.png",
+      "desc": "Little iron lantern with a warm glow"
+    },
+    "trophy_17": {
+      "file": "items/trophy_17.png",
+      "desc": "Rolled map tied with a red ribbon"
+    },
+    "trophy_18": {
+      "file": "items/trophy_18.png",
+      "desc": "Statuette of Blot the black cat with a gold collar"
+    }
+  },
+  "icons": {
+    "scene": "ui/scene.png",
+    "suspects": "ui/suspects.png",
+    "board": "ui/board.png",
+    "accuse": "ui/accuse.png",
+    "map": "ui/map.png",
+    "office": "ui/office.png",
+    "shop": "ui/shop.png",
+    "gift": "ui/gift.png",
+    "friends": "ui/friends.png",
+    "settings": "ui/settings.png",
+    "back": "ui/back.png",
+    "close": "ui/close.png",
+    "lupp": "ui/lupp.png",
+    "lock": "ui/lock.png",
+    "star": "ui/star.png",
+    "star_empty": "ui/star_empty.png",
+    "flame": "ui/flame.png",
+    "freeze": "ui/freeze.png",
+    "check": "ui/check.png",
+    "cross": "ui/cross.png",
+    "share": "ui/share.png",
+    "sound": "ui/sound.png",
+    "sound_off": "ui/sound_off.png",
+    "music": "ui/music.png",
+    "music_off": "ui/music_off.png",
+    "bell": "ui/bell.png",
+    "bell_off": "ui/bell_off.png",
+    "pin": "ui/pin.png",
+    "thread_knot": "ui/thread_knot.png",
+    "door": "ui/door.png",
+    "calendar": "ui/calendar.png",
+    "archive": "ui/archive.png",
+    "folder": "ui/folder.png",
+    "trophy": "ui/trophy.png",
+    "rate": "ui/rate.png",
+    "more": "ui/more.png",
+    "restore": "ui/restore.png",
+    "language": "ui/language.png",
+    "info": "ui/info.png",
+    "play": "ui/play.png",
+    "quill": "ui/quill.png"
+  },
+  "ranks": [
+    "ui/rank_1.png",
+    "ui/rank_2.png",
+    "ui/rank_3.png",
+    "ui/rank_4.png"
+  ],
+  "fx": {
+    "glint": {
+      "file": "ui/glint.png",
+      "fw": 9,
+      "fh": 9,
+      "n": 4
+    }
+  },
+  "ui": {
+    "seal": "ui/seal.png",
+    "seal_gold": "ui/seal_gold.png",
+    "logo": "ui/logo.png",
+    "cork": "ui/cork.png",
+    "parchment": "ui/parchment.png",
+    "wood": "ui/wood.png",
+    "night": "ui/night.png"
+  },
+  "appicon": "icon/appicon-1024.png"
+}

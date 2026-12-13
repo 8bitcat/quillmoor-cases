@@ -1,0 +1,75 @@
+// Quillmoors invånare och deras fasta kännetecken. Både de handgjorda fallen och dagens fall (gen.js) bygger på dem,
+// så det spelaren lär sig om en stadsbo gäller i alla fall. Texter är par: [engelska, svenska].
+// boots: big|small · hand: left|right · height: tall|short · hair · habit: tea|pipe|mint · sub: ämne de bär spår av
+export const CAST = {
+  ada: { name: 'Ada Brasswick', job: ['clockmaker', 'urmakare'], boots: 'small', hand: 'left', height: 'short', hair: 'auburn', habit: 'tea', sub: 'oil', voice: 'mellan', she: 1 },
+  bertil: { name: 'Bertil Saltgrim', job: ['fisherman', 'fiskare'], boots: 'big', hand: 'right', height: 'tall', hair: 'grey', habit: 'pipe', sub: 'fish', voice: 'lag' },
+  corvin: { name: 'Corvin Plume', job: ['gentleman of leisure', 'dandy'], boots: 'small', hand: 'right', height: 'tall', hair: 'black', habit: 'mint', sub: 'pomade', voice: 'mellan' },
+  dolly: { name: 'Dolly Crumb', job: ['baker', 'bagare'], boots: 'small', hand: 'right', height: 'short', hair: 'blonde', habit: 'tea', sub: 'flour', voice: 'mellan', she: 1 },
+  edmund: { name: 'Edmund Vane', job: ['lighthouse keeper', 'fyrvaktare'], boots: 'big', hand: 'left', height: 'tall', hair: 'white', habit: 'pipe', sub: 'lampoil', voice: 'lag' },
+  fenna: { name: 'Fenna Moss', job: ['herbalist', 'örtkunnig'], boots: 'small', hand: 'left', height: 'short', hair: 'red', habit: 'tea', sub: 'soil', voice: 'mellan', she: 1 },
+  gus: { name: 'Gus Tallow', job: ['lamplighter', 'lykttändare'], boots: 'big', hand: 'right', height: 'tall', hair: 'brown', habit: 'mint', sub: 'soot', voice: 'lag' },
+  hattie: { name: 'Hattie Quill', job: ['innkeeper', 'värdshusvärdinna'], boots: 'small', hand: 'right', height: 'short', hair: 'grey', habit: 'tea', sub: 'ink', voice: 'mellan', she: 1 },
+  ivo: { name: 'Ivo Marsh', job: ['postman', 'brevbärare'], boots: 'big', hand: 'left', height: 'short', hair: 'brown', habit: 'mint', sub: 'ink', voice: 'mellan' },
+  juno: { name: 'Juno Pike', job: ['paper kid', 'tidningsbud'], boots: 'small', hand: 'left', height: 'short', hair: 'black', habit: 'mint', sub: 'ink', voice: 'hog', she: 1 },
+  mayor: { name: 'Ottoline Pompf', job: ['mayor', 'borgmästare'], boots: 'small', hand: 'right', height: 'short', hair: 'white', habit: 'tea', sub: 'perfume', voice: 'mellan', she: 1 },
+  rook: { name: 'Rook Hobble', job: ['constable', 'konstapel'], boots: 'big', hand: 'right', height: 'short', hair: 'black', habit: 'pipe', sub: 'wax', voice: 'lag' },
+  sable: { name: 'Sable Finch', job: ['librarian', 'bibliotekarie'], boots: 'small', hand: 'left', height: 'tall', hair: 'black', habit: 'tea', sub: 'ink', voice: 'mellan', she: 1 },
+  marlow: { name: 'Marlow Brine', job: ['ferry captain', 'färjekapten'], boots: 'big', hand: 'left', height: 'tall', hair: 'white', habit: 'pipe', sub: 'tar', voice: 'lag' },
+  nell: { name: 'Nell Thistle', job: ['fruit seller', 'frukthandlare'], boots: 'big', hand: 'right', height: 'tall', hair: 'brown', habit: 'mint', sub: 'juice', voice: 'mellan', she: 1 },
+  percy: { name: 'Percy Lark', job: ['street musician', 'gatumusikant'], boots: 'small', hand: 'right', height: 'tall', hair: 'red', habit: 'mint', sub: 'rosin', voice: 'hog' },
+  you: { name: ['You', 'Du'], job: ['night porter', 'nattportier'], voice: 'mellan' },
+  blot: { name: 'Blot', job: ['the inn cat', 'värdshusets katt'], voice: 'hog' },
+};
+export const TOWNSFOLK = Object.keys(CAST).filter((k) => k !== 'you' && k !== 'blot');
+// hår och längd syns på figuren och är kända från början; resten lär man sig i fallen
+export const TRAITS = ['hair', 'height', 'boots', 'hand', 'habit', 'sub'];
+export const VISIBLE = ['hair', 'height'];
+export const TRAIT_NAME = {
+  hair: ['Hair', 'Hår'], height: ['Height', 'Längd'], boots: ['Boots', 'Stövlar'], hand: ['Hand', 'Hand'], habit: ['Habit', 'Vana'], sub: ['Traces', 'Spår'],
+};
+export const TRAIT_VAL = {
+  big: ['big', 'stora'], small: ['small', 'små'], left: ['left-handed', 'vänsterhänt'], right: ['right-handed', 'högerhänt'],
+  tall: ['tall', 'lång'], short: ['short', 'kort'],
+  auburn: ['auburn', 'kastanj'], grey: ['grey', 'grått'], black: ['black', 'svart'], blonde: ['blonde', 'blont'], white: ['white', 'vitt'], red: ['red', 'rött'], brown: ['brown', 'brunt'],
+  tea: ['drinks tea', 'dricker te'], pipe: ['smokes a pipe', 'röker pipa'], mint: ['peppermints', 'pepparmint'],
+  oil: ['clock oil', 'klockolja'], fish: ['fish scales', 'fiskfjäll'], pomade: ['hair pomade', 'hårpomada'], flour: ['flour', 'mjöl'], lampoil: ['lamp oil', 'lampolja'],
+  soil: ['garden soil', 'jord'], soot: ['soot', 'sot'], ink: ['ink', 'bläck'], perfume: ['rose perfume', 'rosenparfym'], wax: ['moustache wax', 'mustaschvax'],
+  tar: ['tar', 'tjära'], juice: ['fruit juice', 'fruktsaft'], rosin: ['rosin', 'harts'],
+};
+
+export const RANKS = [
+  { at: 0, name: ['Apprentice', 'Lärling'] },
+  { at: 80, name: ['Lookout', 'Spanare'] },
+  { at: 250, name: ['Inspector', 'Kommissarie'] },
+  { at: 600, name: ['Master Detective', 'Mästerdetektiv'] },
+];
+export function rankOf(rp) { let i = 0; RANKS.forEach((r, k) => { if (rp >= r.at) i = k; }); return i; }
+
+export const DISTRICTS = {
+  lantern: { name: ['Lantern Quarter', 'Lyktkvarteren'], blurb: ['Cobbled lanes around the Inkhorn. Eight cases and the riddle of the ink-stained letters.', 'Kullerstensgränder kring Bläckhornet. Åtta fall och gåtan med de bläckfläckade breven.'], free: true },
+  harbor: { name: ['The Harbor', 'Hamnen'], blurb: ['Ten cases among masts and crates, and the secret of the lighthouse log.', 'Tio fall bland master och lådor, och hemligheten i fyrens loggbok.'], product: 'harbor' },
+  market: { name: ['The Market', 'Marknaden'], blurb: ['The fog has not lifted here yet. New cases arrive in a coming update.', 'Dimman har inte lättat här än. Nya fall kommer i en uppdatering.'], soon: true },
+  castle: { name: ['Castle Hill', 'Slottsbacken'], blurb: ['The fog has not lifted here yet. New cases arrive in a coming update.', 'Dimman har inte lättat här än. Nya fall kommer i en uppdatering.'], soon: true },
+};
+
+// smeknamn för kompislistan (ingen textinmatning, inga riktiga namn)
+export const NICK_A = ['Foggy', 'Brass', 'Inky', 'Quiet', 'Lantern', 'Salty', 'Copper', 'Velvet', 'Midnight', 'Clever', 'Misty', 'Golden', 'Pepper', 'Harbor', 'Candle', 'Marble'];
+export const NICK_B = ['Owl', 'Sleuth', 'Magpie', 'Fox', 'Raven', 'Otter', 'Badger', 'Moth', 'Heron', 'Tabby', 'Gull', 'Hound', 'Wren', 'Lynx', 'Beetle', 'Sparrow'];
+
+// «Fler spel från 8bitcat»: allt som är ute i App Store (2026-12-13). Ikonerna ligger i img/more/<id>.jpg.
+export const MORE = [
+  { id: '6818844405', sv: 'Pixelcity: Familj & husdjur', en: 'Pixelcity: Life Sim' },
+  { id: '6844266864', sv: 'Add & Conquer', en: 'Add & Conquer' },
+  { id: '6845627013', sv: 'Kurvkungen', en: 'Kurvkungen' },
+  { id: '6845551031', sv: 'Survive the Sea', en: 'Survive the Sea' },
+  { id: '6843474604', sv: 'Moon Dust Inc', en: 'Moon Dust Inc' },
+  { id: '6843512242', sv: 'Last Fire: Survive the Night', en: 'Last Fire: Survive the Night' },
+  { id: '6839119728', sv: 'Mobilfabriken: Tycoon', en: 'Smartphone Empire: Tycoon' },
+  { id: '6840295031', sv: 'Imperium: Lagar & Nationer', en: 'Imperium: Laws & Nations' },
+  { id: '6843678986', sv: '2011 Jupiter Incident Lite', en: '2011 Jupiter Incident Lite' },
+  { id: '6841989640', sv: 'Momiji: Lär dig japanska', en: 'Momiji: Learn Japanese' },
+  { id: '6840662887', sv: 'Strength Stretching', en: 'Strength Stretching' },
+  { id: '6821125548', sv: 'Pixelskolan: Matte & läxor', bara: 'sv' },
+  { id: '6842198520', sv: 'Elprisprognos: Elpris idag', bara: 'sv' },
+];

@@ -1,0 +1,94 @@
+// Quillmoor Cases – start och huvudloop.
+import { cv, ctx, V, resize, loadAssets, PAL, rect, img } from './gfx.js';
+import { text } from './font.js';
+import { initInput, begin, end } from './ui.js';
+import { G, drawTalk, drawToast, say1, talking } from './app.js';
+import { L, LANG } from './i18n.js';
+import { S, isNew, persist, markDay, rank, streakNow, weeklyLupps, today, owns } from './state.js';
+import { RANKS } from './data.js';
+import { drawCase, startCase, currentCase } from './play.js';
+import { drawHome, drawMap, drawOffice, drawModal, addCases, CASES, resumeOrDaily, productName } from './screens.js';
+import { unlock, music, ambience, play } from './sound.js';
+import { startShop } from './shop.js';
+import { startNotify, canAsk } from './notify.js';
+import { happyMoment } from './rate.js';
+import { startaAppuppdatering, appinfo, vidAppinfo } from './appupdate.js';
+import { shareResult, shareInvite } from './share.js';
+import { vanner } from './vanner.js';
+import { VERSION, STATS_APP } from './config.js';
+
+try { window.stats8?.start(STATS_APP, { version: VERSION, befintlig: false }); } catch { /* ingen statistik */ }
+startaAppuppdatering();
+const visaInfo = () => appinfo().then((i) => { G.appinfo = [i.app && `app ${i.app}`, i.vantar && `→ ${i.vantar}`].filter(Boolean).join(' '); }).catch(() => {});
+visaInfo(); vidAppinfo(visaInfo);
+
+G.img = img;
+G.share = (cs, r) => shareResult(cs, r);
+G.invite = () => { const k = vanner.kod(); if (!k) { say1(L(['No connection to the server right now.', 'Ingen kontakt med servern just nu.']), 'bad'); return; } shareInvite(vanner.delaLank(), k); G.st8('bjud_in'); };
+
+// när ett fall är löst: dagens resultat till kompisservern
+G.onSolved = (cs, r) => {
+  if (cs.daily && cs.daily === today() && r.first) vanner.rapportera({ dag: new Date().toISOString().slice(0, 10), stjarnor: r.stars, tips: r.hints, ledtradar: r.clues, streak: streakNow(), rang: rank() });
+};
+// efter resultatskärmen: det som låstes upp, i tur och ordning
+G.afterResult = (cs, r) => {
+  if (r.trophy) { play('trofe'); G.show('reward', { item: r.trophy, title: L(cs.trophyName), body: L(['A new trophy for your office shelf.', 'En ny trofé till hyllan på kontoret.']) }); }
+  if (r.rankUp) { play('rang'); G.show('rankup', r.rankUp); G.st8('rang_' + r.rankUp); }
+  if (r.streak?.milestone) { play('streak'); G.show('reward', { icon: 'flame', title: L(['{0} days in a row!', '{0} dagar i rad!'], r.streak.milestone), body: L(['The whole town has noticed. Keep the lantern lit.', 'Hela stan har lagt märke till det. Håll lyktan tänd.']) }); }
+  if (r.firstWin && canAsk()) G.show('notis');
+  // erbjudanden: Hamnen efter Lyktkvarterens sista fall, licensen vid rangen Kommissarie
+  if (cs.id === 'l8' && r.first && !owns('harbor')) G.show('shop', { mark: 'harbor', pitch: L(['The Lantern Quarter is at peace. Down in the harbor, pages are missing from the lighthouse log …', 'Lyktkvarteren har fått ro. Nere i hamnen saknas sidor ur fyrens loggbok …']) });
+  else if (r.rankUp === 2 && !owns('license')) G.show('shop', { mark: 'license', pitch: L(['An Inspector deserves a licence.', 'En kommissarie förtjänar en licens.']) });
+  // betygsfrågan: bara i ett glatt ögonblick (felfritt fall, trofé eller ny rang), aldrig för en ny spelare
+  if (!r.firstWin && r.first && (r.perfect || r.trophy || r.rankUp) && !G.queue.some((q) => q[0] === 'shop') && G.modal !== 'shop') happyMoment(r.rankUp ? 'rang' : r.trophy ? 'trofe' : 'felfritt', S.days.length);
+};
+G.onScreen = () => {};
+
+// ---------- start ----------
+let loadP = 0, ready = false;
+resize(); initInput(cv);
+window.addEventListener('resize', resize); window.addEventListener('orientationchange', () => setTimeout(resize, 200));
+const firstTouch = () => { unlock(); if (ready) music(G.screen === 'case' ? 'utredning' : 'meny'); window.removeEventListener('pointerdown', firstTouch); };
+window.addEventListener('pointerdown', firstTouch);
+
+async function boot() {
+  const mods = await Promise.all(['l1', 'lantern', 'harbor'].map((f) => import(`./cases/${f}.js`).catch(() => ({}))));
+  for (const m of mods) addCases(Object.values(m).flatMap((v) => (Array.isArray(v) ? v : [v])));
+  await loadAssets((p) => { loadP = p; });
+  ready = true;
+  markDay();
+  startShop((k) => { if (k) G.show('reward', { icon: 'check', title: productName(k), body: L(['Thank you! Your purchase is ready.', 'Tack! Ditt köp är klart.']) }); });
+  startNotify(() => { if (G.screen !== 'case' && !talking()) resumeOrDaily(); });
+  ambience('amb_natt');
+  // första starten går rakt in i första fallet (ingen inloggning, inga frågor)
+  if (isNew && !S.seen.firstCase && CASES.lantern[0]) { persist(); startCase(CASES.lantern[0]); } else if (weeklyLupps()) G.show('reward', { icon: 'lupp', title: L(['Weekly lupps', 'Veckans luppar']), body: L(['3 lupps from your Detective\'s Licence.', '3 luppar från din Detektivlicens.']) });
+  // djuplänk quillmoor://v/<kod> lägger till en kompis
+  try {
+    const App = window.Capacitor?.Plugins?.App;
+    App?.addListener?.('appUrlOpen', async (e) => { const k = vanner.kodUrLank?.(e?.url || ''); if (!k) return; const res = await vanner.laggTill(k); if (res?.ok) { say1(L(['Friend added!', 'Kompis tillagd!'])); G.show('friends'); } });
+  } catch { /* ok */ }
+}
+boot();
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.1, (now - last) / 1000); last = now; G.t += dt;
+  ctx.imageSmoothingEnabled = false;
+  begin();
+  if (!ready) {
+    rect(ctx, 0, 0, V.W, V.H, PAL.night1);
+    text(ctx, 'QUILLMOOR CASES', V.W / 2, V.H / 2 - 20, { align: 'c', color: PAL.gold2, scale: 2, outline: PAL.night0 });
+    const w = 120, x = Math.round(V.W / 2 - w / 2), y = Math.round(V.H / 2 + 14);
+    rect(ctx, x, y, w, 6, PAL.night0); rect(ctx, x + 1, y + 1, Math.round((w - 2) * loadP), 4, PAL.gold2);
+  } else {
+    if (G.screen === 'case') drawCase(ctx, dt); else if (G.screen === 'map') drawMap(ctx); else if (G.screen === 'office') drawOffice(ctx); else drawHome(ctx, dt);
+    if (G.modal && !talking()) drawModal(ctx);
+    drawTalk(ctx);
+    drawToast(ctx);
+  }
+  end();
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+// för proven (tools/*.mjs)
+window.__qm = { G, S, V, CASES, currentCase, persist, resumeOrDaily, get ready() { return ready; } };

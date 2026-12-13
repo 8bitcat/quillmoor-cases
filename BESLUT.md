@@ -1,0 +1,11 @@
+# Beslut (Carl frågas inte – rekommenderat val, en rad per beslut)
+
+- 2026-12-13 Namnet «Quillmoor Cases» var ledigt och är reserverat i App Store Connect: bundle-id io.eightbitcat.quillmoor, Apple ID 6846835917. Codemagic-delen av ny-app.mjs kördes inte (vi bygger hemma).
+- 2026-12-13 Grafiken: Fable pixlar allt för hand (Carls kommentar), uppdelat på fem samtidiga agenter efter docs/GRAFIK-SPEC.md med gemensam palett: A1 inomhusmiljöer, A2 utomhus/startskärm/karta, B figurer, C1 föremål och ledtrådar, C2 ikoner/logga/appikon. Bildkön på grafikkortet används inte för grafiken (kön var ~5 h och pixlad grafik blir jämnare för hand). Musik och ljud görs av lokal AI (ACE-Step + Stable Audio) via kön.
+- 2026-12-13 Stående läge (en hand, dagligt fall), canvas i heltalsskala, logisk bredd 216–264 px. iPhone och iPad.
+- 2026-12-13 Motorn: Jupiter Incident är en DOM-baserad textmotor. Upplägget (scener, repliker, val, sparläge, i18n-tabeller, appskal) återanvänds, men ritningen skrivs ny för canvas och pixelgrafik. Appskalet (köp, notiser, statistik, betygsfråga, självuppdatering, hemmabygge, ASC-verktyg) kopieras från School Tycoon.
+- 2026-12-13 Stadsbor: 16 återkommande figurer med fasta kännetecken (stövlar, hand, längd, ämne, hårfärg, vana) som både handgjorda och genererade fall bygger på. Spelaren lär känna stan – det blir en del av progressionen.
+- 2026-12-13 Innehåll i 1.0: Lyktkvarteren (8 handgjorda fall, gratis, följetong), Hamnen (10 handgjorda fall, köp), dagens fall (genererat ur logikmall, samma för alla, maskinkontrollerat att exakt en misstänkt passar). Slottsbacken och Marknaden syns på kartan i dimma («kommer»), utan köpknapp.
+- 2026-12-13 Förhör: två ledtrådar får visas per misstänkt och fall (ett riktigt val, annars räcker det att visa allt för alla). Varje fall går att lösa utan att visa något.
+- 2026-12-13 Språk i 1.0: engelska och svenska (konceptets råd, mycket text).
+- 2026-12-13 Kompisar: sexsiffrig kod, smeknamn ur fast lista (ingen textinmatning, inga konton). Egen server quillmoor.8bitcat.io.

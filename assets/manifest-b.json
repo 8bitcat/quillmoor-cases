@@ -1,0 +1,363 @@
+{
+ "portraits": {
+  "you": {
+   "file": "chars/you.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "blot": {
+   "file": "chars/blot.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "ada": {
+   "file": "chars/ada.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "bertil": {
+   "file": "chars/bertil.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "corvin": {
+   "file": "chars/corvin.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "dolly": {
+   "file": "chars/dolly.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "edmund": {
+   "file": "chars/edmund.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "fenna": {
+   "file": "chars/fenna.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "gus": {
+   "file": "chars/gus.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "hattie": {
+   "file": "chars/hattie.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "ivo": {
+   "file": "chars/ivo.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "juno": {
+   "file": "chars/juno.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "mayor": {
+   "file": "chars/mayor.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "rook": {
+   "file": "chars/rook.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "sable": {
+   "file": "chars/sable.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "marlow": {
+   "file": "chars/marlow.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "nell": {
+   "file": "chars/nell.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "percy": {
+   "file": "chars/percy.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  }
+ },
+ "minis": {
+  "you": {
+   "file": "chars/mini_you.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "blot": {
+   "file": "chars/mini_blot.png",
+   "fw": 20,
+   "fh": 16,
+   "n": 2
+  },
+  "ada": {
+   "file": "chars/mini_ada.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "bertil": {
+   "file": "chars/mini_bertil.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "corvin": {
+   "file": "chars/mini_corvin.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "dolly": {
+   "file": "chars/mini_dolly.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "edmund": {
+   "file": "chars/mini_edmund.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "fenna": {
+   "file": "chars/mini_fenna.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "gus": {
+   "file": "chars/mini_gus.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "hattie": {
+   "file": "chars/mini_hattie.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "ivo": {
+   "file": "chars/mini_ivo.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "juno": {
+   "file": "chars/mini_juno.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "mayor": {
+   "file": "chars/mini_mayor.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "rook": {
+   "file": "chars/mini_rook.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "sable": {
+   "file": "chars/mini_sable.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "marlow": {
+   "file": "chars/mini_marlow.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "nell": {
+   "file": "chars/mini_nell.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "percy": {
+   "file": "chars/mini_percy.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  }
+ },
+ "emotes": {
+  "file": "chars/emotes.png",
+  "fw": 12,
+  "fh": 12,
+  "names": [
+   "exclaim",
+   "question",
+   "sweat",
+   "idea",
+   "heart",
+   "note",
+   "dots",
+   "anger"
+  ]
+ }
+}

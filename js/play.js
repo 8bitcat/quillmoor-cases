@@ -1,0 +1,459 @@
+// Ett fall: klienten berättar → undersök scenen → förhör → tavlan → anklaga → upplösning → resultat.
+// Läget för det pågående fallet ligger i S.cur, så att man kan lämna och komma tillbaka.
+import { V, PAL, rect, panel, scene as drawScene, item, icon, portrait, glint, assets, fillPat, glow, img } from './gfx.js';
+import { text, para, textW, wrap, LINE } from './font.js';
+import { hit, button, iconButton } from './ui.js';
+import { G, talk, talking, say1, nameOf } from './app.js';
+import { L } from './i18n.js';
+import { CAST, TRAITS, TRAIT_NAME, TRAIT_VAL } from './data.js';
+import { fits, whyNot, firstName, SPOTS } from './cases.js';
+import { S, persist, knows, learn, addRP, bumpStreak, today, markDay, streakNow } from './state.js';
+import { play, music, ambience } from './sound.js';
+
+const AMB = { inn: 'amb_inne', clockshop: 'amb_inne', bakery: 'amb_inne', library: 'amb_inne', townhall: 'amb_inne', lighthouse: 'amb_hamn', warehouse: 'amb_hamn', quay: 'amb_hamn', street: 'amb_natt', square: 'amb_natt', garden: 'amb_natt' };
+let cs = null, tab = 'scene', sel = 0, pick = null, info = null, acc = { who: null, clues: [] }, fx = [], boardT = 0, offered = false, result = null, lastThread = null;
+export const currentCase = () => cs;
+const cur = () => S.cur;
+const found = (c) => cur().found.includes(c);
+const clueIds = () => Object.keys(cs.clues);
+
+export function startCase(c, replay = false) {
+  cs = c;
+  if (!S.cur || S.cur.id !== c.id) S.cur = { id: c.id, found: [], seen: [], shown: {}, links: {}, struck: [], miss: 0, hints: 0, wrong: 0, phase: 'intro', replay, t0: Date.now() };
+  persist();
+  tab = 'scene'; sel = 0; pick = null; acc = { who: null, clues: [] }; fx = []; boardT = 0; offered = false; result = null; lastThread = null;
+  info = null;
+  G.go('case');
+  music('utredning'); ambience(AMB[c.scene] || 'amb_natt');
+  if (cur().phase === 'intro') { play('knack'); talk(c.intro, () => { cur().phase = 'play'; persist(); G.st8(S.seen.firstCase ? 'fall_start' : 'forsta_fall_start'); info = { title: L(['Look around', 'Se dig omkring']), body: L(['Tap things in the scene. Clues glimmer in gold.', 'Tryck på saker i scenen. Ledtrådar glimmar i guld.']) }; }); }
+}
+export function leaveCase() { G.talkTop = null; persist(); music('meny'); ambience('amb_natt'); G.go('home'); }
+
+// ---------- scenen ----------
+function placeOf(o, ox, y0) {
+  const sc = assets.scenes[cs.scene];
+  if (SPOTS.includes(o.at)) {
+    const sp = sc?.spots?.find((s) => s.id === o.at), i = SPOTS.indexOf(o.at);
+    const x = sp ? sp.x : 40 + i * 30, y = sp ? sp.y : (i % 2 ? 126 : 112);
+    return { x: ox + x - 12, y: y0 + y - 24, w: 24, h: 24, cx: ox + x, cy: y0 + y - 12 };
+  }
+  const f = sc?.fixtures?.find((k) => k.id === o.at);
+  if (f) return { x: ox + f.x, y: y0 + f.y, w: f.w, h: f.h, cx: ox + f.x + (f.w >> 1), cy: y0 + f.y + (f.h >> 1) };
+  // den fasta saken finns inte i den här bilden: lägg tryckytan längs väggen
+  const k = cs.objects.filter((q) => !SPOTS.includes(q.at)).indexOf(o);
+  return { x: ox + 44 + k * 62, y: y0 + 22, w: 30, h: 30, cx: ox + 59 + k * 62, cy: y0 + 37, ghost: true };
+}
+function examine(o, p) {
+  const st = cur();
+  if (!st.seen.includes(o.at)) st.seen.push(o.at);
+  info = { title: L(o.name), body: L(o.text), spr: o.spr };
+  if (o.clue && !found(o.clue)) {
+    st.found.push(o.clue);
+    info.clue = true;
+    play('ledtrad');
+    fx.push({ kind: 'burst', x: p.cx, y: p.cy, t: G.t });
+    G.st8(st.found.length === 1 && !S.seen.firstClue ? 'forsta_ledtrad' : null);
+    S.seen.firstClue = 1;
+    if (st.found.length === clueIds().length) setTimeout(() => say1(L(['All clues found. Time to question the suspects.', 'Alla ledtrådar hittade. Dags att förhöra de misstänkta.'])), 900);
+  } else play('tick');
+  persist();
+}
+function drawSceneTab(c, x, y, w, h) {
+  const { ox } = drawScene(c, cs.scene, x, y, w, G.t);
+  const st = cur();
+  c.save(); c.beginPath(); c.rect(x, y, w, 136); c.clip();
+  for (const o of cs.objects) {
+    const p = placeOf(o, ox, y);
+    if (o.spr && SPOTS.includes(o.at)) {
+      rect(c, p.x + 5, p.y + 22, 14, 2, 'rgba(10,9,20,0.35)');
+      item(c, o.spr, p.x, p.y);
+    } else if (p.ghost) { rect(c, p.x + 10, p.y + 10, 10, 10, 'rgba(242,177,52,0.25)'); }
+    const unseen = !st.seen.includes(o.at), fresh = o.clue && !found(o.clue);
+    if (fresh) { glow(c, p.cx, p.cy, 11 + Math.sin(G.t * 3 + p.cx) * 2, '#f2b134', 0.9); glint(c, p.cx + 6, p.cy - 6, G.t + p.cx * 0.07); glint(c, p.cx - 7, p.cy + 4, G.t * 0.8 + p.cy * 0.05 + 0.4); } else if (unseen && Math.floor(G.t * 1.5 + p.cx * 0.1) % 4 === 0) rect(c, p.cx, p.cy - 2, 1, 1, PAL.gold0);
+    if (st.hintAt === o.at && fresh) { const r = 14 + Math.sin(G.t * 6) * 3; c.strokeStyle = PAL.gold1; c.lineWidth = 1; c.strokeRect(Math.round(p.cx - r) + 0.5, Math.round(p.cy - r) + 0.5, Math.round(r * 2), Math.round(r * 2)); }
+    hit(p.x - 3, p.y - 3, p.w + 6, p.h + 6, () => examine(o, p), { quiet: true });
+  }
+  for (const f of fx) { const a = G.t - f.t; if (a < 0.6) for (let i = 0; i < 8; i++) { const an = i * Math.PI / 4, d = a * 40; rect(c, f.x + Math.cos(an) * d, f.y + Math.sin(an) * d, 2, 2, i % 2 ? PAL.gold0 : PAL.gold2); } }
+  fx = fx.filter((f) => G.t - f.t < 0.6);
+  c.restore();
+  // list under scenen
+  rect(c, x, y + 136, w, 2, PAL.night0);
+  // ledtrådsraden
+  const ids = clueIds(), ty = y + 142;
+  text(c, L(['Clues {0}/{1}', 'Ledtrådar {0}/{1}'], st.found.length, ids.length), x + 6, ty + 9, { color: PAL.gold1 });
+  ids.forEach((id, i) => {
+    const sx = x + w - 6 - (ids.length - i) * 28, has = found(id);
+    rect(c, sx, ty, 26, 26, PAL.night0); rect(c, sx + 1, ty + 1, 24, 24, has ? PAL.parch1 : PAL.night2);
+    if (has) { item(c, cs.clues[id].spr, sx + 1, ty + 1); hit(sx, ty, 26, 26, () => { info = { title: L(cs.clues[id].name), body: L(cs.clues[id].note), spr: cs.clues[id].spr, clue: true }; }); } else text(c, '?', sx + 13, ty + 9, { align: 'c', color: PAL.night3 });
+  });
+  // textrutan
+  const by = ty + 32, bh = Math.max(60, h - (by - y) - 4);
+  panel(c, x + 4, by, w - 8, bh, 'parch');
+  if (info) {
+    text(c, info.title, x + 12, by + 7, { color: info.clue ? PAL.gold4 : PAL.red3 });
+    if (info.clue) { const tw = textW(info.title); icon(c, 'check', x + 14 + tw, by + 3); }
+    para(c, info.body, x + 12, by + 20, w - 24, { color: PAL.night1 });
+  }
+  // anteckningsboken: det man hittat hittills
+  const used = info ? 20 + wrap(info.body, w - 24).length * LINE + 6 : 6;
+  let ny = by + used;
+  if (bh - used > 30 && st.found.length) {
+    rect(c, x + 12, ny, w - 24, 1, PAL.parch2); ny += 5;
+    text(c, L(['Notebook', 'Anteckningar']), x + 12, ny, { color: PAL.parch4 }); ny += LINE + 1;
+    for (const id of st.found) {
+      const lines = wrap(L(cs.clues[id].note), w - 36);
+      if (ny + lines.length * LINE > by + bh - 4) break;
+      rect(c, x + 13, ny + 3, 3, 3, PAL.gold3);
+      lines.forEach((ln, i) => text(c, ln, x + 20, ny + i * LINE, { color: PAL.parch4 }));
+      ny += lines.length * LINE + 1;
+    }
+  }
+}
+
+// ---------- förhör ----------
+function showClue(s, id) {
+  const st = cur(), list = (st.shown[s.who] ||= []);
+  if (list.includes(id)) { react(s, id); return; }
+  if (list.length >= 2) { say1(L(['{0} will not answer more questions tonight.', '{0} svarar inte på fler frågor i kväll.'], firstName(s.who)), 'bad'); play('fel'); return; }
+  list.push(id); persist(); react(s, id);
+}
+function react(s, id) {
+  const cl = cs.clues[id], r = s.react?.[id], f = fits(cs, id, s.who);
+  const nervous = s.who === cs.culprit && f === 1;
+  music('forhor');
+  talk([['you', L(['What do you say about this? {0}.', 'Vad säger du om det här? {0}.'], L(cl.name))], [s.who, r || s.shrug, r ? (nervous ? 'nervous' : f === 0 ? 'happy' : 'neutral') : 'neutral']], () => {
+    music('utredning');
+    if (r && cl.trait && learn(s.who, cl.trait)) { play('sida'); say1(L(['Noted: {0} – {1}: {2}', 'Antecknat: {0} – {1}: {2}'], firstName(s.who), L(TRAIT_NAME[cl.trait]).toLowerCase(), L(TRAIT_VAL[CAST[s.who][cl.trait]]))); }
+  });
+}
+function suspectCards(c, x, y, w, onTap, selWho, o = {}) {
+  const st = cur(), cw = Math.floor((w - 16) / 3);
+  cs.suspects.forEach((s, i) => {
+    const cx = x + 4 + i * (cw + 4), on = selWho === s.who;
+    const out = st.struck.includes(s.who) || Object.values(st.links).some((l) => l[s.who] === 0);
+    panel(c, cx, y, cw, 74, on ? 'parch' : 'dark');
+    const px = cx + ((cw - 48) >> 1);
+    rect(c, px - 1, y + 4, 50, 50, PAL.night0); rect(c, px, y + 5, 48, 48, on ? PAL.teal3 : PAL.night1);
+    const blink = (G.t * 0.6 + i * 1.3) % 3.4 < 0.12;
+    portrait(c, s.who, blink ? 'blink' : o.expr?.(s.who) || 'neutral', px, y + 5);
+    if (out) { c.save(); c.globalAlpha = 0.55; rect(c, px, y + 5, 48, 48, PAL.night1); c.restore(); icon(c, st.struck.includes(s.who) ? 'lupp' : 'cross', px + 30, y + 6); }
+    text(c, firstName(s.who), cx + cw / 2, y + 58, { align: 'c', color: on ? PAL.night1 : PAL.parch0 });
+    if (on) rect(c, cx + 6, y + 70, cw - 12, 1, PAL.red2);
+    hit(cx, y, cw, 74, () => onTap(s, i));
+  });
+  return 78;
+}
+function drawSuspectsTab(c, x, y, w, h) {
+  const st = cur();
+  const s = cs.suspects[sel];
+  y += 4;
+  y += suspectCards(c, x, y, w, (q, i) => { sel = i; play('sida'); }, s.who);
+  const bh = h - 82 - 4;
+  panel(c, x + 4, y, w - 8, bh, 'parch');
+  const ix = x + 12, iw = w - 24;
+  text(c, CAST[s.who].name, ix, y + 7, { color: PAL.red3 });
+  text(c, L(CAST[s.who].job), ix + iw, y + 7, { align: 'r', color: PAL.parch3 });
+  let ty = y + 21;
+  const n = para(c, '“' + L(s.says) + '”', ix, ty, iw, { color: PAL.night1 });
+  ty += n * LINE + 5;
+  rect(c, ix, ty, iw, 1, PAL.parch2); ty += 5;
+  // det man vet om personen
+  TRAITS.forEach((tr, i) => {
+    const col = i % 2, row = i >> 1, tx = ix + col * Math.floor(iw / 2), yy = ty + row * LINE;
+    const k = knows(s.who, tr);
+    text(c, L(TRAIT_NAME[tr]) + ':', tx, yy, { color: PAL.parch4 });
+    text(c, k ? L(TRAIT_VAL[CAST[s.who][tr]]) : '?', tx + textW(L(TRAIT_NAME[tr]) + ': '), yy, { color: k ? PAL.night1 : PAL.parch3 });
+  });
+  ty += 3 * LINE + 4;
+  rect(c, ix, ty, iw, 1, PAL.parch2); ty += 5;
+  const left = 2 - (st.shown[s.who]?.length || 0);
+  text(c, L(['Show a clue', 'Visa en ledtråd']), ix, ty, { color: PAL.red3 });
+  for (let i = 0; i < 2; i++) { rect(c, ix + iw - 8 - i * 9, ty + 1, 6, 6, PAL.night0); rect(c, ix + iw - 7 - i * 9, ty + 2, 4, 4, i < left ? PAL.gold2 : PAL.parch2); }
+  ty += 12;
+  if (!st.found.length) para(c, L(['Find a clue in the scene first.', 'Hitta en ledtråd i scenen först.']), ix, ty + 4, iw, { color: PAL.parch4 });
+  st.found.forEach((id, i) => {
+    const sx = ix + i * 30, shown = st.shown[s.who]?.includes(id);
+    const down = hit(sx, ty, 28, 28, () => showClue(s, id));
+    rect(c, sx, ty + (down ? 1 : 0), 28, 28, PAL.night0); rect(c, sx + 1, ty + 1 + (down ? 1 : 0), 26, 26, shown ? PAL.parch2 : PAL.white);
+    item(c, cs.clues[id].spr, sx + 2, ty + 2 + (down ? 1 : 0));
+    if (shown) icon(c, 'check', sx + 14, ty + 14);
+  });
+  // svaren hittills: det den misstänkte har sagt om ledtrådarna
+  ty += 34;
+  const said = st.shown[s.who] || [];
+  if (said.length && ty + 30 < y + bh) {
+    rect(c, ix, ty, iw, 1, PAL.parch2); ty += 5;
+    text(c, L(['Answers', 'Svar']), ix, ty, { color: PAL.red3 }); ty += LINE + 2;
+    for (const id of said) {
+      const lines = wrap('“' + L(s.react?.[id] || s.shrug) + '”', iw - 30);
+      const rows = Math.max(lines.length * LINE, 26);
+      if (ty + rows > y + bh - 4) break;
+      rect(c, ix, ty, 26, 26, PAL.parch3); rect(c, ix + 1, ty + 1, 24, 24, PAL.parch0);
+      item(c, cs.clues[id].spr, ix + 1, ty + 1);
+      lines.forEach((ln, i) => text(c, ln, ix + 30, ty + 2 + i * LINE, { color: PAL.parch4 }));
+      ty += rows + 4;
+    }
+  } else if (!said.length && st.found.length && ty + 30 < y + bh) {
+    para(c, L(['Each suspect answers two clues. Their answers reveal traits for your notebook.', 'Varje misstänkt svarar på två ledtrådar. Svaren avslöjar kännetecken till din anteckningsbok.']), ix, ty, iw, { color: PAL.parch3 });
+  }
+}
+
+// ---------- tavlan ----------
+function pxLine(c, x0, y0, x1, y1, col) {
+  x0 = Math.round(x0); y0 = Math.round(y0); x1 = Math.round(x1); y1 = Math.round(y1);
+  const dx = Math.abs(x1 - x0), dy = -Math.abs(y1 - y0), sx = x0 < x1 ? 1 : -1, sy = y0 < y1 ? 1 : -1;
+  let e = dx + dy; c.fillStyle = col;
+  for (let n = 0; n < 600; n++) { c.fillRect(x0, y0, 1, 1); if (x0 === x1 && y0 === y1) break; const e2 = 2 * e; if (e2 >= dy) { e += dy; x0 += sx; } if (e2 <= dx) { e += dx; y0 += sy; } }
+}
+function link(id, s) {
+  const st = cur(), f = fits(cs, id, s.who), cl = cs.clues[id], n = firstName(s.who);
+  if (f === null) { play('fel'); info = { title: L(cl.name), body: L(['This says nothing about {0}. The pin will not hold.', 'Det här säger ingenting om {0}. Nålen fäster inte.'], n) }; return; }
+  const had = st.links[id]?.[s.who] != null;
+  (st.links[id] ||= {})[s.who] = f;
+  lastThread = { id, who: s.who, t: G.t };
+  if (cl.trait) learn(s.who, cl.trait);
+  if (f === 1) { play('nal'); play('trad', 0.7); info = { title: L(['It fits {0}', 'Det passar på {0}'], n), body: L(cl.note), good: true }; } else {
+    play('motsagelse'); if (!had) st.miss++;
+    info = { title: L(['Contradiction!', 'Motsägelse!']), body: L(whyNot(cs, id, s.who)), bad: true };
+  }
+  persist();
+}
+function drawBoardTab(c, x, y, w, h, dt) {
+  const st = cur();
+  boardT += dt;
+  fillPat(c, 'cork', x, y, w, h);
+  rect(c, x, y, w, 3, PAL.wood4); rect(c, x, y + h - 3, w, 3, PAL.wood4); rect(c, x, y, 3, h, PAL.wood4); rect(c, x + w - 3, y, 3, h, PAL.wood4);
+  const cw = Math.floor((w - 20) / 3), py = y + 10;
+  const anchors = {};
+  cs.suspects.forEach((s, i) => {
+    const cx = x + 6 + i * (cw + 4), px = cx + ((cw - 48) >> 1);
+    const out = st.struck.includes(s.who) || Object.values(st.links).some((l) => l[s.who] === 0);
+    // fotografi med vit kant, lite snett
+    rect(c, px - 3, py + 1, 54, 66, 'rgba(10,9,20,0.4)'); rect(c, px - 4, py - 1, 54, 66, PAL.white); rect(c, px - 1, py + 2, 48, 48, PAL.night2);
+    portrait(c, s.who, out ? 'happy' : s.who === pick?.hover ? 'nervous' : 'neutral', px - 1, py + 2);
+    text(c, firstName(s.who), px + 23, py + 53, { align: 'c', color: PAL.night1 });
+    rect(c, px + 21, py - 3, 4, 4, PAL.red3); rect(c, px + 22, py - 3, 2, 2, PAL.red1);
+    if (out) { pxLine(c, px + 2, py + 5, px + 44, py + 47, PAL.red2); pxLine(c, px + 3, py + 5, px + 45, py + 47, PAL.red2); pxLine(c, px + 44, py + 5, px + 2, py + 47, PAL.red2); pxLine(c, px + 45, py + 5, px + 3, py + 47, PAL.red2); }
+    anchors[s.who] = { x: px + 23, y: py + 64 };
+    hit(px - 4, py - 1, 54, 66, () => { if (pick) link(pick.id, s); else { info = { title: firstName(s.who), body: L(['Choose a clue below first, then a suspect.', 'Välj först en ledtråd här nedanför, sedan en misstänkt.']) }; } }, { quiet: true });
+  });
+  // ledtrådskorten
+  const ids = st.found, n = Math.max(1, ids.length), cardW = Math.min(36, Math.floor((w - 12) / n)), cy = y + Math.max(118, Math.min(h - 100, 150));
+  const startX = x + Math.round((w - n * cardW) / 2);
+  const cardPos = {};
+  ids.forEach((id, i) => { cardPos[id] = { x: startX + i * cardW + (cardW >> 1), y: cy + ((i % 2) * 6) }; });
+  // trådarna
+  for (const [id, m] of Object.entries(st.links)) for (const [who, f] of Object.entries(m)) {
+    const a = cardPos[id], b = anchors[who];
+    if (!a || !b) continue;
+    const fresh = lastThread && lastThread.id === id && lastThread.who === who ? Math.min(1, (G.t - lastThread.t) * 4) : 1;
+    const ex = a.x + (b.x - a.x) * fresh, ey = a.y + (b.y - a.y) * fresh;
+    const col = f ? PAL.gold2 : (Math.floor(G.t * 3) % 2 ? PAL.red1 : PAL.red2);
+    pxLine(c, a.x + 1, a.y + 1, ex + 1, ey + 1, 'rgba(10,9,20,0.5)'); pxLine(c, a.x, a.y, ex, ey, col);
+    if (!f) glow(c, (a.x + b.x) / 2, (a.y + b.y) / 2, 10, '#e06a4f', 0.8);
+  }
+  ids.forEach((id) => {
+    const p = cardPos[id], on = pick?.id === id, yy = p.y + (on ? -3 : 0);
+    rect(c, p.x - 13, yy + 2, 28, 30, 'rgba(10,9,20,0.4)');
+    rect(c, p.x - 14, yy, 28, 30, on ? PAL.gold1 : PAL.parch0); rect(c, p.x - 13, yy + 1, 26, 28, on ? PAL.white : PAL.parch0);
+    item(c, cs.clues[id].spr, p.x - 12, yy + 4);
+    rect(c, p.x - 2, yy - 2, 4, 4, PAL.teal3); rect(c, p.x - 1, yy - 2, 2, 2, PAL.teal0);
+    hit(p.x - 14, yy, 28, 32, () => { pick = on ? null : { id }; play('sida'); if (!on) info = { title: L(cs.clues[id].name), body: L(cs.clues[id].note) + ' ' + L(['Who does it point to?', 'Vem pekar det på?']) }; }, { quiet: true });
+  });
+  if (!ids.length) para(c, L(['The board is empty. Find clues in the scene first.', 'Tavlan är tom. Hitta ledtrådar i scenen först.']), x + 12, cy, w - 24, { color: PAL.night0, align: 'c' });
+  // lappen med förklaringen
+  const by = cy + 46, bh = Math.max(48, h - (by - y) - 8);
+  panel(c, x + 8, by, w - 16, bh, 'parch');
+  const tip = info || { title: L(['The board', 'Tavlan']), body: L(['Pick a clue, then the suspect it points to. A gold thread fits. A red thread is a contradiction.', 'Välj en ledtråd och sedan den misstänkte den pekar på. Guldtråd passar. Röd tråd är en motsägelse.']) };
+  text(c, tip.title, x + 15, by + 6, { color: tip.bad ? PAL.red2 : tip.good ? PAL.gold4 : PAL.red3 });
+  para(c, tip.body, x + 15, by + 19, w - 30, { color: PAL.night1 });
+  // kört fast i två minuter: Blot erbjuder en lupp (en gång per fall)
+  if (boardT > 120 && !offered && !talking() && !G.modal) { offered = true; G.show('lupp', { stuck: true }); }
+}
+
+// ---------- anklaga ----------
+function accuse() {
+  const st = cur(), s = cs.suspects.find((q) => q.who === acc.who);
+  play('anklaga');
+  const right = acc.who === cs.culprit, bad = acc.clues.find((id) => fits(cs, id, acc.who) !== 1);
+  if (right && !bad) {
+    st.phase = 'confess'; persist(); music('forhor');
+    talk([['you', L(['It was you, {0}. {1} and {2} leave no doubt.', 'Det var du, {0}. {1} och {2} lämnar inga tvivel.'], firstName(acc.who), L(cs.clues[acc.clues[0]].name), L(cs.clues[acc.clues[1]].name).toLowerCase()), 'happy'], ...cs.confess], finish);
+    return;
+  }
+  if (right) { st.miss++; persist(); talk([[acc.who, L(['Ha! {0} proves nothing against me. Is that all you have?', 'Ha! {0} bevisar ingenting mot mig. Är det allt du har?'], L(cs.clues[bad].name)), 'nervous'], ['you', L(['The instinct may be right, but the proof does not hold. I need two clues that truly point at this person.', 'Känslan kan stämma, men bevisen håller inte. Jag behöver två ledtrådar som verkligen pekar på den här personen.'])]], () => play('miss')); return; }
+  st.wrong++; persist();
+  talk([[acc.who, s.who && L(['Me? Certainly not! Look again, porter.', 'Jag? Verkligen inte! Titta en gång till, portier.']), 'shock'], ['you', L(['That did not hold. Something on the board contradicts it.', 'Det höll inte. Något på tavlan säger emot.'])]], () => { play('miss'); acc = { who: null, clues: [] }; });
+}
+function drawAccuseTab(c, x, y, w, h) {
+  const st = cur();
+  y += 4;
+  text(c, L(['Who did it?', 'Vem gjorde det?']), x + w / 2, y + 2, { align: 'c', color: PAL.gold1 });
+  y += 14;
+  y += suspectCards(c, x, y, w, (s) => { acc.who = acc.who === s.who ? null : s.who; play('nal'); }, acc.who, { expr: (who) => (acc.who === who ? 'nervous' : null) });
+  const bh = h - 14 - 82 - 4;
+  panel(c, x + 4, y, w - 8, bh, 'parch');
+  const ix = x + 12, iw = w - 24;
+  text(c, L(['Prove it with two clues', 'Bevisa det med två ledtrådar']), ix, y + 7, { color: PAL.red3 });
+  const ty = y + 20;
+  st.found.forEach((id, i) => {
+    const sx = ix + i * 30, on = acc.clues.includes(id);
+    const down = hit(sx, ty, 28, 28, () => { if (on) acc.clues = acc.clues.filter((q) => q !== id); else { if (acc.clues.length >= 2) acc.clues.shift(); acc.clues.push(id); } play('nal'); }, { quiet: true });
+    rect(c, sx, ty + (down ? 1 : 0), 28, 28, on ? PAL.red2 : PAL.night0); rect(c, sx + 1, ty + 1 + (down ? 1 : 0), 26, 26, on ? PAL.gold0 : PAL.white);
+    item(c, cs.clues[id].spr, sx + 2, ty + 2 + (down ? 1 : 0));
+  });
+  let sy = ty + 34;
+  const ready = acc.who && acc.clues.length === 2;
+  const line = acc.who
+    ? L(['I accuse {0}', 'Jag anklagar {0}'], firstName(acc.who)) + (acc.clues.length ? L([', because of {0}', ', på grund av {0}'], acc.clues.map((id) => L(cs.clues[id].name).toLowerCase()).join(L([' and ', ' och ']))) : '') + (ready ? '.' : ' …')
+    : L(['Choose a suspect above.', 'Välj en misstänkt här ovanför.']);
+  sy += para(c, line, ix, sy, iw, { color: PAL.night1 }) * LINE + 6;
+  if (st.found.length < 2) para(c, L(['You need at least two clues from the scene.', 'Du behöver minst två ledtrådar från scenen.']), ix, sy, iw, { color: PAL.parch4 });
+  button(c, x + 16, y + bh - 30, w - 32, 22, L(['Accuse!', 'Anklaga!']), accuse, { kind: 'red', icon: 'accuse', disabled: !ready });
+}
+
+// ---------- upplösning och resultat ----------
+function finish() {
+  const st = cur(), daily = !!cs.daily;
+  const hadBefore = daily ? S.daily[cs.daily] : S.solved[cs.id];
+  let stars = 3 - Math.min(2, st.wrong) - (st.hints > 0 ? 1 : 0) - (st.miss >= 3 ? 1 : 0);
+  stars = Math.max(1, stars);
+  const perfect = stars === 3 && st.miss === 0 && st.hints === 0;
+  const rec = { stars, perfect, hints: st.hints, miss: st.miss, clues: st.found.length, t: Date.now(), sec: Math.round((Date.now() - st.t0) / 1000) };
+  const res = { ...rec, daily, first: !hadBefore, rp: 0, parts: [] };
+  markDay();
+  if (!hadBefore) {
+    res.parts.push([L(['Case solved', 'Fallet löst']), stars * 10]);
+    if (perfect) res.parts.push([L(['Flawless', 'Felfritt']), 5]);
+    if (daily && cs.daily === today()) {
+      const sk = bumpStreak(); res.streak = sk;
+      if (sk.n > 1) res.parts.push([L(['{0} days in a row', '{0} dagar i rad'], sk.n), Math.min(10, sk.n)]);
+    }
+    res.rp = res.parts.reduce((a, p) => a + p[1], 0);
+    if (daily) S.daily[cs.daily] = rec; else S.solved[cs.id] = rec;
+    res.rankUp = addRP(res.rp);
+    if (!daily && cs.trophy) res.trophy = cs.trophy;
+  } else if (!daily && stars > (hadBefore.stars || 0)) { S.solved[cs.id] = { ...hadBefore, ...rec }; }
+  S.cur = null; S.happy = (S.happy | 0) + 1;
+  const firstWin = !S.seen.firstCase;
+  S.seen.firstCase = 1;
+  persist();
+  result = { ...res, t: G.t, firstWin };
+  G.st8(firstWin ? 'forsta_vinst' : daily ? 'dagsfall_lost' : 'fall_lost');
+  if (cs.id === 'l1') G.st8('intro_klar');
+  if (cs.id === 'l8' && res.first) G.st8('lykt_klar');
+  play('lost'); music(null);
+  G.onSolved?.(cs, result);
+}
+function drawResult(c, x, y, w, h) {
+  const a = G.t - result.t;
+  fillPat(c, 'night', 0, 0, V.W, V.H);
+  drawScene(c, cs.scene, x, y, w, G.t);
+  rect(c, x, y, w, 136, 'rgba(18,17,31,0.55)');
+  // sigillet slår ner
+  const sy = y + 30, drop = Math.max(0, 1 - a * 5);
+  const sx = x + w / 2 - 16;
+  if (a > 0.2 && a < 0.26 && !result.stamped) { result.stamped = true; play('sigill'); }
+  drawSeal(c, sx, sy - drop * 30, result.perfect);
+  text(c, L(['CASE CLOSED', 'FALLET LÖST']), x + w / 2, y + 74, { align: 'c', color: PAL.gold1, scale: 2, outline: PAL.night0 });
+  text(c, L(cs.title), x + w / 2, y + 100, { align: 'c', color: PAL.parch0, outline: PAL.night0 });
+  for (let i = 0; i < 3; i++) if (a > 0.5 + i * 0.25) text(c, i < result.stars ? '★' : '☆', x + w / 2 - 30 + i * 22, y + 116, { color: i < result.stars ? PAL.gold2 : PAL.fog1, scale: 2, outline: PAL.night0 });
+  let py = y + 144;
+  panel(c, x + 6, py, w - 12, h - 150 - 30, 'parch');
+  const ix = x + 16, iw = w - 32;
+  py += 8;
+  text(c, L(['{0} clues · {1} hints · {2} missteps', '{0} ledtrådar · {1} tips · {2} felsteg'], result.clues, result.hints, result.miss), x + w / 2, py, { align: 'c', color: PAL.parch4 });
+  py += 15;
+  if (result.first) {
+    for (const [label, n] of result.parts) { text(c, label, ix, py, { color: PAL.night1 }); text(c, '+' + n, ix + iw, py, { align: 'r', color: PAL.teal2 }); py += LINE; }
+    rect(c, ix, py, iw, 1, PAL.parch2); py += 3;
+    text(c, L(['Rank points', 'Rangpoäng']), ix, py, { color: PAL.red3 }); text(c, '+' + result.rp, ix + iw, py, { align: 'r', color: PAL.red3 }); py += LINE + 4;
+    if (result.trophy) { item(c, result.trophy, ix, py); para(c, L(['New for the office: {0}', 'Nytt till kontoret: {0}'], L(cs.trophyName)), ix + 20, py + 3, iw - 20, { color: PAL.night1 }); py += 20; }
+    if (result.streak?.froze) { icon(c, 'freeze', ix, py - 3); para(c, L(['Your weekly freeze saved the streak!', 'Veckans frysskydd räddade sviten!']), ix + 20, py + 1, iw - 20, { color: PAL.blue2 }); py += 16; }
+  } else para(c, L(['Solved again, just for practice. No new rank points.', 'Löst igen, bara för övnings skull. Inga nya rangpoäng.']), ix, py, iw, { color: PAL.night1 });
+  // den skyldige, sist på bladet
+  const by0 = y + h - 26 - 12;
+  if (by0 - py > 64) {
+    py += 4; rect(c, ix, py, iw, 1, PAL.parch2); py += 6;
+    rect(c, ix - 1, py - 1, 50, 50, PAL.night0); rect(c, ix, py, 48, 48, PAL.night2);
+    portrait(c, cs.culprit, a % 4 < 2 ? 'nervous' : 'happy', ix, py);
+    text(c, L(['It was {0}', 'Det var {0}'], CAST[cs.culprit].name), ix + 56, py + 2, { color: PAL.red3 });
+    const last = cs.confess?.filter((l) => l[0] === cs.culprit).pop();
+    if (last) { const ls = wrap('“' + L(last[1]) + '”', iw - 56).slice(0, Math.max(1, Math.floor((by0 - py - 16) / LINE))); ls.forEach((ln, i) => text(c, ln, ix + 56, py + 15 + i * LINE, { color: PAL.parch4 })); }
+  }
+  const by = y + h - 26, half = (w - 28) >> 1;
+  if (result.daily) button(c, x + 8, by, half, 22, L(['Share', 'Dela']), () => G.share?.(cs, result), { kind: 'teal', icon: 'share' });
+  button(c, result.daily ? x + 16 + half : x + 8, by, result.daily ? half + 4 : w - 16, 22, L(['Continue', 'Fortsätt']), () => { const r = result; result = null; G.talkTop = null; music('meny'); ambience('amb_natt'); G.go('home'); G.afterResult?.(cs, r); }, { kind: 'gold' });
+}
+export function drawSeal(c, x, y, gold) {
+  const src = img(assets.ui[gold ? 'seal_gold' : 'seal']);
+  if (src) { c.drawImage(src, Math.round(x), Math.round(y)); return; }
+  const a = gold ? PAL.gold2 : PAL.red2, b = gold ? PAL.gold4 : PAL.red3;
+  rect(c, x + 6, y + 2, 20, 28, b); rect(c, x + 2, y + 6, 28, 20, b); rect(c, x + 7, y + 4, 18, 24, a); rect(c, x + 4, y + 7, 24, 18, a);
+  rect(c, x + 15, y + 9, 2, 14, PAL.white); rect(c, x + 12, y + 11, 8, 2, PAL.white);
+}
+
+// ---------- luppen (tips) ----------
+export function useLupp(kind) {
+  const st = cur();
+  if (!cs || !st || S.lupps < 1) return false;
+  if (kind === 'clue') {
+    const o = cs.objects.find((q) => q.clue && !found(q.clue));
+    if (!o) return false;
+    st.hintAt = o.at; tab = 'scene';
+    info = { title: L(['Blot purrs', 'Blot spinner']), body: L(['The lupp glints over something you missed. Look where the gold frame is.', 'Luppen glimmar över något du missat. Titta där guldramen är.']) };
+  } else {
+    const inn = cs.suspects.filter((s) => s.who !== cs.culprit && !st.struck.includes(s.who) && !Object.values(st.links).some((l) => l[s.who] === 0));
+    if (!inn.length) return false;
+    st.struck.push(inn[0].who);
+    info = { title: L(['Blot sniffs', 'Blot nosar']), body: L(['Through the lupp it is plain: {0} had nothing to do with it.', 'Genom luppen syns det tydligt: {0} hade ingenting med saken att göra.'], firstName(inn[0].who)) };
+  }
+  S.lupps--; st.hints++; persist(); play('lupp');
+  return true;
+}
+export const luppChoices = () => {
+  const st = cur();
+  if (!cs || !st) return { clue: false, suspect: false };
+  return { clue: cs.objects.some((q) => q.clue && !found(q.clue)), suspect: cs.suspects.some((s) => s.who !== cs.culprit && !st.struck.includes(s.who) && !Object.values(st.links).some((l) => l[s.who] === 0)) };
+};
+
+// ---------- hela skärmen ----------
+const TABS = [['scene', ['Scene', 'Scen']], ['suspects', ['Suspects', 'Förhör']], ['board', ['Board', 'Tavlan']], ['accuse', ['Accuse', 'Anklaga']]];
+export function drawCase(c, dt) {
+  if (!cs || (!S.cur && !result)) { G.go('home'); return; }
+  const x = V.cx, w = V.cw, top = V.top;
+  fillPat(c, 'night', 0, 0, V.W, V.H);
+  if (result) { drawResult(c, x, top + 4, w, V.H - top - V.bot - 8); return; }
+  const st = cur();
+  // huvudraden
+  iconButton(c, x + 4, top + 2, 'back', () => G.show('pause'), { size: 20 });
+  const label = cs.daily ? L(['Daily case {0}', 'Dagens fall {0}'], cs.n) : L(['Case {0}', 'Fall {0}'], cs.n);
+  text(c, label, x + 30, top + 2, { color: PAL.fog2 });
+  text(c, L(cs.title), x + 30, top + 13, { color: PAL.gold1 });
+  iconButton(c, x + w - 26, top + 2, 'lupp', () => G.show('lupp'), { size: 20, badge: S.lupps });
+  const y0 = top + 26, tabH = 30, h = V.H - V.bot - tabH - y0;
+  G.talkTop = y0 + 136 + 34;
+  if (st.phase === 'intro' || st.phase === 'confess') {
+    drawScene(c, cs.scene, x, y0, w, G.t);
+    rect(c, x, y0 + 136, w, 2, PAL.night0);
+    if (st.phase === 'confess' && !talking()) finish();
+    return;
+  }
+  if (tab === 'scene') drawSceneTab(c, x, y0, w, h);
+  else if (tab === 'suspects') drawSuspectsTab(c, x, y0, w, h);
+  else if (tab === 'board') drawBoardTab(c, x, y0, w, h, dt);
+  else drawAccuseTab(c, x, y0, w, h);
+  // flikraden
+  const ty = V.H - V.bot - tabH, tw = Math.floor(w / 4);
+  rect(c, 0, ty, V.W, tabH + V.bot, PAL.night0); rect(c, 0, ty, V.W, 1, PAL.night3);
+  TABS.forEach(([id, name], i) => {
+    const tx = x + i * tw, on = tab === id;
+    if (on) { rect(c, tx + 2, ty + 1, tw - 4, tabH - 2, PAL.night2); rect(c, tx + 2, ty + 1, tw - 4, 2, PAL.gold2); }
+    icon(c, id, tx + (tw >> 1) - 8, ty + 3);
+    text(c, L(name), tx + (tw >> 1), ty + 19, { align: 'c', color: on ? PAL.gold1 : PAL.fog1 });
+    const dot = (id === 'suspects' && st.found.length > 0 && !Object.keys(st.shown).length) || (id === 'board' && st.found.length >= 2 && !Object.keys(st.links).length) || (id === 'accuse' && Object.values(st.links).some((l) => Object.values(l).includes(1)) && Object.values(st.links).some((l) => Object.values(l).includes(0)));
+    if (dot && !on) { rect(c, tx + (tw >> 1) + 6, ty + 3, 5, 5, PAL.night0); rect(c, tx + (tw >> 1) + 7, ty + 4, 3, 3, PAL.red1); }
+    hit(tx, ty, tw, tabH + V.bot, () => { if (tab !== id) { tab = id; info = null; pick = null; boardT = 0; play('sida'); } }, { quiet: true });
+  });
+}
+export const _play = { get tab() { return tab; }, set tab(v) { tab = v; }, get result() { return result; }, finish };
