@@ -173,21 +173,21 @@ M.pause = (c) => {
 };
 
 M.lupp = (c, d) => {
-  const r = modal(c, 200, 164, L(['The lupp', 'Luppen']), G.close);
+  const r = modal(c, 200, 164, L(['The magnifier', 'Luppen']), G.close);
   portrait(c, 'blot', Math.floor(G.t * 0.8) % 4 ? 'neutral' : 'blink', r.x, r.y - 2);
-  para(c, d.stuck ? L(['Stuck? Blot can lend you a lupp.', 'Kört fast? Blot kan låna dig en lupp.']) : L(['A lupp shows what you missed. Every case can be solved without one.', 'En lupp visar det du missat. Varje fall går att lösa utan.']), r.x + 52, r.y + 2, r.w - 54, { color: PAL.night1 });
+  para(c, d.stuck ? L(['Stuck? Blot can lend you a magnifier.', 'Kört fast? Blot kan låna dig en lupp.']) : L(['A magnifier shows what you missed. Every case can be solved without one.', 'En lupp visar det du missat. Varje fall går att lösa utan.']), r.x + 52, r.y + 2, r.w - 54, { color: PAL.night1 });
   icon(c, 'lupp', r.x + 52, r.y + 36); text(c, L(['You have {0}', 'Du har {0}'], S.lupps), r.x + 70, r.y + 41, { color: PAL.red3 });
   const ch = luppChoices(), none = S.lupps < 1;
   const use = (k) => { if (useLupp(k)) G.close(); };
   button(c, r.x + 2, r.y + 58, r.w - 4, 24, L(['Show a missed clue', 'Visa en missad ledtråd']), () => use('clue'), { kind: 'gold', icon: 'scene', disabled: none || !ch.clue });
   button(c, r.x + 2, r.y + 86, r.w - 4, 24, L(['Rule out a suspect', 'Stryk en misstänkt']), () => use('suspect'), { kind: 'gold', icon: 'suspects', disabled: none || !ch.suspect });
-  button(c, r.x + 2, r.y + 118, r.w - 4, 22, none ? L(['Get more lupps', 'Skaffa fler luppar']) : L(['More lupps', 'Fler luppar']), () => { G.modal = 'shop'; G.mdata = { mark: 'lupps8' }; }, { kind: none ? 'teal' : 'parch', icon: 'shop' });
+  button(c, r.x + 2, r.y + 118, r.w - 4, 22, none ? L(['Get more magnifiers', 'Skaffa fler luppar']) : L(['More magnifiers', 'Fler luppar']), () => { G.modal = 'shop'; G.mdata = { mark: 'lupps8' }; }, { kind: none ? 'teal' : 'parch', icon: 'shop' });
 };
 
 const PTEXT = {
-  license: { name: ['Detective\'s Licence', 'Detektivlicensen'], desc: ['Every case file, now and to come, the whole archive of past daily cases and 3 lupps every week.', 'Alla fallmappar, nu och framöver, hela arkivet med gamla dagsfall och 3 luppar varje vecka.'] },
+  license: { name: ['Detective License', 'Detektivlicensen'], desc: ['Every case file, now and to come, the whole archive of past daily cases and 3 magnifiers every week.', 'Alla fallmappar, nu och framöver, hela arkivet med gamla dagsfall och 3 luppar varje vecka.'] },
   harbor: { name: ['Case File: The Harbor', 'Fallmapp: Hamnen'], desc: ['Ten handmade cases among masts and crates, with the mystery of the lighthouse log.', 'Tio handgjorda fall bland master och lådor, med gåtan om fyrens loggbok.'] },
-  lupps8: { name: ['Box of Lupps', 'Luppask'], desc: ['8 lupps. Each shows a missed clue or rules out a suspect.', '8 luppar. Var och en visar en missad ledtråd eller stryker en misstänkt.'] },
+  lupps8: { name: ['Pouch of Magnifiers', 'Luppask'], desc: ['8 magnifiers. Each shows a missed clue or rules out a suspect.', '8 luppar. Var och en visar en missad ledtråd eller stryker en misstänkt.'] },
 };
 export const productName = (k) => L(PTEXT[k].name);
 let buying = null;
@@ -196,7 +196,7 @@ async function doBuy(k) {
   buying = k;
   const res = await buy(k);
   buying = null;
-  if (res === 'ok') { play('kop'); G.show('reward', { icon: PRODUCTS[k].icon, title: L(PTEXT[k].name), body: k === 'lupps8' ? L(['8 lupps added. You now have {0}.', '8 luppar tillagda. Du har nu {0}.'], S.lupps) : k === 'harbor' ? L(['The Harbor is open on the town map.', 'Hamnen är öppen på stadskartan.']) : L(['Everything is unlocked, and 3 lupps arrive every week.', 'Allt är upplåst, och 3 luppar kommer varje vecka.']) }); } else if (res === 'web') say1(L(['Purchases are made in the iPhone app.', 'Köp görs i iPhone-appen.'])); else if (res === 'pending') say1(L(['Waiting for approval.', 'Väntar på godkännande.'])); else if (res === 'error') say1(L(['The purchase did not go through.', 'Köpet gick inte igenom.']), 'bad');
+  if (res === 'ok') { play('kop'); G.show('reward', { icon: PRODUCTS[k].icon, title: L(PTEXT[k].name), body: k === 'lupps8' ? L(['8 magnifiers added. You now have {0}.', '8 luppar tillagda. Du har nu {0}.'], S.lupps) : k === 'harbor' ? L(['The Harbor is open on the town map.', 'Hamnen är öppen på stadskartan.']) : L(['Everything is unlocked, and 3 magnifiers arrive every week.', 'Allt är upplåst, och 3 luppar kommer varje vecka.']) }); } else if (res === 'web') say1(L(['Purchases are made in the iPhone app.', 'Köp görs i iPhone-appen.'])); else if (res === 'pending') say1(L(['Waiting for approval.', 'Väntar på godkännande.'])); else if (res === 'error') say1(L(['The purchase did not go through.', 'Köpet gick inte igenom.']), 'bad');
 }
 M.shop = (c, d) => {
   const r = modal(c, 240, 318, L(['Shop', 'Butik']), G.close);
@@ -230,11 +230,11 @@ M.gift = (c) => {
     if (now) glow(c, cx + ww / 2, cy + 30, 22 + Math.sin(G.t * 4) * 2, '#f2b134', 1.2);
     text(c, L(['Day {0}', 'Dag {0}'], i + 1), cx + ww / 2, cy + 5, { align: 'c', color: now ? PAL.red3 : PAL.fog2 });
     icon(c, g.lupps ? 'lupp' : 'star', cx + ww / 2 - 8, cy + 20);
-    text(c, [g.lupps ? `${g.lupps} ${L(g.lupps > 1 ? ['lupps', 'luppar'] : ['lupp', 'lupp'])}` : '', g.rp ? `${g.rp} p` : ''].filter(Boolean).join(' + '), cx + ww / 2, cy + 42, { align: 'c', color: now ? PAL.night1 : PAL.parch0 });
+    text(c, [g.lupps ? `${g.lupps} ${L(g.lupps > 1 ? ['magnifiers', 'luppar'] : ['magnifier', 'lupp'])}` : '', g.rp ? `${g.rp} p` : ''].filter(Boolean).join(' + '), cx + ww / 2, cy + 42, { align: 'c', color: now ? PAL.night1 : PAL.parch0 });
     if (took) { rect(c, cx + 1, cy + 1, ww - 2, chh - 2, 'rgba(18,17,31,0.6)'); icon(c, 'check', cx + ww / 2 - 8, cy + 22); }
   });
   const by2 = r.y + 18 + 2 * (chh + 4) + 2;
-  if (ready) button(c, r.x + 20, by2, r.w - 40, 24, L(['Collect', 'Ta emot']), () => { const g = takeGift(); if (!g) return; play('gava'); G.st8('gava'); G.modal = null; G.show('reward', { icon: g.lupps ? 'lupp' : 'star', title: L(['Day {0}', 'Dag {0}'], g.day), body: [g.lupps ? L(['{0} lupps', '{0} luppar'], g.lupps) : '', g.rp ? L(['{0} rank points', '{0} rangpoäng'], g.rp) : ''].filter(Boolean).join(' + ') }); if (g.rankUp) G.show('rankup', g.rankUp); }, { kind: 'gold', icon: 'gift' });
+  if (ready) button(c, r.x + 20, by2, r.w - 40, 24, L(['Collect', 'Ta emot']), () => { const g = takeGift(); if (!g) return; play('gava'); G.st8('gava'); G.modal = null; G.show('reward', { icon: g.lupps ? 'lupp' : 'star', title: L(['Day {0}', 'Dag {0}'], g.day), body: [g.lupps ? L(['{0} magnifiers', '{0} luppar'], g.lupps) : '', g.rp ? L(['{0} rank points', '{0} rangpoäng'], g.rp) : ''].filter(Boolean).join(' + ') }); if (g.rankUp) G.show('rankup', g.rankUp); }, { kind: 'gold', icon: 'gift' });
   else para(c, L(['Come back tomorrow for the next card. A missed day never takes anything away.', 'Kom tillbaka i morgon för nästa kort. En missad dag tar aldrig bort något.']), r.x + 4, by2 + 2, r.w - 8, { color: PAL.parch4, align: 'c' });
 };
 
@@ -249,7 +249,7 @@ M.reward = (c, d) => {
   button(c, r.x + 40, r.y + r.h - 22, r.w - 80, 22, 'OK', G.close, { kind: 'gold' });
 };
 M.rankup = (c, i) => {
-  M.reward(c, { rank: i, title: L(['New rank: {0}', 'Ny rang: {0}'], L(RANKS[i].name)), body: i === 2 ? L(['Quillmoor tips its hat. The Detective\'s Licence is waiting in the shop.', 'Quillmoor lyfter på hatten. Detektivlicensen väntar i butiken.']) : L(['Quillmoor is starting to talk about you.', 'Quillmoor har börjat prata om dig.']) });
+  M.reward(c, { rank: i, title: L(['New rank: {0}', 'Ny rang: {0}'], L(RANKS[i].name)), body: i === 2 ? L(['Quillmoor tips its hat. The Detective License is waiting in the shop.', 'Quillmoor lyfter på hatten. Detektivlicensen väntar i butiken.']) : L(['Quillmoor is starting to talk about you.', 'Quillmoor har börjat prata om dig.']) });
 };
 
 M.daily = (c) => {
@@ -307,7 +307,7 @@ M.archive = (c) => {
   const r = modal(c, 236, 330, L(['Archive', 'Arkivet']), G.close);
   const lic = owns('license');
   let y = r.y;
-  if (!lic) { y += para(c, L(['Past daily cases open with the Detective\'s Licence. Today\'s case is always free.', 'Gamla dagsfall öppnas med Detektivlicensen. Dagens fall är alltid gratis.']), r.x + 2, y, r.w - 4, { color: PAL.night1 }) * LINE + 3; button(c, r.x, y, r.w, 22, L(PTEXT.license.name) + ' · ' + priceText('license'), () => { G.modal = 'shop'; G.mdata = { mark: 'license' }; }, { kind: 'gold', icon: 'quill' }); y += 27; }
+  if (!lic) { y += para(c, L(['Past daily cases open with the Detective License. Today\'s case is always free.', 'Gamla dagsfall öppnas med Detektivlicensen. Dagens fall är alltid gratis.']), r.x + 2, y, r.w - 4, { color: PAL.night1 }) * LINE + 3; button(c, r.x, y, r.w, 22, L(PTEXT.license.name) + ' · ' + priceText('license'), () => { G.modal = 'shop'; G.mdata = { mark: 'license' }; }, { kind: 'gold', icon: 'quill' }); y += 27; }
   const days = Math.min(60, Math.max(1, dayNumber(today()))), rowH = 26, off = scroll(c, 'archive', r.x, y, r.w, r.y + r.h - y, days * rowH);
   for (let i = 0; i < days; i++) {
     const yy = y + i * rowH - off;

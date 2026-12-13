@@ -63,7 +63,7 @@ async function boot() {
   startNotify(() => { if (G.screen !== 'case' && !talking()) resumeOrDaily(); });
   ambience('amb_natt');
   // första starten går rakt in i första fallet (ingen inloggning, inga frågor)
-  if (isNew && !S.seen.firstCase && CASES.lantern[0]) { persist(); startCase(CASES.lantern[0]); } else if (weeklyLupps()) G.show('reward', { icon: 'lupp', title: L(['Weekly lupps', 'Veckans luppar']), body: L(['3 lupps from your Detective\'s Licence.', '3 luppar från din Detektivlicens.']) });
+  if (isNew && !S.seen.firstCase && CASES.lantern[0]) { persist(); startCase(CASES.lantern[0]); } else if (weeklyLupps()) G.show('reward', { icon: 'lupp', title: L(['Weekly magnifiers', 'Veckans luppar']), body: L(['3 lupps from your Detective License.', '3 luppar från din Detektivlicens.']) });
   // djuplänk quillmoor://v/<kod> lägger till en kompis
   try {
     const App = window.Capacitor?.Plugins?.App;

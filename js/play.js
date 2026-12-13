@@ -435,12 +435,12 @@ export function useLupp(kind) {
     const o = cs.objects.find((q) => q.clue && !found(q.clue));
     if (!o) return false;
     st.hintAt = o.at; tab = 'scene';
-    info = { title: L(['Blot purrs', 'Blot spinner']), body: L(['The lupp glints over something you missed. Look where the gold frame is.', 'Luppen glimmar över något du missat. Titta där guldramen är.']) };
+    info = { title: L(['Blot purrs', 'Blot spinner']), body: L(['The magnifier glints over something you missed. Look where the gold frame is.', 'Luppen glimmar över något du missat. Titta där guldramen är.']) };
   } else {
     const inn = cs.suspects.filter((s) => s.who !== cs.culprit && !st.struck.includes(s.who) && !Object.values(st.links).some((l) => l[s.who] === 0));
     if (!inn.length) return false;
     st.struck.push(inn[0].who);
-    info = { title: L(['Blot sniffs', 'Blot nosar']), body: L(['Through the lupp it is plain: {0} had nothing to do with it.', 'Genom luppen syns det tydligt: {0} hade ingenting med saken att göra.'], firstName(inn[0].who)) };
+    info = { title: L(['Blot sniffs', 'Blot nosar']), body: L(['Through the magnifier it is plain: {0} had nothing to do with it.', 'Genom luppen syns det tydligt: {0} hade ingenting med saken att göra.'], firstName(inn[0].who)) };
   }
   S.lupps--; st.hints++; persist(); play('lupp');
   return true;
