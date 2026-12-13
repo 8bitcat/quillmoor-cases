@@ -7,7 +7,9 @@ import { L, LANG } from './i18n.js';
 import { S, isNew, persist, markDay, rank, streakNow, weeklyLupps, today, owns } from './state.js';
 import { RANKS } from './data.js';
 import { drawCase, startCase, currentCase } from './play.js';
-import { drawHome, drawMap, drawOffice, drawModal, addCases, CASES, resumeOrDaily, productName } from './screens.js';
+import { drawHome, drawMap, drawOffice, drawModal, addCases, CASES, resumeOrDaily, productName, openCase } from './screens.js';
+import { fits } from './cases.js';
+import { dailyCase } from './gen.js';
 import { unlock, music, ambience, play } from './sound.js';
 import { startShop } from './shop.js';
 import { startNotify, canAsk } from './notify.js';
@@ -91,4 +93,4 @@ function frame(now) {
 }
 requestAnimationFrame(frame);
 // för proven (tools/*.mjs)
-window.__qm = { G, S, V, CASES, currentCase, persist, resumeOrDaily, get ready() { return ready; } };
+window.__qm = { G, S, V, CASES, currentCase, persist, resumeOrDaily, openCase, talking, fits, dailyCase, get ready() { return ready; } };

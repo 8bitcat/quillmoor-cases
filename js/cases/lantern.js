@@ -366,6 +366,6 @@ export const lantern = [
       ['hattie', [`Soup for life, girl. And a bed upstairs, if you will have it. Porter, wake that constable and tell him the Inkhorn is staying exactly where it is.`, `Soppa livet ut, flicka. Och en säng på övervåningen, om du vill ha den. Portier, väck konstapeln och tala om för honom att Bläckhornet står kvar precis där det står.`], 'happy'],
       ['you', [`Juno slid one last blotted note across the counter, signed this time: "P.S. The lighthouse log is missing pages. Fancy the harbour, porter? J." And the little quill.`, `Juno sköt en sista fläckig lapp över disken, undertecknad den här gången: «P.S. Fyrens loggbok saknar sidor. Sugen på hamnen, portier? J.» Och den lilla fjäderpennan.`]],
     ],
-    trophy: 'trophy_10', trophyName: [`The Golden Quill`, `Guldpennan`],
+    trophy: 'trophy_8', trophyName: [`The Sealed Deed of Gift`, `Gåvobrevet med sigill`],
   },
 ];

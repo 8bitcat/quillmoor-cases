@@ -31,6 +31,7 @@ const inside = (px, py, x, y, w, h) => px >= x && px < x + w && py >= y && py < 
 export function block() { barrier = hits.length; }
 export function end() {
   const tp = P.tap; P.tap = null;
+  if (window.__prov && window.__qm) window.__qm.hits = hits.slice(barrier).map((h) => ({ x: h.x, y: h.y, w: h.w, h: h.h }));
   if (!tp) return;
   for (let i = hits.length - 1; i >= barrier; i--) {
     const h = hits[i];

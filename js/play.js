@@ -30,6 +30,24 @@ export function startCase(c, replay = false) {
 export function leaveCase() { G.talkTop = null; persist(); music('meny'); ambience('amb_natt'); G.go('home'); }
 
 // ---------- scenen ----------
+// En fast sak som inte finns i scenens bild (t.ex. «hyllan» i bageriet) ställs som ett föremål på en ledig plats.
+const STAND_IN = { shelf: 'coat_hook', lamp: 'candlestick', table: 'stool', desk: 'book_stack', crate: 'crate_small', barrel: 'barrel_small', sack: 'sack', counter: 'basket', rope: 'rope_knot', clock: 'pocketwatch', window: 'broken_glass', door: 'key' };
+const WANT = { shelf: 'wall', lamp: 'table', table: 'table', desk: 'table', counter: 'table' };
+function settle(c) {
+  const sc = assets.scenes[c.scene];
+  if (!sc?.spots || c.settled) return;
+  c.settled = true;
+  const free = sc.spots.filter((p) => !c.objects.some((o) => o.at === p.id));
+  for (const o of c.objects) {
+    if (SPOTS.includes(o.at) || sc.fixtures?.some((f) => f.id === o.at)) continue;
+    const want = WANT[o.at] || 'floor';
+    let i = free.findIndex((p) => p.on === want); if (i < 0) i = free.findIndex((p) => p.on !== 'wall'); if (i < 0) i = 0;
+    const p = free.splice(i, 1)[0];
+    if (!p) continue;
+    o.spr ||= STAND_IN[o.at] || (o.clue && c.clues[o.clue].spr) || 'crate_small';
+    o.at = p.id;
+  }
+}
 function placeOf(o, ox, y0) {
   const sc = assets.scenes[cs.scene];
   if (SPOTS.includes(o.at)) {
@@ -62,8 +80,10 @@ function drawSceneTab(c, x, y, w, h) {
   const { ox } = drawScene(c, cs.scene, x, y, w, G.t);
   const st = cur();
   c.save(); c.beginPath(); c.rect(x, y, w, 136); c.clip();
-  for (const o of cs.objects) {
-    const p = placeOf(o, ox, y);
+  settle(cs);
+  // stora ytor först, så att små saker som ligger framför dem går att trycka på
+  const order = cs.objects.map((o) => [o, placeOf(o, ox, y)]).sort((q, r) => r[1].w * r[1].h - q[1].w * q[1].h);
+  for (const [o, p] of order) {
     if (o.spr && SPOTS.includes(o.at)) {
       rect(c, p.x + 5, p.y + 22, 14, 2, 'rgba(10,9,20,0.35)');
       item(c, o.spr, p.x, p.y);
