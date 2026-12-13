@@ -9,3 +9,16 @@
 - 2026-12-13 Förhör: två ledtrådar får visas per misstänkt och fall (ett riktigt val, annars räcker det att visa allt för alla). Varje fall går att lösa utan att visa något.
 - 2026-12-13 Språk i 1.0: engelska och svenska (konceptets råd, mycket text).
 - 2026-12-13 Kompisar: sexsiffrig kod, smeknamn ur fast lista (ingen textinmatning, inga konton). Egen server quillmoor.8bitcat.io.
+
+## 13 dec, kväll
+- **Priser:** $6.99 (licensen), $2.99 (Hamnen), $1.99 (luppask) – närmaste nivåer till konceptets 79/39/22 kr. Alla länder utom Kina.
+- **Längd:** förenklad till lång/kort, så att den syns i figurerna och går att läsa av i förhöret.
+- **Delning utan nya tillägg:** resultatbilden delas med webbvyns egen delningsruta (navigator.share). Inga extra Capacitor-tillägg, så bygget blir samma som School Tycoons.
+- **Fasta saker som saknas i en scenbild** (t.ex. «hyllan» i bageriet) ställs som föremål på en ledig plats. Speltestet med riktiga tryck (tools/play-test.mjs) hittade felet; alla 18 fall + dagsfall går nu att spela klart.
+- **Troféer:** l8 behåller trofé 8 (gåvobrevet), Hamnen har 9–18.
+- **Engelska:** «lupp» heter «magnifier» i spelet och «Magnifying Glasses» i butiken.
+- **App Privacy:** Gameplay Content + User ID (appens funktion, ej kopplat) för kompiskoden, Product Interaction + Device ID (analys) för statistiken. Ingen spårning.
+- **«Nollställ min kod»** i inställningarna raderar allt om installationen på servern (integritetssidan lovar det).
+- **Kategori:** Spel → Pussel, Casual. Ålder 4+.
+- **Ljudet:** AI-ljudet står på plats 19 i grafikkortskön (flera timmar). Bygge 1 går till TestFlight med spelets inbyggda toner. Inskicket till App Review väntar tills AI-ljudet är inne (grundregel 3), och då görs ett nytt bygge.
+- **GitHub:** repot 8bitcat/quillmoor-cases är publikt (krävs för GitHub Pages: integritetssidan och självuppdateringen), som School Tycoon.
