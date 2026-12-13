@@ -287,6 +287,20 @@ function drawBoardTab(c, x, y, w, h, dt) {
   const tip = info || { title: L(['The board', 'Tavlan']), body: L(['Pick a clue, then the suspect it points to. A gold thread fits. A red thread is a contradiction.', 'Välj en ledtråd och sedan den misstänkte den pekar på. Guldtråd passar. Röd tråd är en motsägelse.']) };
   text(c, tip.title, x + 15, by + 6, { color: tip.bad ? PAL.red2 : tip.good ? PAL.gold4 : PAL.red3 });
   para(c, tip.body, x + 15, by + 19, w - 30, { color: PAL.night1 });
+  // trådarna hittills, som en lista på lappen
+  let ly = by + 19 + wrap(tip.body, w - 30).length * LINE + 5;
+  const rows = [];
+  for (const id of st.found) for (const s of cs.suspects) { const f = st.links[id]?.[s.who]; if (f != null) rows.push([id, s.who, f]); }
+  if (rows.length && ly + 14 < by + bh) {
+    rect(c, x + 15, ly, w - 30, 1, PAL.parch2); ly += 5;
+    for (const [id, who, f] of rows) {
+      if (ly + LINE > by + bh - 4) break;
+      rect(c, x + 16, ly + 3, 5, 2, f ? PAL.gold3 : PAL.red2);
+      text(c, `${L(cs.clues[id].name)} → ${firstName(who)}`, x + 25, ly, { color: f ? PAL.night1 : PAL.parch4 });
+      text(c, f ? '✓' : '✗', x + w - 22, ly, { color: f ? PAL.teal2 : PAL.red2 });
+      ly += LINE;
+    }
+  }
   // kört fast i två minuter: Blot erbjuder en lupp (en gång per fall)
   if (boardT > 120 && !offered && !talking() && !G.modal) { offered = true; G.show('lupp', { stuck: true }); }
 }
@@ -452,7 +466,7 @@ export function drawCase(c, dt) {
   text(c, L(cs.title), x + 30, top + 13, { color: PAL.gold1 });
   iconButton(c, x + w - 26, top + 2, 'lupp', () => G.show('lupp'), { size: 20, badge: S.lupps });
   const y0 = top + 26, tabH = 30, h = V.H - V.bot - tabH - y0;
-  G.talkTop = y0 + 136 + 34;
+  G.talkTop = tab === 'scene' ? y0 + 136 + 34 : null;
   if (st.phase === 'intro' || st.phase === 'confess') {
     drawScene(c, cs.scene, x, y0, w, G.t);
     rect(c, x, y0 + 136, w, 2, PAL.night0);

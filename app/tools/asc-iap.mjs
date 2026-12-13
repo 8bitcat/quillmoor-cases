@@ -1,11 +1,11 @@
-// School Tycoons köp i App Store Connect via App Store Connect API (nyckeln "Codemagic", App Manager) – kopierad från
+// Quillmoor Cases köp i App Store Connect via App Store Connect API (nyckeln "Codemagic", App Manager) – kopierad från
 // santa-surfer/app/tools/asc-iap.mjs. Priser i USD med USA som basland (Apple räknar om övriga länder), närmaste nivå
 // till kronpriserna i docs/SPELIDE.md §6. Alla länder utom Kina. Spelets sida: js/kop.js (PRODUCTS) + js/shop.js.
 // Nyckelfilen läses bara här för att signera anropen – den skrivs aldrig ut. Verktyget skickar aldrig in något
 // (köpen följer med 1.0 i samma reviewSubmission: node app/tools/asc-app.mjs skicka).
 //   node app/tools/asc-iap.mjs lista            vad som finns: produkter, språk, pris, länder, bild
 //   node app/tools/asc-iap.mjs allt             skapa det som saknas: produkter, språk, pris, länder, bild, Review Notes
-//   node app/tools/asc-iap.mjs bild <fil> [del av produkt-id]   byt/lägg granskningsbild (JPEG 2208×1242)
+//   node app/tools/asc-iap.mjs bild <fil> [del av produkt-id]   byt/lägg granskningsbild (JPEG 1242×2208)
 //   node app/tools/asc-iap.mjs not "<text>"     Review Notes på alla köp (ersätter)
 //   node app/tools/asc-iap.mjs versioner        köpens versioner och läge
 import fs from 'fs';
@@ -14,10 +14,10 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const HAR = path.dirname(fileURLToPath(import.meta.url)), STORE = path.join(HAR, '..', 'store');
-const ISS = '08e19ca3-bbeb-4a09-8096-06f1e3eb6e4b', KID = '94H7H2CY53', APP = '6846571825';   // School Tycoon
+const ISS = '08e19ca3-bbeb-4a09-8096-06f1e3eb6e4b', KID = '94H7H2CY53', APP = '6846835917';   // Quillmoor Cases
 const KEYFILE = 'C:/Users/palss/Downloads/AuthKey_94H7H2CY53.p8';
 const BILD = path.join(STORE, 'iap', 'granskning.jpg');   // butiken i spelet, iPhone 2208×1242 (tools/iap-bild.mjs)
-const REVIEW = 'Open the shop with the bag button on the start screen, or the bag button at the top right during the game. Everything: Starter Pack + Research Grant + Top Candidates in one purchase. Starter Pack: 5,000 kr in-game money + the Golden Apple statue, which can be placed for free from DECORATE (+happiness, +reputation). Research Grant: the lab researches 50 % faster. Top Candidates: one applicant with five stars is always on the STAFF list. School funds add in-game money (kr) to the current school. Non-consumables can be restored with RESTORE PURCHASES in the shop. Everything in the game can also be reached without buying. No account needed.';
+const REVIEW = 'Open the shop with the market-stall button in the bottom row of the start screen (the first case, about 3 minutes, must be finished once to reach the start screen). Detective License: unlocks every case file (The Harbor now, later districts when they are released), the archive of earlier daily cases (start screen, office button, Archive) and adds 3 magnifying glasses every week. Case File: The Harbor: 10 hand-made cases, opened from CASE FILES on the start screen, then The Harbor on the map. Pouch of Magnifying Glasses: 8 hints; a hint is used with the magnifying-glass button at the top right inside a case. Restore purchases is in the shop and in the settings.';
 const key = fs.readFileSync(KEYFILE, 'utf8');
 const b64 = (o) => Buffer.from(typeof o === 'string' ? o : JSON.stringify(o)).toString('base64url');
 function jwt() {
@@ -41,22 +41,14 @@ async function alla(p) { const out = []; let next = p; while (next) { const j = 
 const tyst404 = (pr) => pr.catch((e) => { if (e.status === 404) return null; throw e; });
 
 // ---------- köpen (1.0, val B 2026-12-13; innehållet som i js/kop.js PRODUCTS). Namn ≤ 30, beskrivning ≤ 45 tecken. ----------
-const PFX = 'io.eightbitcat.schooltycoon.';
+const PFX = 'io.eightbitcat.quillmoor.';
 const PRODUKTER = [
-  { sku: PFX + 'allt', typ: 'NON_CONSUMABLE', usd: 3.99, loc: {
-    'en-US': ['Everything', 'Starter Pack, research grant, top hires'], sv: ['Allt', 'Startpaket, forskningsbidrag, toppkandidater'] } },
-  { sku: PFX + 'starter', typ: 'NON_CONSUMABLE', usd: 1.99, loc: {
-    'en-US': ['Starter Pack', '5,000 kr and the Golden Apple statue'], sv: ['Startpaketet', '5 000 kr och statyn Guldäpplet'] } },
-  { sku: PFX + 'research', typ: 'NON_CONSUMABLE', usd: 1.99, loc: {
-    'en-US': ['Research Grant', 'The lab researches 50 % faster'], sv: ['Forskningsbidraget', 'Labbet forskar 50 % snabbare'] } },
-  { sku: PFX + 'recruit', typ: 'NON_CONSUMABLE', usd: 1.99, loc: {
-    'en-US': ['Top Candidates', 'Always a 5-star applicant to hire'], sv: ['Toppkandidater', 'Alltid en sökande med fem stjärnor'] } },
-  { sku: PFX + 'kassa1', typ: 'CONSUMABLE', usd: 1.99, loc: {
-    'en-US': ['Small School Fund', '5,000 kr for your school'], sv: ['Liten skolkassa', '5 000 kr till skolan'] } },
-  { sku: PFX + 'kassa2', typ: 'CONSUMABLE', usd: 3.99, loc: {
-    'en-US': ['School Fund', '15,000 kr for your school'], sv: ['Skolkassa', '15 000 kr till skolan'] } },
-  { sku: PFX + 'kassa3', typ: 'CONSUMABLE', usd: 9.99, loc: {
-    'en-US': ['Town Grant', '50,000 kr for your school'], sv: ['Kommunens bidrag', '50 000 kr till skolan'] } },
+  { sku: PFX + 'license', typ: 'NON_CONSUMABLE', usd: 6.99, loc: {
+    'en-US': ['Detective License', 'All case files, archive, weekly hints'], sv: ['Detektivlicensen', 'Alla fallmappar, arkivet, luppar varje vecka'] } },
+  { sku: PFX + 'harbor', typ: 'NON_CONSUMABLE', usd: 2.99, loc: {
+    'en-US': ['Case File: The Harbor', 'Ten hand-made cases by the quay'], sv: ['Fallmapp: Hamnen', 'Tio handgjorda fall vid kajen'] } },
+  { sku: PFX + 'lupps8', typ: 'CONSUMABLE', usd: 1.99, loc: {
+    'en-US': ['Pouch of Magnifying Glasses', '8 hints for when you are stuck'], sv: ['Luppask', '8 tips när du kört fast'] } },
 ];
 for (const P of PRODUKTER) {
   P.namn = P.loc['en-US'][0];   // referensnamnet i App Store Connect
