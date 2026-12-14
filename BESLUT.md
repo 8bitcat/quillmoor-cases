@@ -26,3 +26,8 @@
 ## 13 dec, sent
 - Kartan: ytan under kartan visar nästa olösta fall per stadsdel (ett tryck öppnar fallet; låst stadsdel öppnar köprutan).
 - Avbockat mot APPLE-FEL.md inför inskicket: A (inskickskoll 0 fel på bygge 1, körs igen på bygge 2), B (inga andra plattformars enheter eller varumärken, start utan nät provad med `tools/utan-nat.mjs`: 0,5 s och fall 1 går att öppna, ingen ATT, ingen inloggning, skärmbilder från riktigt spel, köpen i samma inskick), C (Kina av, 174 länder, testare ACCOUNT_HOLDER). Kvar: AI-ljudet (grundregel 3) och bygge 2.
+
+## 14 dec
+- **Inskickat utan AI-ljudet:** 1.0 bygge 2 skickades till App Review 14 dec (inskick a28e486b, med köpen harbor, license och lupps8, släpps efter godkännande). Carl 14 dec via Kontrolltornets appvakt: «jag vill inte att vi stannar på saker». Spelet fungerar med de inbyggda tonerna. AI-ljudet (job-000009 i grafikkortskön) släpps som självuppdatering efter godkännandet. Det ersätter raden om att inskicket väntar på ljudet.
+- Bygge 2 (13 dec 21:40) har dialogfixen: svaret skrivs under «Svar» först när samtalet är borttryckt.
+- **AI-ljudet är inne i repot (14 dec 13:10):** 3 låtar och 30 ljud, valda på mått med `qm_valj.py auto` (ingen har lyssnat), kontroll utan varningar, speltest 23 fall utan fel. Rekommenderat val: det släpps som självuppdatering 1.0.1 (`node tools/slapp.mjs 1.0.1 "…"`) först när Apple har godkänt 1.0. Inget pushas innan dess, eftersom en push publicerar spelet på webben och granskarens app ska vara den inskickade.
