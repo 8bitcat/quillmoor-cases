@@ -42,6 +42,11 @@ const TEXT = {
     en: () => "There's a knock at the door – a new case is waiting at the Inkhorn.",
     sv: () => 'Det knackar på dörren – ett nytt fall väntar på Bläckhornet.',
   },
+  // 1.1: nyhetspush till spelare som slutat spela (kampanjen slås på med POST /test/nyhet när versionen är ute)
+  nyhet: {
+    en: () => 'New district open! The fog has lifted over the Market: eight new cases, and the first one is free.',
+    sv: () => 'Ny stadsdel öppen! Dimman har lättat över Marknaden: åtta nya fall, och det första är gratis.',
+  },
 };
 const text = (typ, sprak, ...a) => (TEXT[typ][sprak] || TEXT[typ].en)(...a);
 
@@ -101,7 +106,7 @@ async function skickaPush(env, token, body, typ) {
         authorization: `bearer ${await apnsJwt(env)}`, 'apns-topic': env.TOPIC, 'apns-push-type': 'alert', 'apns-priority': '5',
         'apns-expiration': String(Math.floor(Date.now() / 1000) + 6 * 3600), 'apns-collapse-id': typ, 'content-type': 'application/json',
       },
-      body: JSON.stringify({ aps: { alert: { title: TITEL, body }, sound: 'default' }, djup: 'dagens', typ }),
+      body: JSON.stringify({ aps: { alert: { title: TITEL, body }, sound: 'default' }, djup: typ === 'nyhet' ? 'marknaden' : 'dagens', typ }),
     });
     if (r.status === 200) return { status: 200 };
     const f = await r.json().catch(() => ({}));
@@ -126,6 +131,17 @@ async function tillbaka(env, nu) {
   const lista = await hub.plan(nu, null);
   const res = await Promise.all(lista.map((p) => skickaPush(env, p.token, text('tillbaka', p.sprak), 'tillbaka')));
   await hub.tbKlart(lista.filter((p, i) => res[i].status === 200).map((p) => ({ kod: p.kod, steg: p.steg })), nu);
+  const bort = lista.filter((p, i) => borta(res[i])).map((p) => p.token);
+  if (bort.length) await hub.glomToken(bort);
+  await nyhet(env, nu, PER_VARV - lista.length);
+}
+// nyhetspush (cron): en gång per installation och kampanj, till den som inte öppnat spelet på två dygn
+async function nyhet(env, nu, max) {
+  const hub = hubOf(env), k = await hub.kampanj(nu);
+  if (!k || max < 1) return;
+  const lista = (await hub.nyhetPlan(nu, k.id, null)).slice(0, max);
+  const res = await Promise.all(lista.map((p) => skickaPush(env, p.token, text('nyhet', p.sprak), 'nyhet')));
+  await hub.nyhetKlart(lista.filter((p, i) => res[i].status === 200).map((p) => p.kod), k.id);
   const bort = lista.filter((p, i) => borta(res[i])).map((p) => p.token);
   if (bort.length) await hub.glomToken(bort);
 }
@@ -187,6 +203,15 @@ export default {
         await hub.tbKlart(lista.map((p) => ({ kod: p.kod, steg: p.steg })), vid);
         return svar({ ok: true, plan: lista.map((p) => ({ kod: p.kod, steg: p.steg, text: text('tillbaka', p.sprak) })) });
       }
+      // nyhetskampanjen: { id, dagar } slår på (id = t.ex. 'marknaden'), { av:true } stänger, { torr:true, koder } visar planen
+      if (sok === '/test/nyhet') {
+        if (d.av) { await hub.kampanjSatt(null, 0, 0); return svar({ ok: true, kampanj: null }); }
+        if (d.torr) { const k = await hub.kampanj(+d.nu || nu); const koder = (Array.isArray(d.koder) ? d.koder : []).map(String).filter((q) => KOD_RE.test(q)); const lista = k ? await hub.nyhetPlan(+d.nu || nu, k.id, koder.length ? koder : null) : []; return svar({ ok: true, kampanj: k, antal: lista.length, plan: lista.slice(0, 20).map((p) => ({ kod: p.kod, text: text('nyhet', p.sprak) })), vantar: await hub.nyhetKvar(k?.id || '') }); }
+        const kid = String(d.id || '').replace(/[^a-z0-9.\-]/g, '').slice(0, 24);
+        if (!kid) return svar({ ok: false, fel: 'id' }, 400);
+        await hub.kampanjSatt(kid, nu, nu + heltal(d.dagar || 14, 1, 60) * 864e5);
+        return svar({ ok: true, kampanj: await hub.kampanj(nu), vantar: await hub.nyhetKvar(kid) });
+      }
       return svar({ ok: false, fel: 'okänd adress' }, 404);
     }
 
@@ -247,8 +272,23 @@ export class Hub extends DurableObject {
         vpush TEXT, tb INTEGER NOT NULL DEFAULT 0, tb_t INTEGER);
       CREATE INDEX IF NOT EXISTS spelare_sedd ON spelare (sedd);
       CREATE INDEX IF NOT EXISTS spelare_token ON spelare (token);
-      CREATE TABLE IF NOT EXISTS vanner (a TEXT NOT NULL, b TEXT NOT NULL, t INTEGER NOT NULL, PRIMARY KEY (a, b));`);
+      CREATE TABLE IF NOT EXISTS vanner (a TEXT NOT NULL, b TEXT NOT NULL, t INTEGER NOT NULL, PRIMARY KEY (a, b));
+      CREATE TABLE IF NOT EXISTS kampanj (n INTEGER PRIMARY KEY, id TEXT, fran INTEGER, till INTEGER);`);
+    // 1.1: vilken nyhetskampanj installationen redan fått push om
+    try { this.sql.exec('ALTER TABLE spelare ADD COLUMN nyhet TEXT'); } catch { /* finns redan */ }
   }
+  kampanj(nu) { const k = this.rad('SELECT id, fran, till FROM kampanj WHERE n = 1'); return k && k.id && nu >= k.fran && nu < k.till ? k : null; }
+  kampanjSatt(id, fran, till) { this.sql.exec('INSERT INTO kampanj (n, id, fran, till) VALUES (1, ?, ?, ?) ON CONFLICT (n) DO UPDATE SET id = excluded.id, fran = excluded.fran, till = excluded.till', id, fran, till); }
+  // nyhetspush: har pushkod, inte fått kampanjen, inte öppnat spelet på två dygn, ingen kom tillbaka-push senaste dygnet, 17–20 lokal tid
+  nyhetPlan(nu, kid, bara) {
+    return this.rader(`SELECT kod, token, sprak, tz FROM spelare WHERE token IS NOT NULL AND (nyhet IS NULL OR nyhet != ?) AND sedd < ?
+      AND (tb_t IS NULL OR tb_t < ?) ORDER BY sedd DESC LIMIT 2000`, kid, nu - 2 * 864e5, nu - 864e5)
+      .filter((r) => !bara || bara.includes(r.kod))
+      .filter((r) => { const h = lokal(nu, r.tz).h; return h >= 17 && h < 20; })
+      .slice(0, PER_VARV);
+  }
+  nyhetKlart(koder, kid) { for (const k of koder) this.sql.exec('UPDATE spelare SET nyhet = ? WHERE kod = ?', kid, k); }
+  nyhetKvar(kid) { return this.rad('SELECT COUNT(*) AS n FROM spelare WHERE token IS NOT NULL AND (nyhet IS NULL OR nyhet != ?)', kid)?.n || 0; }
   rader(q, ...a) { return this.sql.exec(q, ...a).toArray(); }
   rad(q, ...a) { return this.rader(q, ...a)[0] || null; }
   // den som anropar: slår upp raden och noterar besöket (nollställer kom tillbaka-räknaren)
