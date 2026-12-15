@@ -45,12 +45,64 @@ const G = {
   '♥': '.#.#./#####/#####/.###./..#../...../.....', '♪': '..##/..#./..#./..#./###./###./....', '→': '...../..#../...#./#####/...#./..#../.....',
   '✓': '...../....#/...#./#.#../.#.../...../.....', '✗': '...../#...#/.#.#./..#../.#.#./#...#/.....', '●': '..../.##./####/####/.##./..../....',
 };
-const ROWS = 9;
+// ---------- 15 språk: bokstäver med accenter sätts ihop av en grundbokstav och ett tecken över eller under ----------
+// Egna former som inte går att sätta ihop:
+Object.assign(G, {
+  'ı': '././#/#/#/#/#', 'ß': '.##./#..#/#..#/#.#./#..#/#..#/#.#.', 'ø': '...../...../.###./#..##/#.#.#/##..#/.###.', 'Ø': '.###./#..##/#..##/#.#.#/##..#/##..#/.###.',
+  'æ': '...../...../##.#./..#.#/.####/#.#../.#.##', 'Æ': '.####/#.#../#.#../####./#.#../#.#../#.###', 'œ': '...../...../.#.#./#.#.#/#.###/#.#../.#.##', 'Œ': '.####/#.#../#.#../#.##./#.#../#.#../.####',
+  'Ł': '#.../#.../#.#./##../#.../#.../####', 'đ': '..##/...#/.###/#..#/#..#/#..#/.###', '¡': '././#/./#/#/#/#/#', '¿': '..../..../..#./..../..#./.#../#.../#..#/.##.',
+  '„': '..../..../..../..../..../.#.#/.#.#/#.#.', '‚': '../../../../../.#/.#/#.', '‹': '.../.../.#./#../.#./.../...', '›': '.../.../#../.#./#../.../...', 'º': '.#./#.#/.#./.../.../.../...', 'ª': '.##/#.#/.##/.../.../.../...',
+});
+// tecken över bokstaven (två rader). Små bokstäver har raderna 0–1 fria; stora bokstäver får tecknet ovanför raden.
+const ACC = {
+  acute: ['..#', '.#.'], grave: ['#..', '.#.'], circ: ['.#.', '#.#'], uml: ['#.#', '...'], tilde: ['.#.#', '#.#.'], caron: ['#.#', '.#.'],
+  ring: ['.##.', '....'], breve: ['#..#', '.##.'], dot: ['.#.', '...'], dacute: ['.#.#', '#.#.'],
+};
+const pad = (r, w, left) => '.'.repeat(left) + r + '.'.repeat(Math.max(0, w - left - r.length));
+const centre = (rows, w) => { const rw = Math.max(...rows.map((r) => r.length)), l = Math.floor((w - rw) / 2); return rows.map((r) => pad(r, w, l)); };
+const baseRows = (ch) => { const rows = G[ch].split('/'); const w = Math.max(...rows.map((r) => r.length)); return rows.map((r) => pad(r, w, 0)); };
+const UP = {};   // stora bokstäver: tecknet ritas två rader ovanför (UP[ch] = två rader)
+function over(ch, base, acc) {
+  const lower = base === base.toLowerCase() && !'bdfhklt'.includes(base);
+  let rows = baseRows(base === 'i' ? 'ı' : base === 'j' ? 'j' : base);
+  const w = Math.max(rows[0].length, ...ACC[acc].map((r) => r.length));
+  rows = centre(rows, w); const top = centre(ACC[acc], w);
+  if (lower) { rows[0] = top[0]; rows[1] = top[1]; } else UP[ch] = top;
+  G[ch] = rows.join('/');
+}
+// tecken under bokstaven (raderna 7–8): cedilj och ogonek
+function under(ch, base, kind) {
+  const rows = baseRows(base), w = rows[0].length + (kind === 'ogonek' ? 1 : 0);
+  const out = rows.map((r) => pad(r, w, 0)); while (out.length < 7) out.push('.'.repeat(w));
+  if (out.length > 7) return;   // bokstäver med underhäng får inget tecken under
+  const mid = Math.max(1, Math.floor(rows[0].length / 2));
+  if (kind === 'ogonek') { out.push(pad('#', w, w - 2)); out.push(pad('##', w, w - 2)); } else { out.push(pad('#', w, mid)); out.push(pad('#', w, mid - 1)); }
+  G[ch] = out.join('/');
+}
+// hake till höger om höga bokstäver (ď ť ľ)
+function hook(ch, base) { const rows = baseRows(base); G[ch] = rows.map((r, i) => r + (i < 2 ? '.#' : '..')).join('/'); }
+const SETS = {
+  acute: 'áéíóúýÁÉÍÓÚÝćńśźĆŃŚŹ', grave: 'àèìòùÀÈÌÒÙ', circ: 'âêîôûÂÊÎÔÛ', uml: 'äëïöüÄËÏÖÜ', tilde: 'ãõñÃÕÑ', caron: 'čěňřšžČĎĚŇŘŠŤŽ',
+  ring: 'åůÅŮ', breve: 'ğĞ', dot: 'żŻİ',
+};
+const BASE = { 'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u', 'ý': 'y', 'ć': 'c', 'ń': 'n', 'ś': 's', 'ź': 'z', 'à': 'a', 'è': 'e', 'ì': 'i', 'ò': 'o', 'ù': 'u', 'â': 'a', 'ê': 'e', 'î': 'i', 'ô': 'o', 'û': 'u',
+  'ä': 'a', 'ë': 'e', 'ï': 'i', 'ö': 'o', 'ü': 'u', 'ã': 'a', 'õ': 'o', 'ñ': 'n', 'č': 'c', 'ě': 'e', 'ň': 'n', 'ř': 'r', 'š': 's', 'ž': 'z', 'å': 'a', 'ů': 'u', 'ğ': 'g', 'ż': 'z', 'ď': 'd', 'ť': 't' };
+for (const [acc, chars] of Object.entries(SETS)) for (const ch of chars) {
+  if ('åäöÅÄÖéü'.includes(ch)) continue;   // ritade för hand sedan 1.0, ändras inte
+  const base = BASE[ch] || (ch === 'İ' ? 'I' : BASE[ch.toLowerCase()].toUpperCase());
+  over(ch, base, acc);
+}
+// ý, ğ har underhäng: over() har redan lagt tecknet på raderna 0–1 (g, y börjar på rad 2)
+for (const [ch, base] of [['ç', 'c'], ['Ç', 'C'], ['ş', 's'], ['Ş', 'S'], ['ţ', 't']]) under(ch, base, 'cedilla');
+for (const [ch, base] of [['ą', 'a'], ['Ą', 'A'], ['ę', 'e'], ['Ę', 'E']]) under(ch, base, 'ogonek');
+for (const [ch, base] of [['ď', 'd'], ['ť', 't'], ['ľ', 'l']]) hook(ch, base);
+G['Ó'] = G['Ó'] || G['O'];
+const TOP = 2, ROWS = 11;   // två rader ovanför versalhöjden för stora bokstävers accenter
 const glyphs = {};
 let atlasW = 0;
 for (const [ch, def] of Object.entries(G)) {
   const rows = def.split('/'), w = Math.max(...rows.map((r) => r.length));
-  glyphs[ch] = { w, rows, x: atlasW };
+  glyphs[ch] = { w, rows: [...(UP[ch] || ['', '']), ...rows], x: atlasW };
   atlasW += w + 1;
 }
 const SPACE = 3;
@@ -77,7 +129,7 @@ function raw(c, s, x, y, color, scale) {
   for (const ch of String(s)) {
     if (ch === ' ') { x += SPACE * scale; continue; }
     const g = glyphs[ch] || glyphs['?'];
-    c.drawImage(a, g.x, 0, g.w, ROWS, x, y, g.w * scale, ROWS * scale);
+    c.drawImage(a, g.x, 0, g.w, ROWS, x, y - TOP * scale, g.w * scale, ROWS * scale);
     x += (g.w + 1) * scale;
   }
 }

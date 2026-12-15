@@ -42,21 +42,18 @@ Samma tjugo stadsbor kommer tillbaka fall efter fall, och allt du lär dig om de
 NYTT: MARKNADEN
 Åtta svårare fall bland stånden, där varje misstänkt bara svarar på en fråga. Fyra nya stadsbor, åtta kuriosa gömda i scenerna, samlingar som ger dig nya rockar, uppdrag, utmärkelser och topplistor i Game Center.
 
-Gratis: Lyktkvarterens åtta fall, Marknadens första fall och dagens fall, för alltid. Frivilliga engångsköp låser upp fler fallmappar. Ingen reklam, inga prenumerationer. Svenska och engelska.
+Gratis: Lyktkvarterens åtta fall, Marknadens första fall och dagens fall, för alltid. Frivilliga engångsköp låser upp fler fallmappar. Ingen reklam, inga prenumerationer. På 15 språk.
 
 Gjort av 8bitcat.
 ```
 
 **What's New**
 ```
-Marknaden är öppen!
+Quillmoor talar nu 15 språk.
 
-• Ett nytt kvarter: åtta svårare fall bland marknadsstånden. Det första är gratis.
-• Fyra nya stadsbor: ljusstöparen, paraplymakaren, spåkvinnan och dockspelaren.
-• Åtta kuriosa att hitta, och samlingar som ger dig nya rockar.
-• Uppdrag, utmärkelser och topplistor i Game Center.
-• Marknadsfesten: gåvor för varje fall du löser de första tio dagarna.
-• En guide som visar hur du gör i första fallet.
+• Hela spelet, alla 26 fall och dagens fall, på svenska, engelska, tyska, franska, spanska, italienska, portugisiska, nederländska, norska, danska, finska, polska, turkiska, indonesiska och tjeckiska.
+• Välj språk i inställningarna. Från början följer spelet din telefon.
+• Mindre rättningar på Marknaden.
 ```
 
 **Keywords**

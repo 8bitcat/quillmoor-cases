@@ -1,0 +1,812 @@
+[
+ {
+  "id": "1vxjjzv",
+  "en": "Fourteen lit lamps",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": clue name (short label on a card)"
+ },
+ {
+  "id": "1ov2zzp",
+  "en": "Between eight and half past, all fourteen lamps on Quay Row were lit.",
+  "max": 110,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": notebook line for the clue"
+ },
+ {
+  "id": "124rasn",
+  "en": "From eight to half past Gus lit all fourteen lamps on Quay Row, two minutes apiece.",
+  "max": 120,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": why this clue rules out Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "fhp851",
+  "en": "Who is in the painting",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": clue name (short label on a card)"
+ },
+ {
+  "id": "1dm921w",
+  "en": "The painting flatters the Mayor. It shows Corvin capsizing and Gus burning the flag.",
+  "max": 110,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": notebook line for the clue"
+ },
+ {
+  "id": "2bw5h7",
+  "en": "The Mayor looks magnificent in that painting. She paid extra. She would never hide it.",
+  "max": 120,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": why this clue rules out Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "11u21jx",
+  "en": "Gus's sooty handprint is on the display board, right beside the nail.",
+  "max": 110,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": notebook line for the clue"
+ },
+ {
+  "id": "c9n1wy",
+  "en": "I glanced at the painting. Briefly. Without interest. An ugly, inaccurate daub that should never have left its dark corridor in the library. Not that I care.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": first statement of suspect Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "1zkzey",
+  "en": "I refuse to have an opinion. It causes wrinkles.",
+  "max": 120,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Corvin Plume (gentleman of leisure) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "kigwgc",
+  "en": "That is NOT me. That is some other gentleman in a top hat. And the boat was faulty! ...One hears. I was not there. I was abroad. As a child.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "15gbvds",
+  "en": "Elegant, you say? As if the ground were lucky? ...I mean: what a vulgar clue. Anyone might own good boots. Hardly anyone does, but they might.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "1lq73pz",
+  "en": "Yes, I am tall. One is punished for everything in this town.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "me66uu",
+  "en": "I was rehearsing my speech on the balcony. Then I came down to see how I looked in the painting. Magnificent. I looked magnificent. Then I went up again.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": first statement of suspect Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "11raeaq",
+  "en": "Trifles! I have a speech to deliver. Possibly two.",
+  "max": 120,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Ottoline Pompf (mayor) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "119gi8m",
+  "en": "A splendid likeness. The artist wished to paint me smaller. I paid him until I grew. Why would I steal my finest portrait? I visit it.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "uqj2je",
+  "en": "Reach that? Without a platform? My dear porter, I have reached nothing unassisted since my inauguration.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "1lh83oe",
+  "en": "Small boots, yes, mine are small. But those are a dandy's steps. Mine are a statesman's. One hears me coming.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "sz6zoj",
+  "en": "Square lamp at eight, then down Quay Row, fourteen lamps, done by half past. And yes, that's me in the picture, the lad with the flag. It was an accident! Mostly.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": first statement of suspect Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "1sw5hsc",
+  "en": "Ha! No idea. Ask me one about lamps.",
+  "max": 120,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Gus Tallow (lamplighter) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1bhigmz",
+  "en": "Fourteen lamps, two minutes each, and not one of them late. You can't light a lamp from the square, more's the pity. I've tried it with a long stick.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "1wc4xa0",
+  "en": "That's my paw, that is! I hung the Harbor Day lanterns on that board at four. Left my autograph. I leave it on most things.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "1vpc8rj",
+  "en": "Dainty feet? Me? I've been asked to walk round flowerbeds instead of through them. By letter.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "24otcp",
+  "en": "The Constable's Lantern",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": other text.trophyName"
+ },
+ {
+  "id": "83som2",
+  "en": "Thirty-Nine Years Overdue",
+  "max": 30,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": case title"
+ },
+ {
+  "id": "pmcx1c",
+  "en": "A book's gone from my locker in the ferry shed. Blue. Old. Never you mind what's in it.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "1xwzli4",
+  "en": "It would help to know what is in it, Captain.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1pl0lqx",
+  "en": "It would not. I read in it before the nine o'clock crossing, as I always do, and locked it away. Back at ten: locker shut, lock whole, book gone.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "y61ta2",
+  "en": "Who has been in the shed?",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "ga3r22",
+  "en": "Edmund came for lamp oil. Hattie was in on some errand she won't name. And the librarian's been counting her book crates, eyeing my locker over her glasses.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "tislhn",
+  "en": "Find it by tomorrow night, porter. Tomorrow night of all nights.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "1kvxb1x",
+  "en": "I repossessed it. Borrowed from Quillmoor Library on the third of March, thirty-nine years ago, by one M. Brine. The fine now exceeds the value of the ferry.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": confess dialogue, spoken by Sable Finch (librarian)"
+ },
+ {
+  "id": "xg5apu",
+  "en": "But I've not finished it!",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": confess dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "wgrgvy",
+  "en": "Evidently. A hairpin, since you ask. One learns things, shelving the crime novels. The title? Borrower confidentiality, porter. Even for scoundrels.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": confess dialogue, spoken by Sable Finch (librarian)"
+ },
+ {
+  "id": "1h1t8cr",
+  "en": "He may renew it. In person. With cake.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": confess dialogue, spoken by Sable Finch (librarian)"
+ },
+ {
+  "id": "1q5nv6i",
+  "en": "As she handed the book back, a bookmark slipped out: one last page from the lighthouse log. \"211 to 212. Tomorrow night decides it. Nobody must ever know.\"",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "agjqlx",
+  "en": "Behind me, somebody cleared his throat. Edmund. \"Porter,\" he said. \"A word. Tomorrow. Bring the Captain.\"",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1225p0l",
+  "en": "The top locker",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "ogn3e7",
+  "en": "Marlow's locker is the top one of the stack, its lock level with my hat. The only stool is away on the ferry. Whoever opened this stood flat on the floor and reached.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "zro70o",
+  "en": "A cup and saucer",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1yyhob3",
+  "en": "On a crate by the lockers: a cup, on a saucer, with tea leaves in the bottom. Someone brewed up on the shed stove and waited for the ferry to leave. They used a coaster.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "hmg116",
+  "en": "Inside the locker",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "45bo0g",
+  "en": "What is left has been put in order: Boots, Flask, Oilskin, Pipe, Tobacco. Alphabetical. Marlow swears he keeps his locker \"like a gull's nest\".",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1hk3ygh",
+  "en": "Ferry times",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1wqsmuy",
+  "en": "Chalked by the door: \"Last crossing out at nine, back at ten.\" That is when the book went. From nine to ten Hattie counted the till at the Inkhorn. I held the candle.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1purw0f",
+  "en": "The key tag",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "h2sgh8",
+  "en": "The lock is not forced. Not a scratch. On a nail by the stove hangs a tag: \"Spare locker key: with E. Vane, lighthouse. Has been these forty years.\"",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1tam26h",
+  "en": "The lamp-oil barrel",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "byxqj9",
+  "en": "Edmund's can stands under the tap, full to the brim. He came all this way for oil and went home without it. Something was on his mind.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "z6906w",
+  "en": "Library crates",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1jamvr9",
+  "en": "Stencilled \"RETURNS\". On the lid a pencilled tally, counted and counted again. Then, underlined: \"One outstanding.\"",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "tvvrd1",
+  "en": "Mail sacks",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "4h4hzx",
+  "en": "Mail sacks for the morning boat. Ivo has stencilled each one: \"DO NOT SIT. THIS MEANS YOU, CONSTABLE.\"",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1mcenbn",
+  "en": "The thief reached the top locker without a stool. Someone tall.",
+  "max": 110,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": notebook line for the clue"
+ },
+ {
+  "id": "ascmwp",
+  "en": "Tea, with a saucer",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": clue name (short label on a card)"
+ },
+ {
+  "id": "i4b4ju",
+  "en": "The thief drank tea while waiting for the ferry to leave.",
+  "max": 110,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": notebook line for the clue"
+ },
+ {
+  "id": "1yuii6z",
+  "en": "Alphabetical order",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": clue name (short label on a card)"
+ },
+ {
+  "id": "1oyzqpy",
+  "en": "The thief could not help tidying the locker into alphabetical order.",
+  "max": 110,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": notebook line for the clue"
+ },
+ {
+  "id": "154yylr",
+  "en": "Edmund keeps his socks in the lamp room and his tobacco in a boot. He never tidies anything.",
+  "max": 120,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": why this clue rules out Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "1boag5b",
+  "en": "Between nine and ten",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": clue name (short label on a card)"
+ },
+ {
+  "id": "1awmhwv",
+  "en": "The book went between nine and ten. Hattie was counting the till with me then.",
+  "max": 110,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": notebook line for the clue"
+ },
+ {
+  "id": "12ktzts",
+  "en": "From nine to ten Hattie was counting the till at the Inkhorn. I was holding the candle.",
+  "max": 120,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": why this clue rules out Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "16jzgxo",
+  "en": "The spare key",
+  "max": 24,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": clue name (short label on a card)"
+ },
+ {
+  "id": "1d1g0rb",
+  "en": "The locker was opened without force. Edmund holds the only spare key.",
+  "max": 110,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": notebook line for the clue"
+ },
+ {
+  "id": "314fr",
+  "en": "Came for oil. Wound the lamp first; she runs an hour alone. Didn't touch his locker. Didn't take his book. It's blue. So I'm told.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": first statement of suspect Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "bbrmvm",
+  "en": "Aye. Had it forty years. Never used it. A man's locker is his own. ...It's in my other coat.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "paoah4",
+  "en": "Tea. No. Pipe. And I've never used a coaster in my life.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "l2mpjo",
+  "en": "Alphabetical. Hm. What comes after B?",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "13hmb02",
+  "en": "I was counting crates. This harbor owes the library a number of things, and I keep count. I glanced at the Captain's locker. Glancing is not yet a crime.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": first statement of suspect Sable Finch (librarian)"
+ },
+ {
+  "id": "on5kjt",
+  "en": "I decline to speculate. Speculation is shelved under Fiction.",
+  "max": 120,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Sable Finch (librarian) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "17jt6o0",
+  "en": "Is it? How pleasing. It does so calm the eye. One would need to be made of stone to leave Pipe before Flask. I imagine.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "13wl8as",
+  "en": "I take tea, yes. With a saucer. And a coaster. We are not animals, porter, whatever this shed may suggest.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "xzlf84",
+  "en": "I am tall. It is an advantage among shelves. I have never needed a ladder, nor asked a man to fetch anything down.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "11i1tiv",
+  "en": "I was in that shed at four, on business of my own, which is none of yours until it's finished. From nine I was doing the till. You held the candle. You dripped.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": first statement of suspect Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "ekmdty",
+  "en": "Don't dither, porter. Is that all?",
+  "max": 120,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Hattie Quill (innkeeper) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "13hn110",
+  "en": "Nine to ten, the till. Three shillings over, for once. You were there. You said \"ooh\".",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "144l2nu",
+  "en": "Alphabetical? Good. That is how I keep my keys, my ledgers and my spices. But I'd have labelled the shelves while I was at it.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "dcth7o",
+  "en": "The top locker? I can't reach my own top shelf without you, and you know it. That is half of why I hired you.",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "b3vues",
+  "en": "The Overdue Chart",
+  "max": 170,
+  "ctx": "case h9 \"Thirty-Nine Years Overdue\": other text.trophyName"
+ },
+ {
+  "id": "5a47s9",
+  "en": "The Last Move",
+  "max": 30,
+  "ctx": "case h10 \"The Last Move\": case title"
+ },
+ {
+  "id": "1p5o0sz",
+  "en": "Chess.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": intro dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "kvlodv",
+  "en": "What the keeper means, porter, is that he and I have played chess across the water for forty years. He blinks his moves with the great lamp. I answer from the ferry.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "438g0k",
+  "en": "Board's painted on my table. Pieces live in an old storm lantern. Set them out at three. Slept till five, while the causeway was dry. Woke up: lantern gone.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": intro dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "1r0gcvs",
+  "en": "And tonight's the game. Forty years to the day. No pieces, no game: he can't hold a position in his head. Never could.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "85r6n8",
+  "en": "And the pages cut from the logbook?",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "58z2g1",
+  "en": "...Find the lantern.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": intro dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "1id382g",
+  "en": "Oh, give over. I took it. Forty years those two old fools have played with a cork for a knight, because a cat of mine knocked the real one into the sea.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1d7xb1h",
+  "en": "So I had Ada cast a new one. In brass. It was to be back by five. But Ada had opinions about the ears, and then the tide came in. Here.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "iw10w9",
+  "en": "...It's a cat.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "a177np",
+  "en": "It's a knight. It happens to be shaped like Blot. His great-grandmother started this. Fair's fair.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "k0yp8y",
+  "en": "The pages. I cut them out. He leads, 212 games to 211. Couldn't have that standing in the log. In ink.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "1wqxxhv",
+  "en": "You daft old lamp. The whole town's kept the score for years. Nell sells tickets. Now light up and play.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "1a28b0i",
+  "en": "They played that night with all Quillmoor on the quay and Juno calling out the moves. Edmund won it, with the brass cat. 212 all.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1aouwr9",
+  "en": "Marlow blinked two words back: \"Same tomorrow.\" And Blot rode home in my coat, purring like a cat who had placed a bet.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "16w2kck",
+  "en": "An inky thumbprint",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "157w09p",
+  "en": "On the edge of the shelf, where the lantern stood: a thumbprint in blue-black ink. Somebody who writes for a living, or keeps accounts, or prints.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1h7bv6k",
+  "en": "A palm in the dust",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "ms6vwk",
+  "en": "In the dust beside it, a whole left palm pressed flat. The thief steadied themselves with the left hand and lifted the lantern down with the right. A right-hander.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1hlf7y7",
+  "en": "Window to the quay",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "5yiubx",
+  "en": "Edmund's window faces the quay. From three to five Nell sold plums at closing prices, and every word carried over the water. Edmund dreamt of plums. He hates plums.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "11y1k7o",
+  "en": "Seven old lanterns",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "7yd69p",
+  "en": "Seven old lanterns on the shelf, grey with dust and alike as herrings. Only the gap where the eighth stood is clean. The thief knew exactly which one held the chessmen.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "b6h5tb",
+  "en": "A betting slip",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "59cay5",
+  "en": "On the stairs, in Nell's round hand: \"Anniversary game. E. Vane stakes one shilling on E. Vane. Again. Bless him.\" Dated last night.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "828tal",
+  "en": "Bottle and cork",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "inewmn",
+  "en": "An old Inkhorn bottle on the painted board, and beside it its cork, with a horse's head inked on. The white knight, Edmund says, since the real one went into the sea.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1icretr",
+  "en": "Paw prints across the painted chessboard, ending on the white knight's square, where Blot now sits. He followed me over the causeway. He seems to have been expecting us.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1c9knc",
+  "en": "Edmund's doormat",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1a87w5i",
+  "en": "Chalked on the wall above the mat, in the keeper's hand: \"Paper: leave HERE. No further. This means J.P.\"",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": what the porter sees when tapping it"
+ },
+ {
+  "id": "6euqzm",
+  "en": "The thief had ink on their fingers.",
+  "max": 110,
+  "ctx": "case h10 \"The Last Move\": notebook line for the clue"
+ },
+ {
+  "id": "4v9vpi",
+  "en": "A right-hander's reach",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": clue name (short label on a card)"
+ },
+ {
+  "id": "tgl0j",
+  "en": "The thief steadied with the left hand and lifted with the right. Right-handed.",
+  "max": 110,
+  "ctx": "case h10 \"The Last Move\": notebook line for the clue"
+ },
+ {
+  "id": "kikk55",
+  "en": "Plums, three till five",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": clue name (short label on a card)"
+ },
+ {
+  "id": "pwgpsi",
+  "en": "From three to five Nell was heard selling plums on the quay, without a pause.",
+  "max": 110,
+  "ctx": "case h10 \"The Last Move\": notebook line for the clue"
+ },
+ {
+  "id": "mjzbx",
+  "en": "From three to five Nell was selling plums on the quay. The whole harbor could hear her.",
+  "max": 120,
+  "ctx": "case h10 \"The Last Move\": why this clue rules out Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "38d32i",
+  "en": "The right lantern",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": clue name (short label on a card)"
+ },
+ {
+  "id": "te6kee",
+  "en": "The thief knew which of eight old lanterns held the chessmen.",
+  "max": 110,
+  "ctx": "case h10 \"The Last Move\": notebook line for the clue"
+ },
+ {
+  "id": "1f9n7lm",
+  "en": "Juno has only read the lights from her roof. Edmund never let her past the doormat.",
+  "max": 120,
+  "ctx": "case h10 \"The Last Move\": why this clue rules out Juno Pike (paper kid)"
+ },
+ {
+  "id": "1r8ctlh",
+  "en": "Nell's betting slip",
+  "max": 24,
+  "ctx": "case h10 \"The Last Move\": clue name (short label on a card)"
+ },
+ {
+  "id": "1x5p4l0",
+  "en": "Nell's betting slip lay on the lighthouse stairs. She has been up here.",
+  "max": 110,
+  "ctx": "case h10 \"The Last Move\": notebook line for the clue"
+ },
+ {
+  "id": "uut0kb",
+  "en": "All right, yes, I know about the chess. I cracked the blinks in March. I do commentary from the Gazette roof, a ha'penny a listen. But I've never been past his doormat!",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": first statement of suspect Juno Pike (paper kid)"
+ },
+ {
+  "id": "1vlinck",
+  "en": "Nope. And I'd know. I know everything. It's a burden.",
+  "max": 120,
+  "ctx": "case h10 \"The Last Move\": Juno Pike (paper kid) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "kmbxc3",
+  "en": "How would I know which lantern? He takes the paper through a crack in the door! I've seen more of his nose than of his lamp room.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "fd79s6",
+  "en": "Right-handed? I'm a leftie. Ask anyone I've ever thrown a paper at.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "1j70ik3",
+  "en": "Ink on me? Always. But Mrs Quill's got it too, up to the elbow, from her ledgers. And Ivo. And Miss Finch. It's an inky town.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "fbp76r",
+  "en": "Chess? Lights? I run an inn. I haven't time to look out of windows. I was in my kitchen all afternoon. You were asleep, porter, so you'll have to take my word.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": first statement of suspect Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "wgvo8z",
+  "en": "Hm. Have you nothing to carry, porter?",
+  "max": 120,
+  "ctx": "case h10 \"The Last Move\": Hattie Quill (innkeeper) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "mhnepl",
+  "en": "Ink? I do the books. Every innkeeper is inky. It proves I can count, and nothing more.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "1i1jyhz",
+  "en": "Which lantern? How should I... the third from the left, with the dented top, I'd imagine. If I were guessing. Which I am.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "1baz8ck",
+  "en": "Right-handed, yes. I pour with it, I point with it, and in a minute I shall point at the door with it.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "qf1vx",
+  "en": "FORTY YEARS those two have played, and I've run the book on it for twenty! Why would I stop the game? I've got half the town's shillings riding on tonight!",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": first statement of suspect Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "1gpeava",
+  "en": "NO IDEA, LOVE. PLUM?",
+  "max": 120,
+  "ctx": "case h10 \"The Last Move\": Nell Thistle (fruit seller) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "bo2ed6",
+  "en": "Three till five, plums, closing prices! Was I loud? I was whispering. That was my whisper.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "xa56lb",
+  "en": "That's last night's. Edmund bets a shilling on himself every game, and keeps his stake in that old lantern with the pieces. Third from the left. Never wins. Bless him.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "9xxkz1",
+  "en": "Ink? Me? I keep the book in my HEAD. These hands are plum to the elbow. Smell.",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "p27k62",
+  "en": "The Brass Cat Knight",
+  "max": 170,
+  "ctx": "case h10 \"The Last Move\": other text.trophyName"
+ }
+]

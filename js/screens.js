@@ -4,7 +4,7 @@ import { V, PAL, rect, panel, scene as drawScene, item, icon, portrait, mini, em
 import { text, para, textW, wrap, LINE } from './font.js';
 import { hit, button, iconButton, modal, scroll, endScroll } from './ui.js';
 import { G, say1, nameOf } from './app.js';
-import { L, LANG, setLang } from './i18n.js';
+import { L, LANG, LANGS, LANG_NAMES, setLang } from './i18n.js';
 import { CAST, TOWNSFOLK, TRAITS, TRAIT_NAME, TRAIT_VAL, RANKS, DISTRICTS, MORE } from './data.js';
 import { S, persist, rank, nextRank, streakNow, streakAtRisk, freezeLeft, giftReady, takeGift, GIFTS, today, addDays, knows, owns, PRODUCTS, ORDER, nick, rollNick, kop, hasCoat, wear, offerLeft } from './state.js';
 import { CASES, addCases, allCases, doneIn, nextIn, fileLocked, caseLocked, FILES } from './files.js';
@@ -449,7 +449,8 @@ M.settings = (c) => {
   toggle(c, r.x + 2, y, r.w - 4, L(['Music', 'Musik']), musicOn(), () => setMusic(!musicOn()), musicOn() ? 'music' : 'music_off'); y += 23;
   toggle(c, r.x + 2, y, r.w - 4, L(['Sound', 'Ljud']), soundOn(), () => setSfx(!soundOn()), soundOn() ? 'sound' : 'sound_off'); y += 23;
   toggle(c, r.x + 2, y, r.w - 4, L(['Reminders', 'Påminnelser']), notisOn(), () => setNotis(!notisOn()), notisOn() ? 'bell' : 'bell_off'); y += 23;
-  toggle(c, r.x + 2, y, r.w - 4, L(['Svenska', 'Svenska']), LANG === 'sv', () => setLang(LANG === 'sv' ? 'en' : 'sv'), 'language'); y += 27;
+  // språket: en rad som öppnar listan med alla 15
+  { icon(c, 'language', r.x + 2, y + 2); text(c, L(['Language', 'Språk']), r.x + 22, y + 7, { color: PAL.night1 }); const nw = Math.max(70, textW(LANG_NAMES[LANG]) + 16); button(c, r.x + r.w - nw - 2, y + 1, nw, 19, LANG_NAMES[LANG], () => { G.modal = 'lang'; G.st8('sprak_oppnad'); }, { kind: 'teal' }); y += 27; }
   const b = (label, ic, fn, kind = 'parch') => { button(c, r.x, y, r.w, 22, label, fn, { kind, icon: ic }); y += 25; };
   b(L(['More games from 8bitcat', 'Fler spel från 8bitcat']), 'more', () => { moreLoad(); G.modal = 'more'; G.st8('fler_spel'); }, 'teal');
   b(L(['Show the guide again', 'Visa guiden igen']), 'info', () => { const l1 = CASES.lantern[0]; if (!l1) return; S.seen.guide = 0; S.cur = null; persist(); G.modal = null; startCase(l1, true); });
@@ -636,6 +637,15 @@ M.collections = (c) => {
 };
 
 // ---------- nytt i versionen (visas en gång för den som uppdaterat) ----------
+// språkväljaren: alla 15 språk med sina egna namn, två kolumner
+M.lang = (c) => {
+  const r = modal(c, 232, 252, L(['Language', 'Språk']), () => { G.modal = 'settings'; });
+  const bw = Math.floor((r.w - 6) / 2);
+  LANGS.forEach((l, i) => {
+    const x = r.x + (i % 2) * (bw + 6), y = r.y + 2 + Math.floor(i / 2) * 26;
+    button(c, x, y, bw, 22, LANG_NAMES[l], () => { if (l === LANG) { G.modal = 'settings'; return; } setLang(l).then((ok) => { if (ok) { G.st8('sprak_' + l); G.modal = 'settings'; } else say1(L(['Could not load the language.', 'Kunde inte ladda språket.']), 'bad'); }); }, { kind: l === LANG ? 'gold' : 'parch' });
+  });
+};
 M.news = (c) => {
   const r = modal(c, 236, 300, L(['New in Quillmoor', 'Nytt i Quillmoor']), G.close);
   const st = img(assets.ui.event_stamp); if (st) c.drawImage(st, Math.round(r.x + r.w / 2 - 16), r.y);

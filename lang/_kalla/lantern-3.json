@@ -1,0 +1,830 @@
+[
+ {
+  "id": "w0pr7p",
+  "en": "Whoever took the journal put a cup of tea down on the shelf.",
+  "max": 110,
+  "ctx": "case l6 \"The Borrowed Journal\": notebook line for the clue"
+ },
+ {
+  "id": "1mf5tzl",
+  "en": "Inky thumbprint",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": clue name (short label on a card)"
+ },
+ {
+  "id": "15z89wg",
+  "en": "The person who dropped the lending slip has ink on their fingers.",
+  "max": 110,
+  "ctx": "case l6 \"The Borrowed Journal\": notebook line for the clue"
+ },
+ {
+  "id": "1iop6a9",
+  "en": "The query ledger",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": clue name (short label on a card)"
+ },
+ {
+  "id": "4q7cwl",
+  "en": "The journal stood hidden behind the atlases. Only Hattie and Juno asked where.",
+  "max": 110,
+  "ctx": "case l6 \"The Borrowed Journal\": notebook line for the clue"
+ },
+ {
+  "id": "1us59nd",
+  "en": "Fenna never asked where the journal was kept. It stood hidden behind the atlases.",
+  "max": 120,
+  "ctx": "case l6 \"The Borrowed Journal\": why this clue rules out Fenna Moss (herbalist)"
+ },
+ {
+  "id": "1h2jt2z",
+  "en": "Forty shouts",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": clue name (short label on a card)"
+ },
+ {
+  "id": "2urwhg",
+  "en": "Juno sold papers on the steps from six to seven. Sable counted every shout.",
+  "max": 110,
+  "ctx": "case l6 \"The Borrowed Journal\": notebook line for the clue"
+ },
+ {
+  "id": "10boju8",
+  "en": "Juno stood on the steps shouting from six to seven. The journal vanished in that very hour.",
+  "max": 120,
+  "ctx": "case l6 \"The Borrowed Journal\": why this clue rules out Juno Pike (paper kid)"
+ },
+ {
+  "id": "15bnj9i",
+  "en": "Fenna dropped a pressed pansy right by shelf Q. She was here.",
+  "max": 110,
+  "ctx": "case l6 \"The Borrowed Journal\": notebook line for the clue"
+ },
+ {
+  "id": "5pfqfg",
+  "en": "Browsing. I can browse. I keep an inn named after a writing tool, I am allowed inside a library. I looked at some spines and went home to my soup.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": first statement of suspect Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "xiq2ej",
+  "en": "Don't wave things at me, porter. Ask what you mean.",
+  "max": 120,
+  "ctx": "case l6 \"The Borrowed Journal\": Hattie Quill (innkeeper) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1xvegec",
+  "en": "I... may have carried my cup in. Teacups and soup ladles, they simply come along with me. That is no crime. It is barely a habit.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "12r0to5",
+  "en": "Aye, I asked where it was kept. He was my great-grandfather. A body may surely ask after her own family's... writings.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "hl4660",
+  "en": "Ink? I do the Inkhorn's books every night with a pen that leaks. Look at these fingers. Forty years of ledgers.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "1bf8w8r",
+  "en": "The journal? Read it. Twice. Reading is free in here, that's the whole point of the place. From six I was out on the steps with the late edition. Ask the street.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": first statement of suspect Juno Pike (paper kid)"
+ },
+ {
+  "id": "1f71rfi",
+  "en": "Not news. Come back when it's news.",
+  "max": 120,
+  "ctx": "case l6 \"The Borrowed Journal\": Juno Pike (paper kid) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "k37dbx",
+  "en": "Forty shouts of \"LATE EDITION\", six till seven. Finch counts them. She thinks I don't know.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "c1sv4l",
+  "en": "Printer's ink. Comes with the job. (She holds up her left hand, black to the wrist.) Doesn't wash off. Don't want it to.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "k15ie",
+  "en": "Tea? Do I look like I can afford tea? Peppermints, a penny a bag. And soup, when Hattie isn't looking.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "18yiv76",
+  "en": "Course I asked. Best book in the building. You should read page forty-one, porter. No, really. You should.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "lna4km",
+  "en": "I was in botany with my pansies. Sable's \"Flora of the North\" is the heaviest book in Quillmoor. Best flower press there is. Don't tell her.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": first statement of suspect Fenna Moss (herbalist)"
+ },
+ {
+  "id": "1rnpp4a",
+  "en": "Doesn't grow in my garden.",
+  "max": 120,
+  "ctx": "case l6 \"The Borrowed Journal\": Fenna Moss (herbalist) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "owyasf",
+  "en": "That's my pansy, right enough. Must have dropped it going past. Shelf Q is on the way to botany. I never so much as glanced at Q.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "7ja2bk",
+  "en": "Ink? Look at these nails. Soil, forty years of it. I sign my name with a thumbprint of compost.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "1m93mfc",
+  "en": "A journal behind the atlases? First I've heard of it. I only know where the heavy books are.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "4xfhk2",
+  "en": "Sable's Lighthouse Bookend",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": other text.trophyName"
+ },
+ {
+  "id": "1np6p7k",
+  "en": "The Borrowed Light",
+  "max": 30,
+  "ctx": "case l7 \"The Borrowed Light\": case title"
+ },
+ {
+  "id": "2yxjg3",
+  "en": "Porter! I light forty-one lamps in this town and I count every one. Tonight I make it forty. Old Quill's ship's lantern, by your own inn door. The hook is bare!",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": intro dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "1y0rhmz",
+  "en": "I lit it at ten, as the town hall struck. At a quarter past I came back and it was gone. (And before you ask: yes, I have paid for the pie.)",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": intro dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "6ruqy3",
+  "en": "One more thing. The lamp at the far end of the lane had blown out. I saw it from here at ten, black as a boot. It stayed dark until I got down there at twenty past.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": intro dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "10nkym6",
+  "en": "Whom did you meet in the lane?",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "14duv3z",
+  "en": "Three souls. Constable Rook on his round, Captain Marlow stumping up from the ferry, and Ada, out late with her tool bag.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": intro dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "o7l15h",
+  "en": "Then let us shed some light on it.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "4q9p2e",
+  "en": "I only borrowed it. The far lamp blew out, and Lantern Lane goes very... black. A constable can hardly say he is afraid of the dark. So I took a light I could carry.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": confess dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "1tieugy",
+  "en": "Afraid of the... Rook, you daft old helmet. I'll put a double wick in the far lamp. And walk the late round with you. I talk to the lamps anyway.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": confess dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "i6op7g",
+  "en": "Under the lantern's candle lay a slip, smudged as a left hand smudges: \"Where the ink keeps warm. You warm your back on it every night. Seventh stone up. Bring a light.\"",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "ywntxt",
+  "en": "The inn door",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "u1pj8h",
+  "en": "The Inkhorn's door, and the bare hook beside it. Old Quill hung his ship's lantern here the night he opened. It has burned every night since. Until tonight.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1xknxid",
+  "en": "Prints in the mud",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1og3s3h",
+  "en": "Big, heavy boot prints in the mud by the well cover. They stop under the hook, turn about, and walk off down the lane in no hurry at all.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1bhv5zq",
+  "en": "The rain barrel",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "qpwvo3",
+  "en": "The barrel has been rolled a yard to stand right under the hook, and there are muddy sole marks on its lid. Somebody could not reach the lantern from the ground.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "14cn6ej",
+  "en": "Drops of candle wax",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "ibsj49",
+  "en": "The lantern was carried off still burning: a line of wax drops runs up the lane, away from the quay, past Ada's shop, the constable's station and the dark far lamp.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "553tje",
+  "en": "Dropped notebook",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1bnofnr",
+  "en": "A constable's notebook in the gutter. The last entry: \"10.00 p.m. Far end of Lantern Lane. All lamps burning. All quiet. R.H.\"",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "z86nl1",
+  "en": "Knocked-out pipe",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1s693nc",
+  "en": "A little cone of pipe ash on the rim of the barrel. Somebody knocked out a pipe here and steadied their nerves before climbing up.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1matr7t",
+  "en": "The Inkhorn's window",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "d1vcih",
+  "en": "Inside, Hattie is wiping the same tankard for the third time and staring at a letter with the Harbour Company's seal. She has not noticed me looking.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "8jlaj7",
+  "en": "Gazette on the step",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1dv1qtv",
+  "en": "Folded open at the crossword, which is finished. In ink, without one correction, and smudged as though the writer's hand had trailed through every word.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": what the porter sees when tapping it"
+ },
+ {
+  "id": "pk3zt4",
+  "en": "Whoever took the lantern wears big boots.",
+  "max": 110,
+  "ctx": "case l7 \"The Borrowed Light\": notebook line for the clue"
+ },
+ {
+  "id": "1tuqq6h",
+  "en": "The moved barrel",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": clue name (short label on a card)"
+ },
+ {
+  "id": "rbtix7",
+  "en": "Someone had to stand on the barrel to reach the hook. Someone short.",
+  "max": 110,
+  "ctx": "case l7 \"The Borrowed Light\": notebook line for the clue"
+ },
+ {
+  "id": "xvtpq8",
+  "en": "Trail of wax",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": clue name (short label on a card)"
+ },
+ {
+  "id": "y5h8j",
+  "en": "The lit lantern went up the lane, away from the quay, towards shop and station.",
+  "max": 110,
+  "ctx": "case l7 \"The Borrowed Light\": notebook line for the clue"
+ },
+ {
+  "id": "mgf8o7",
+  "en": "Marlow came up from the quay and went back down to it. The wax trail leads the other way.",
+  "max": 120,
+  "ctx": "case l7 \"The Borrowed Light\": why this clue rules out Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "14nahu7",
+  "en": "Rook's notebook",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": clue name (short label on a card)"
+ },
+ {
+  "id": "x6vzbl",
+  "en": "Rook wrote: ten o'clock, far end, all lamps burning. Gus saw the far lamp dark at ten.",
+  "max": 110,
+  "ctx": "case l7 \"The Borrowed Light\": notebook line for the clue"
+ },
+ {
+  "id": "19lqezr",
+  "en": "Pipe ash on the barrel",
+  "max": 24,
+  "ctx": "case l7 \"The Borrowed Light\": clue name (short label on a card)"
+ },
+ {
+  "id": "1adwis1",
+  "en": "Whoever climbed onto the barrel smokes a pipe.",
+  "max": 110,
+  "ctx": "case l7 \"The Borrowed Light\": notebook line for the clue"
+ },
+ {
+  "id": "46v8gg",
+  "en": "Ten o'clock? I was at the far end of the lane, on my round. All lamps burning, all quiet. It is in my notebook. If I could only find my notebook.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": first statement of suspect Rook Hobble (constable)"
+ },
+ {
+  "id": "brpnn2",
+  "en": "Mm. I shall look into it. First thing. After a sit-down.",
+  "max": 120,
+  "ctx": "case l7 \"The Borrowed Light\": Rook Hobble (constable) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "bvnq3a",
+  "en": "There it is! See? \"All lamps burning.\" ...The far one was out, you say? Well. It was very... dark to tell.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1p0c7zk",
+  "en": "Rolled a barrel? Anyone under six foot might. I am not short, porter. I am close to the evidence.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1f1fepx",
+  "en": "Regulation boots. Marlow wears the same size, mind. Big feet are not against the law. I checked.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "xov0pz",
+  "en": "A trail towards the station? A great many things lie towards the station. My bed, for one.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1lfx2tu",
+  "en": "Brought the ferry in, stumped up for my supper, saw nowt. A lantern's a lantern. I've a dozen aboard, and every one burns brighter than that old tub.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": first statement of suspect Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "we4hni",
+  "en": "Not in my waters, lad.",
+  "max": 120,
+  "ctx": "case l7 \"The Borrowed Light\": Marlow Brine (ferry captain) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "xaf201",
+  "en": "Stand on a barrel? Me? I've unhooked masthead lamps in a gale without leaving the deck. I duck through every door in this town.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "12d32gj",
+  "en": "Trail runs up the lane? Then it's none of mine. I came from the quay and I went back to it. A sailor walks downhill to his bed.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "10sh5t0",
+  "en": "Aye, big boots. Sea boots. Find me a ferryman in slippers and I'll buy you a pint.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "15airwi",
+  "en": "The town hall clock ran eleven seconds fast. Somebody over-winds it. I set it right at ten and walked home with my tools. A lantern does not tick. I did not look at it.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": first statement of suspect Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "kp7t5u",
+  "en": "I measure time, dear. Not mischief.",
+  "max": 120,
+  "ctx": "case l7 \"The Borrowed Light\": Ada Brasswick (clockmaker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "y1kl88",
+  "en": "A child's size, porter. I have told you this before. Do keep notes.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1hfhmke",
+  "en": "I would need the barrel, yes. I also could not budge it. Have you seen my wrists? They are made for hairsprings.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "5r964o",
+  "en": "My shop lies that way, certainly. So does half the town. I carry a sealed watchmaker's lamp. It does not drip.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1s581xq",
+  "en": "Smoke, near my mainsprings? I would sooner oil them with jam.",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1qyg6rf",
+  "en": "The Constable's Bottle Ship",
+  "max": 170,
+  "ctx": "case l7 \"The Borrowed Light\": other text.trophyName"
+ },
+ {
+  "id": "3zuxc0",
+  "en": "The Golden Quill",
+  "max": 30,
+  "ctx": "case l8 \"The Golden Quill\": case title"
+ },
+ {
+  "id": "14s7wxs",
+  "en": "Porter. You counted seven stones up from the hearth, you pulled out a tin box, and you put my great-grandfather's gold pen in my hand. That was ten minutes ago.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": intro dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1y5q9bs",
+  "en": "I set it down on the one clear spot on the counter, by the key board, with the sealed paper still rolled round it, and went for my spectacles. At midnight: gone.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": intro dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "ekadqo",
+  "en": "And at nine tomorrow the Harbour Company comes with its contract. Who is here? Ivo, with the late post. The mayor, out of the rain. And Juno, by the fire with her soup.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": intro dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "m5zidq",
+  "en": "Then nobody leaves the Inkhorn tonight. Not even the rain.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1r5z3k8",
+  "en": "It was STAMPED, porter. Addressed and sealed: \"To the Town Clerk. Kindly post.\" Ninety years unposted! I could not leave it. It is in my bag. Under T. Delivery at eight.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": confess dialogue, spoken by Ivo Marsh (postman)"
+ },
+ {
+  "id": "4igray",
+  "en": "A deed of gift? \"The Inkhorn is given and may never be sold\"? ...Then the contract is waste paper. As I have always said. Deliver it at eight, Marsh. I shall be in.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "b4pgn5",
+  "en": "And the notes. Newspaper margins. A left hand's smudge. Small inky fingers on the seventh stone. You found the pen weeks ago, Juno. Why not simply take it to Hattie?",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "7smw19",
+  "en": "The paper kid, holding a gold pen? They'd have said I nicked it. But a porter the whole town trusts... Besides. This is where the soup is. Can't let them sell the soup.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": confess dialogue, spoken by Juno Pike (paper kid)"
+ },
+ {
+  "id": "l7dfon",
+  "en": "Soup for life, girl. And a bed upstairs, if you will have it. Porter, wake that constable and tell him the Inkhorn is staying exactly where it is.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1lfrvm3",
+  "en": "Juno slid one last blotted note across the counter, signed this time: \"P.S. The lighthouse log is missing pages. Fancy the harbour, porter? J.\" And the little quill.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1xphtqa",
+  "en": "The late post",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1m7ahiw",
+  "en": "Tonight's letters, stacked square on the counter by the key board: on the one clear spot, exactly where Hattie set the pen down. Two things cannot lie in the same place.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "4x995n",
+  "en": "Fresh ink smear",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1xy1ho9",
+  "en": "A smear of ink beside the spot where the pen lay, so fresh that it comes off on my finger. Whoever picked up the gold had inky hands.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "13zbd4t",
+  "en": "Trodden peppermint",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "15ij3z2",
+  "en": "A peppermint by the end of the counter, dropped and trodden flat. Still sticky. Hattie swept this floor at eleven.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "15t6z7p",
+  "en": "Wet footprints",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1k07y7t",
+  "en": "Wet prints from the counter to the coat pegs by the door. Hattie mopped away the middle of them from sheer habit, so the size is anybody's guess. But they are rain-wet.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "17f4tlw",
+  "en": "The seventh stone",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "c4zfq0",
+  "en": "Behind the loose stone, under the carved inkhorn: a candle stub and small inky fingerprints, dry and dusty. Somebody small was here weeks ago. And put the stone back.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "oxrw9p",
+  "en": "Juno's table",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "g1rmg0",
+  "en": "A scraped soup bowl, and Juno, with Blot poured across her lap. Hattie says the cat settled there at eleven and has not twitched since. Nobody gets up from under Blot.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "n27y5r",
+  "en": "Old Quill's tin box",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "r0jv3f",
+  "en": "Empty now. Inside the lid, in faded copperplate: \"For the town, when it needs it. Kindly post.\" Hattie and I were too dazzled by the gold to read that far.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ur1pj8",
+  "en": "The coat pegs",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "rilxy",
+  "en": "A dripping cape, the mayor's umbrella and Ivo's postbag, buckled tight. \"The mail is not to be opened by porters,\" says Ivo, before I have even asked.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1x7a8lo",
+  "en": "Letters on the spot",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": clue name (short label on a card)"
+ },
+ {
+  "id": "pgsgjx",
+  "en": "The post lies where the pen lay. It was put there after the pen was taken.",
+  "max": 110,
+  "ctx": "case l8 \"The Golden Quill\": notebook line for the clue"
+ },
+ {
+  "id": "68pxxs",
+  "en": "Whoever picked up the pen had ink on their fingers.",
+  "max": 110,
+  "ctx": "case l8 \"The Golden Quill\": notebook line for the clue"
+ },
+ {
+  "id": "2ldx2z",
+  "en": "Someone dropped a peppermint by the counter after eleven.",
+  "max": 110,
+  "ctx": "case l8 \"The Golden Quill\": notebook line for the clue"
+ },
+ {
+  "id": "1aicat3",
+  "en": "Whoever walked from the counter to the door had just come in from the rain.",
+  "max": 110,
+  "ctx": "case l8 \"The Golden Quill\": notebook line for the clue"
+ },
+ {
+  "id": "yru0w7",
+  "en": "Juno had sat by the fire since eleven. Her boots were bone dry. These prints are rain-wet.",
+  "max": 120,
+  "ctx": "case l8 \"The Golden Quill\": why this clue rules out Juno Pike (paper kid)"
+ },
+ {
+  "id": "1pfkjkx",
+  "en": "Small inky fingers",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": clue name (short label on a card)"
+ },
+ {
+  "id": "lisit8",
+  "en": "Someone small with inky fingers found the hiding place weeks ago and left it alone.",
+  "max": 110,
+  "ctx": "case l8 \"The Golden Quill\": notebook line for the clue"
+ },
+ {
+  "id": "7gqatb",
+  "en": "The cat on her lap",
+  "max": 24,
+  "ctx": "case l8 \"The Golden Quill\": clue name (short label on a card)"
+ },
+ {
+  "id": "166a91u",
+  "en": "Blot has slept on Juno's lap since eleven. She never left her stool.",
+  "max": 110,
+  "ctx": "case l8 \"The Golden Quill\": notebook line for the clue"
+ },
+ {
+  "id": "8qqve9",
+  "en": "Blot slept on Juno's lap from eleven until the shouting. Nobody gets up from under Blot.",
+  "max": 120,
+  "ctx": "case l8 \"The Golden Quill\": why this clue rules out Juno Pike (paper kid)"
+ },
+ {
+  "id": "1eolva",
+  "en": "I laid the late post on the counter at a quarter to twelve, by regulation, and have stood at the door ever since, awaiting a signature. A postman does not wander about.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": first statement of suspect Ivo Marsh (postman)"
+ },
+ {
+  "id": "fta6wu",
+  "en": "That is not a postal matter. I handle postal matters.",
+  "max": 120,
+  "ctx": "case l8 \"The Golden Quill\": Ivo Marsh (postman) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "cmeja5",
+  "en": "On the spot where the pen lay? Then I... squared the pile. Later on. A pile must be square. That is not wandering about. That is tidying. Officially.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "1fy12fw",
+  "en": "Stamp-pad ink. Thirty years of it. Miss Pike has it too, mind, and Mrs Quill herself. Ink is not a confession.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "1fzyq5x",
+  "en": "It is raining. I am a postman. We are issued with weather.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "19yi5nr",
+  "en": "Regulation peppermints. They stop the stamps tasting of glue. I may have dropped one. A man may drop a peppermint.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "1tiwhp1",
+  "en": "Don't look at me. I've been under this cat since eleven. Mind you, I'd find that pen quick if I were you, porter. You took long enough over the rest.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": first statement of suspect Juno Pike (paper kid)"
+ },
+ {
+  "id": "9g36j1",
+  "en": "Cold. Ice cold. Try again.",
+  "max": 120,
+  "ctx": "case l8 \"The Golden Quill\": Juno Pike (paper kid) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "nm8lkx",
+  "en": "(She looks at her fingers. Black, as ever.) Maybe someone found it ages back. And maybe that someone left it right where it was. Think about why.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "1oa8obb",
+  "en": "You try standing up with Blot on you. Go on. I lost the feeling in both legs an hour ago and I daren't complain.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "58fx8b",
+  "en": "Feel my boots. Dry as the Gazette's jokes. I've not been near that door since the soup came.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "15oun4s",
+  "en": "Yeah, yeah. Ink. Left hand, right hand, both black. If ink meant guilty they'd have locked me up at nine years old.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "1g2i0ae",
+  "en": "I came in out of the rain, nothing more. If a certain contract is signed at nine tomorrow, that is progress, porter. And progress needs no gold pens. I have my own.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": first statement of suspect Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "oloseg",
+  "en": "I fail to see the municipal relevance.",
+  "max": 120,
+  "ctx": "case l8 \"The Golden Quill\": Ottoline Pompf (mayor) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "3kycc3",
+  "en": "Ink? On these gloves? I sign with a blotter under my wrist, porter. Rose water and blotting paper. One has standards.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "1x9w12d",
+  "en": "Peppermints are for cab drivers. I take tea. Hattie has brought me three cups tonight and is welcome to bring a fourth.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "16qh5lf",
+  "en": "Naturally I was wet. It rains on everyone. Though I must say it rains on me with rather more respect.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "13kk0fb",
+  "en": "Now that you mention it, I did see the postman at the counter just now. Fussing with his pile. But postmen do fuss. I thought nothing of it.",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "696m4r",
+  "en": "The Sealed Deed of Gift",
+  "max": 170,
+  "ctx": "case l8 \"The Golden Quill\": other text.trophyName"
+ }
+]

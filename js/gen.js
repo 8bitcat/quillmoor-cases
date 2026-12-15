@@ -4,6 +4,7 @@
 // spår är ett alibi för en av de oskyldiga. validate() (cases.js) kontrollerar att exakt en misstänkt passar.
 import { CAST, TOWNSFOLK } from './data.js';
 import { validate, firstName } from './cases.js';
+import { nm } from './i18n.js';
 
 function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const hash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
@@ -98,6 +99,9 @@ const T = {
   },
 };
 const HAIR = { auburn: ['an auburn', 'ett kastanjebrunt'], grey: ['a grey', 'ett grått'], black: ['a black', 'ett svart'], blonde: ['a blonde', 'ett blont'], white: ['a white', 'ett vitt'], red: ['a red', 'ett rött'], brown: ['a brown', 'ett brunt'] };
+const HAIRTEXT = (v) => [`${HAIR[v][0][0].toUpperCase() + HAIR[v][0].slice(1)} hair, caught on a splinter. It was not here this morning.`, `${HAIR[v][1][0].toUpperCase() + HAIR[v][1].slice(1)} hårstrå som fastnat på en sticka. Det fanns inte här i morse.`];
+const HAIRNOTE = (v) => [`The culprit has ${HAIR[v][0].replace(/^an? /, '')} hair.`, `Den skyldige har ${HAIR[v][1].replace(/^ett /, '')} hår.`];
+const SUBS = ['oil', 'fish', 'pomade', 'flour', 'lampoil', 'soil', 'soot', 'ink', 'perfume', 'wax', 'tar', 'juice', 'rosin', 'tallow', 'glue', 'spice', 'paint'];
 const SUBNOTE = (v) => [`The culprit carries traces of ${({ oil: 'clock oil', fish: 'fish scales', pomade: 'hair pomade', flour: 'flour', lampoil: 'lamp oil', soil: 'garden soil', soot: 'soot', ink: 'ink', perfume: 'rose perfume', wax: 'moustache wax', tar: 'tar', juice: 'fruit juice', rosin: 'rosin', tallow: 'candle tallow', glue: 'bone glue', spice: 'spice dust', paint: 'red paint' })[v]}.`,
   `Den skyldige bär spår av ${({ oil: 'klockolja', fish: 'fiskfjäll', pomade: 'hårpomada', flour: 'mjöl', lampoil: 'lampolja', soil: 'jord', soot: 'sot', ink: 'bläck', perfume: 'rosenparfym', wax: 'mustaschvax', tar: 'tjära', juice: 'fruktsaft', rosin: 'harts', tallow: 'stearin', glue: 'benlim', spice: 'kryddamm', paint: 'röd färg' })[v]}.`];
 // vad en misstänkt svarar när man visar ett spår: [stämmer in, stämmer inte]
@@ -160,6 +164,28 @@ const MOTIVE = [
 ];
 const ITEM_THEIR = (lost) => [lost[2][0].replace(/^my /, 'the ').replace(/^an? /, 'the '), /^(mitt|ett) /.test(lost[2][1]) ? 'det' : 'den'];
 
+const INTRO0 = (lost, pl) => [`Porter! ${lost[2][0][0].toUpperCase() + lost[2][0].slice(1)} is gone. It was right here ${pl[0]} an hour ago.`, `Portier! ${lost[2][1][0].toUpperCase() + lost[2][1].slice(1)} är borta. Den fanns här ${pl[1]} för en timme sedan.`.replace(/(Mitt|Ett) ([^.]*) är borta\. Den/, '$1 $2 är borta. Det')];
+const INTRO1 = (a, b, c) => [`Only three people came by this evening: ${a}, ${b} and ${c}.`, `Bara tre personer kom förbi i kväll: ${a}, ${b} och ${c}.`];
+const CONFESS0 = (mot, lost) => { const their = ITEM_THEIR(lost); return [mot[0](their[0]), mot[1](their[1])]; };
+const CONFESS1 = (n) => [`Honestly, ${n}! You could simply have asked.`, `Ärligt talat, ${n}! Du kunde ju bara ha frågat.`];
+const CONFESS2 = (n) => [`Case closed. ${n} has it back, and Quillmoor can sleep. Until tomorrow.`, `Fallet är löst. ${n} har fått tillbaka sin sak, och Quillmoor kan sova. Till i morgon.`];
+// All text som byggs när ett dagsfall skapas, uppräknad för översättningen (tools/sprak.mjs): [en, sv, förklaring].
+// Namn står som {0}, {1}, {2}; i «Porter! …» är {0} platsen (t.ex. «in the bakery»).
+export function dynText() {
+  const ut = [], ph = (fn, n) => fn(...Array.from({ length: n }, (_, i) => `{${i}}`));
+  for (const v of Object.keys(HAIR)) { ut.push([...HAIRTEXT(v), 'clue found in the scene: a hair']); ut.push([...HAIRNOTE(v), 'notebook line about the culprit']); }
+  for (const v of SUBS) ut.push([...SUBNOTE(v), 'notebook line about the culprit']);
+  for (const al of ALIBI) for (const i of [2, 3, 4]) ut.push([...ph(al[i], 1), 'alibi clue; {0} is a first name']);
+  for (const lost of [...LOST, ...LOST_NEW]) {
+    ut.push([...INTRO0(lost, ['{0}', '{0}']), 'client opens the daily case; {0} is a place phrase such as "in the bakery" / "on the square"']);
+    for (const mot of MOTIVE) ut.push([...CONFESS0(mot, lost), 'the culprit confesses, light-hearted']);
+  }
+  ut.push([...ph(INTRO1, 3), 'client; {0} {1} {2} are first names']);
+  ut.push([...ph(CONFESS1, 1), 'client to the culprit; {0} is a first name']);
+  ut.push([...ph(CONFESS2, 1), 'the porter (player) closes the case; {0} is the client\'s first name']);
+  return ut;
+}
+
 function shuffle(r, a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 const pick = (r, a) => a[Math.floor(r() * a.length)];
 
@@ -202,14 +228,14 @@ function build(r, date) {
   for (const k of chosen) {
     const v = C[k];
     let spr, name, text, note;
-    if (k === 'hair') { spr = 'hair_' + v; name = ['A single hair', 'Ett hårstrå']; text = [`${HAIR[v][0][0].toUpperCase() + HAIR[v][0].slice(1)} hair, caught on a splinter. It was not here this morning.`, `${HAIR[v][1][0].toUpperCase() + HAIR[v][1].slice(1)} hårstrå som fastnat på en sticka. Det fanns inte här i morse.`]; note = [`The culprit has ${HAIR[v][0].replace(/^an? /, '')} hair.`, `Den skyldige har ${HAIR[v][1].replace(/^ett /, '')} hår.`]; } else if (k === 'sub') { [spr, name, text] = T.sub[v]; note = SUBNOTE(v); } else [spr, name, text, note] = T[k][v];
+    if (k === 'hair') { spr = 'hair_' + v; name = ['A single hair', 'Ett hårstrå']; text = HAIRTEXT(v); note = HAIRNOTE(v); } else if (k === 'sub') { [spr, name, text] = T.sub[v]; note = SUBNOTE(v); } else [spr, name, text, note] = T[k][v];
     clues[k] = { spr, trait: k, val: v, name, note };
     objects.push({ at: spots.pop(), spr, clue: k, name, text });
   }
   // alibi för en av de oskyldiga
   const who = pick(r, inn), al = pick(r, ALIBI), n = firstName(who);
-  clues.alibi = { spr: al[0], name: al[1], note: al[3](n), fits: { [who]: 0 }, no: { [who]: al[4](n) } };
-  objects.push({ at: spots.pop(), spr: al[0], clue: 'alibi', name: al[1], text: al[2](n) });
+  clues.alibi = { spr: al[0], name: al[1], note: nm(al[3], n), fits: { [who]: 0 }, no: { [who]: nm(al[4], n) } };
+  objects.push({ at: spots.pop(), spr: al[0], clue: 'alibi', name: al[1], text: nm(al[2], n) });
   for (const p of shuffle(r, PROPS).slice(0, 2)) objects.push({ at: spots.pop(), spr: p[0], name: p[1], text: p[2] });
   objects.push({ at: 'window', name: ['The window', 'Fönstret'], text: ['Shut tight against the fog. Nobody came or went this way.', 'Ordentligt stängt mot dimman. Ingen har kommit eller gått den här vägen.'] });
   objects.push({ at: 'door', name: ['The door', 'Dörren'], text: ['The door was unlocked all evening. Anyone could have walked in. Three people did.', 'Dörren stod olåst hela kvällen. Vem som helst kunde gå in. Tre personer gjorde det.'] });
@@ -220,22 +246,22 @@ function build(r, date) {
     return out2;
   };
   const names = sus.map((w) => firstName(w));
-  const their = ITEM_THEIR(lost), mot = pick(r, MOTIVE), place = PLACE[scene] || PLACE_NEW[scene];
+  const mot = pick(r, MOTIVE), place = PLACE[scene] || PLACE_NEW[scene];
   const cn = firstName(client);
   return {
     id: 'd' + date, daily: date, district: 'daily', n: dayNumber(date), title: lost[1], client, scene, lost: lost[0],
     intro: [
-      [client, [`Porter! ${lost[2][0][0].toUpperCase() + lost[2][0].slice(1)} is gone. It was right here ${place[0]} an hour ago.`, `Portier! ${lost[2][1][0].toUpperCase() + lost[2][1].slice(1)} är borta. Den fanns här ${place[1]} för en timme sedan.`.replace(/(Mitt|Ett) ([^.]*) är borta\. Den/, '$1 $2 är borta. Det')], 'shock'],
-      [client, [`Only three people came by this evening: ${names[0]}, ${names[1]} and ${names[2]}.`, `Bara tre personer kom förbi i kväll: ${names[0]}, ${names[1]} och ${names[2]}.`]],
+      [client, nm((pl) => INTRO0(lost, pl), place), 'shock'],
+      [client, nm(INTRO1, ...names)],
       ['you', ['Then one of them knows more than they are saying. Let me look around.', 'Då vet en av dem mer än den säger. Låt mig se mig omkring.'], 'happy'],
     ],
     objects, clues,
     suspects: sus.map((w, i) => ({ who: w, says: SAYS[w], shrug: SHRUG[(i + Math.floor(r() * 4)) % 4], react: reactFor(w) })),
     culprit,
     confess: [
-      [culprit, [mot[0](their[0]), mot[1](their[1])], 'shock'],
-      [client, [`Honestly, ${firstName(culprit)}! You could simply have asked.`, `Ärligt talat, ${firstName(culprit)}! Du kunde ju bara ha frågat.`]],
-      ['you', [`Case closed. ${cn} has it back, and Quillmoor can sleep. Until tomorrow.`, `Fallet är löst. ${cn} har fått tillbaka sin sak, och Quillmoor kan sova. Till i morgon.`], 'happy'],
+      [culprit, CONFESS0(mot, lost), 'shock'],
+      [client, nm(CONFESS1, firstName(culprit))],
+      ['you', nm(CONFESS2, cn), 'happy'],
     ],
   };
 }

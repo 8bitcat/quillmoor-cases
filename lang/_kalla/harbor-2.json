@@ -1,0 +1,812 @@
+[
+ {
+  "id": "1j1xgsu",
+  "en": "The thief is a tea drinker.",
+  "max": 110,
+  "ctx": "case h3 \"The Compass Goes Astray\": notebook line for the clue"
+ },
+ {
+  "id": "1jvz07x",
+  "en": "Right-handed snips",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": clue name (short label on a card)"
+ },
+ {
+  "id": "16wkj0f",
+  "en": "The lashing was cut with scissors by a right hand.",
+  "max": 110,
+  "ctx": "case h3 \"The Compass Goes Astray\": notebook line for the clue"
+ },
+ {
+  "id": "4pedus",
+  "en": "Fresh tar",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": clue name (short label on a card)"
+ },
+ {
+  "id": "1l4j0em",
+  "en": "The thief trod in fresh tar. Corvin's pale spats are spotless. Dolly hides her shoes.",
+  "max": 110,
+  "ctx": "case h3 \"The Compass Goes Astray\": notebook line for the clue"
+ },
+ {
+  "id": "1jj5r4w",
+  "en": "Corvin's cream spats are spotless. He never set foot on that tarred deck.",
+  "max": 120,
+  "ctx": "case h3 \"The Compass Goes Astray\": why this clue rules out Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "1xaehv5",
+  "en": "Clock wound at nine",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": clue name (short label on a card)"
+ },
+ {
+  "id": "1yhe86o",
+  "en": "Ada was up the clock tower at nine sharp, a quarter of an hour from the quay.",
+  "max": 110,
+  "ctx": "case h3 \"The Compass Goes Astray\": notebook line for the clue"
+ },
+ {
+  "id": "1vnzha2",
+  "en": "Ada wound the town clock at nine. To get there and back she was gone from 8.45 to 9.15.",
+  "max": 120,
+  "ctx": "case h3 \"The Compass Goes Astray\": why this clue rules out Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "1o02b7s",
+  "en": "Clock oil on the box",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": clue name (short label on a card)"
+ },
+ {
+  "id": "1pc7s8k",
+  "en": "Ada's clock oil is on the compass box. She has had her hands on it.",
+  "max": 110,
+  "ctx": "case h3 \"The Compass Goes Astray\": notebook line for the clue"
+ },
+ {
+  "id": "6otpt1",
+  "en": "I was taking the evening air in my new spats. Cream. Hand-stitched. One does not take cream spats aboard a herring boat. One barely takes them outdoors.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": first statement of suspect Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "wt10jp",
+  "en": "I couldn't possibly comment. I am being looked at.",
+  "max": 120,
+  "ctx": "case h3 \"The Compass Goes Astray\": Corvin Plume (gentleman of leisure) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1egct61",
+  "en": "Tar? On THESE? Examine them. Go on. Closer. Not that close. Spotless. I would sooner walk the plank.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "tuc29l",
+  "en": "Tea from a tin cup? I'd rather lick the boat. A peppermint is the only civilised refreshment out of doors.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "1bqe834",
+  "en": "I am right-handed, since you ask. I am told my left profile is the finer one, however.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "1hfxkyw",
+  "en": "A compass! Fancy! No, I was only passing, and asking Bertil things. Friendly things. About sizes. Of things. Is it warm out here? I'm warm.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": first statement of suspect Dolly Crumb (baker)"
+ },
+ {
+  "id": "15n3fxz",
+  "en": "Oh! I don't know anything about that. Nothing at all! Bun?",
+  "max": 120,
+  "ctx": "case h3 \"The Compass Goes Astray\": Dolly Crumb (baker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "r43lod",
+  "en": "Well, I do carry a flask, a baker's up at four, but so does Ada! She drinks it by the pint. Hers is the strong one. Mine's the milky one. Oh.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "1dauv2d",
+  "en": "My shoes? No, you can't see them, they're shy. ...That's treacle. Baker's treacle. It's very like tar. People often say so.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "x4q0hi",
+  "en": "Scissors? I've my string scissors in my apron, every baker has. For string. Only ever for string!",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "11q7qrz",
+  "en": "I mended that compass lid last Thursday. Tonight I came to listen to the hinge. It did not squeak. Then I left to wind the town clock, as I do at nine. Precisely.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": first statement of suspect Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "1mvc2lc",
+  "en": "Imprecise. Bring me facts with numbers on them.",
+  "max": 120,
+  "ctx": "case h3 \"The Compass Goes Astray\": Ada Brasswick (clockmaker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1yaz5l",
+  "en": "Rook chalks it up every night. It is the one thing he stays awake for. Nine o'clock, to the second. The tower is a quarter of an hour from here.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "sq7sii",
+  "en": "My oil, naturally. One drop on the hinge, last Thursday. I'd be ashamed if you had not found it.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1hx5das",
+  "en": "A right-handed cut. I am left-handed, and I would never have used scissors. I'd have untied the cord and labelled it.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "hr5g3k",
+  "en": "The Marzipan Compass",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": other text.trophyName"
+ },
+ {
+  "id": "1oip7ty",
+  "en": "The Bell That Kept Quiet",
+  "max": 30,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": case title"
+ },
+ {
+  "id": "1oemarv",
+  "en": "PORTER! MY BELL! The brass one I ring when the fruit boat's in! Somebody's had it off its hook, in my own warehouse!",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": intro dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "10rl2u2",
+  "en": "There is no need to shout, Miss Thistle. I am standing right here.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "38ku2x",
+  "en": "I'M NOT SHOUTING. THIS IS MY INDOOR VOICE. I locked up at nine, bell on its beam. Opened at dawn: bare hook. Not one clang all night. I'd have heard. I hear everything.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": intro dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "18v7rwm",
+  "en": "Who would want your bell silenced?",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1kxu5mw",
+  "en": "NOBODY! Everybody LOVES that bell! Bertil's boat lies right under my hatch, the fiddler practises at my door, and the constable naps on my sacks. Ask them!",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": intro dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "yrj7fr",
+  "en": "Aye. It's in my boat, wrapped in a net. I fish nights and sleep days. And day starts at six, with THAT. Thirty years. Even the herring have complained.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": confess dialogue, spoken by Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "7kvykh",
+  "en": "YOU COULD HAVE SAID!",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": confess dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "1yxf7k8",
+  "en": "I did. Thirteen times, in writing. And once to your face. You were ringing.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": confess dialogue, spoken by Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "m8qahj",
+  "en": "...Half past seven, then. And a pound of plums a week for your trouble. NOT the pickled ones.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": confess dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "1hop5ti",
+  "en": "The clapper had been wedged still with a wad of paper. I smoothed it out: another page cut from the lighthouse log.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "soip6w",
+  "en": "\"The queen went down at ten past two. M. showed no mercy.\" No ship called the Queen has ever sailed from Quillmoor. I asked.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "42tlm0",
+  "en": "The bell hook",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1duyvc9",
+  "en": "The bell's hook, high on the beam. No crate has been dragged under it, and the dust on Nell's stepstool lies unbroken. Whoever lifted the bell down simply reached up.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "41elu4",
+  "en": "Ash on the crate",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "7w919g",
+  "en": "A little heap of pipe ash on the crate beneath the hook, still faintly warm in the middle. Somebody stood here smoking, thinking it over.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1uijyz2",
+  "en": "Rosin by the door",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1in1gvv",
+  "en": "Rosin dust by the door, in a fiddle-shaped patch. Percy stands here each evening and tunes to Nell's bell: a perfect A. Chalked on the post: \"A = bell. Do NOT lose.\"",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "nh85i0",
+  "en": "Forgotten on the sacks: \"Complaint 14 re: Thistle's bell. Action: none. That bell wakes me for my shift. Without it I should sleep till Thursday. R.H.\"",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ng9afi",
+  "en": "A wool mitten",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "13ijsy5",
+  "en": "Behind a barrel: a thick wool mitten, stiff with salt. Harbor Board issue: a pair to every fisherman and constable. Just the thing to gag a clapper. Its twin is gone.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "rbeikm",
+  "en": "The loading hatch",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1kffbfw",
+  "en": "Nell's padlock on the street door is untouched. But the loading hatch on the water side has only a latch, and the latch is up. Below it: black water and boats.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "y7no4y",
+  "en": "Pickled plums",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "in488p",
+  "en": "A barrel of pickled plums, marked \"EXPORT\". Nell has been exporting this same barrel for six years. It has never once left.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1ve3blo",
+  "en": "A dent in the sacks",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "pqe5s8",
+  "en": "A constable-shaped dent in the sacks. It is still warm. I am told it is always still warm.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "3ikm79",
+  "en": "The thief reached the beam without a stool. Someone tall.",
+  "max": 110,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": notebook line for the clue"
+ },
+ {
+  "id": "stgli4",
+  "en": "Warm pipe ash",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": clue name (short label on a card)"
+ },
+ {
+  "id": "udooy3",
+  "en": "The thief smoked a pipe beneath the hook.",
+  "max": 110,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": notebook line for the clue"
+ },
+ {
+  "id": "309qgd",
+  "en": "Percy's tuning spot",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": clue name (short label on a card)"
+ },
+ {
+  "id": "1ot91fa",
+  "en": "Percy's rosin is by the door. But he tunes his fiddle to that bell every evening.",
+  "max": 110,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": notebook line for the clue"
+ },
+ {
+  "id": "d6kmeq",
+  "en": "Percy tunes his fiddle to that bell every evening. Without it he is lost. He needs it.",
+  "max": 120,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": why this clue rules out Percy Lark (street musician)"
+ },
+ {
+  "id": "1siebkr",
+  "en": "Complaint 14",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": clue name (short label on a card)"
+ },
+ {
+  "id": "1kl2fif",
+  "en": "Rook refuses to act against the bell. It is the only thing that wakes him.",
+  "max": 110,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": notebook line for the clue"
+ },
+ {
+  "id": "139wu33",
+  "en": "Rook needs that bell: it is the only thing in Quillmoor that wakes him for his shift.",
+  "max": 120,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": why this clue rules out Rook Hobble (constable)"
+ },
+ {
+  "id": "ii9gos",
+  "en": "Harbor Board mitten",
+  "max": 24,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": clue name (short label on a card)"
+ },
+ {
+  "id": "xi30fu",
+  "en": "A winter mitten issued only to fishermen and constables. One is missing its twin.",
+  "max": 110,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": notebook line for the clue"
+ },
+ {
+  "id": "1b0ff5t",
+  "en": "The bell? Gone? But that is my A! I tune to it every evening. Without it I've been playing in something nearer G and a half. People have noticed.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": first statement of suspect Percy Lark (street musician)"
+ },
+ {
+  "id": "1a5novf",
+  "en": "Hm? Sorry. I was listening to the rain.",
+  "max": 120,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Percy Lark (street musician) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "kriwp7",
+  "en": "That's my spot, yes. I chalked the post myself. One doesn't steal one's own tuning fork, porter.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "5804v2",
+  "en": "A pipe? With these lungs? I need them for the long notes. I take a peppermint, like a gentleman.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "k9why7",
+  "en": "I could reach it, I suppose. I'm all arms. But I have only ever touched that bell with my ears.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "16b8gqj",
+  "en": "I was on duty all night. Vigilant. Eyes like a... what's the bird. Anyway, I heard nothing, which proves it was a very quiet crime.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": first statement of suspect Rook Hobble (constable)"
+ },
+ {
+  "id": "1iujybb",
+  "en": "I'll look into it. First thing. After a sit-down.",
+  "max": 120,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Rook Hobble (constable) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1yigz0y",
+  "en": "Ah. You've read it. Well, it's true. No bell, no constable. I was forty minutes late this morning and nobody woke me to tell me.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "j3xp3d",
+  "en": "Up there? I'd want a ladder, a helper and a written order. I am built for stability, not height.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "9c6isj",
+  "en": "Board issue, aye. Got mine on me. Both of them. Look: one, two. I count them every night. It passes the time.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "itrrr2",
+  "en": "I do like a pipe on watch. Keeps the eyes open. In theory.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1iqmf4",
+  "en": "A bell's gone quiet and folk call it a crime. I call it Tuesday improving. I was on my boat, mending nets. Awake, which is more than some.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": first statement of suspect Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "172lsej",
+  "en": "Hrm. Ask the herring.",
+  "max": 120,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Bertil Saltgrim (fisherman) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1pf4mzd",
+  "en": "Aye, I smoke a pipe. So does half the harbor. The other half coughs.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "1kh2c54",
+  "en": "Board mitten. I had two. Now I've one. The sea takes things. ...That's all I'm saying.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "dczgvt",
+  "en": "Complaint fourteen. Hrm. I wonder who filed the other thirteen.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "wobjw8",
+  "en": "I can reach most things. Comes of being tall. Doesn't make a man a thief. Makes him useful at weddings.",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "1qc3gt1",
+  "en": "The Half-Past-Seven Bell",
+  "max": 170,
+  "ctx": "case h4 \"The Bell That Kept Quiet\": other text.trophyName"
+ },
+ {
+  "id": "18yo87z",
+  "en": "The Lullaby Goes Missing",
+  "max": 30,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": case title"
+ },
+ {
+  "id": "olu1ww",
+  "en": "The music box is gone from the mantel. My grandmother's. It plays the Harbor Lullaby, and the sailors won't settle their bills without it. So this is serious.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": intro dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "p0w6jk",
+  "en": "When was it last heard?",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "jpf2t2",
+  "en": "It played at nine. By ten the mantel was bare. The taproom was near empty: Percy fiddling in the corner, Fenna with the week's herbs, Captain Brine by the fire.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": intro dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1x3pn12",
+  "en": "And you were at the front desk all the while, porter, so don't tell me it walked out through the front door.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": intro dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "xp2hqy",
+  "en": "It did not. Blot was asleep on my feet, and he complains about draughts.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "uidu7l",
+  "en": "I bet Captain Brine a shilling that I knew the Harbor Lullaby by heart. I know eleven notes of it. Eleven! I only took the box out to the stable to practise.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": confess dialogue, spoken by Percy Lark (street musician)"
+ },
+ {
+  "id": "mh5edz",
+  "en": "Eleven? Lad, the whole tune's only sixteen. I'd have called that a draw.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": confess dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "1fwmg36",
+  "en": "The box goes back on the mantel, Percy. And you'll practise in my taproom, where I can hear you get it wrong.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "hzu2xj",
+  "en": "Under the music box, folded small to stop it rattling, lay another page from the lighthouse log.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "8drxrj",
+  "en": "No words this time. Two columns of tally marks, headed E and M. Hundreds of them. Somebody out there is counting something.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "17yba9d",
+  "en": "The high mantel",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1quzre6",
+  "en": "The box stood at the back of the mantel, higher than Hattie can reach. Her fire stool hangs on its nail, cold. Whoever took the box simply put up an arm.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "13l7zzj",
+  "en": "A hair on the mantel",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "akkpqf",
+  "en": "One hair on the mantel's edge, caught in a splinter. Red as a fox. Hattie dusts that shelf every dawn, grimly, so it came there today.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "re9357",
+  "en": "Ash on the armrest",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1ep51a0",
+  "en": "Marlow's chair by the fire. On the armrest a full hour of pipe ash stands in one unbroken grey tower. He has not stirred since nine. He snores in tune.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "qlp3pb",
+  "en": "Hattie's slate",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "nrg1b0",
+  "en": "\"Music box catch: under the mermaid's tail. Shown to Capt. Brine and Percy (asked 3 times). No one else.\" And at a quarter past ten I heard it play, out in the yard.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "fa8uy9",
+  "en": "Lavender on the mantel",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1rv2alo",
+  "en": "A sprig of fresh lavender lies exactly where the music box stood. Fenna's lavender: nobody else grows it on this side of the hill.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1jy2264",
+  "en": "Blot's prints, across the dusty piano lid and away towards my desk. He has an alibi. He was on my feet. I have the pins and needles to prove it.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "qqltf9",
+  "en": "Fenna's herbs",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1ss87wp",
+  "en": "The week's herbs on the table, in labelled bundles: \"For soup.\" \"For linen.\" \"For the Constable (NOT for sleep).\"",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1a03mpl",
+  "en": "The good ale",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "wl2vf",
+  "en": "Hattie's best barrel. A chalk line shows the level at closing time yesterday. A second, lower line is labelled: \"After Bertil.\"",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": what the porter sees when tapping it"
+ },
+ {
+  "id": "cqamcw",
+  "en": "The thief reached the back of the mantel without the stool. Someone tall.",
+  "max": 110,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": notebook line for the clue"
+ },
+ {
+  "id": "1can7nx",
+  "en": "A red hair",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": clue name (short label on a card)"
+ },
+ {
+  "id": "1305z24",
+  "en": "A red hair, left on the mantel today.",
+  "max": 110,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": notebook line for the clue"
+ },
+ {
+  "id": "76orv3",
+  "en": "Tower of ash",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": clue name (short label on a card)"
+ },
+ {
+  "id": "1o4eved",
+  "en": "An hour of pipe ash stands unbroken on Marlow's armrest.",
+  "max": 110,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": notebook line for the clue"
+ },
+ {
+  "id": "wxeilc",
+  "en": "An hour of pipe ash stood unbroken on Marlow's armrest. He never left his chair.",
+  "max": 120,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": why this clue rules out Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "cgaisv",
+  "en": "The hidden catch",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": clue name (short label on a card)"
+ },
+ {
+  "id": "e2myd7",
+  "en": "The box played after it vanished. Only Marlow and Percy were ever shown the catch.",
+  "max": 110,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": notebook line for the clue"
+ },
+ {
+  "id": "12ogg98",
+  "en": "Fenna was never shown the hidden catch, yet the thief set the box playing in the yard.",
+  "max": 120,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": why this clue rules out Fenna Moss (herbalist)"
+ },
+ {
+  "id": "1suqv78",
+  "en": "Fenna's lavender",
+  "max": 24,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": clue name (short label on a card)"
+ },
+ {
+  "id": "1ubmh3w",
+  "en": "Fenna's lavender lay where the music box had stood.",
+  "max": 110,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": notebook line for the clue"
+ },
+ {
+  "id": "rco3jf",
+  "en": "Gone? The music box? How awful. I hardly ever looked at it. I certainly never stood under it for an hour with my eyes shut, humming along. Who told you that?",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": first statement of suspect Percy Lark (street musician)"
+ },
+ {
+  "id": "11i1jnq",
+  "en": "Mm? I was composing. In my head. It's gone now.",
+  "max": 120,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Percy Lark (street musician) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "dhvkos",
+  "en": "Red? Well. Fenna is red too, you know. We are often mistaken for one another. From a great distance. In fog.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "1bpgt95",
+  "en": "I'm tall, yes. It is a curse. I bang my head on this very beam twice a night. Ask the beam.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "1v434s9",
+  "en": "The mermaid's tail, yes, Hattie showed me. I asked nicely. Three times. One likes to know how things work. Musically. Is it warm in here?",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "1xhle46",
+  "en": "I brought the week's herbs, same as every Friday. Mint for the kitchen, lavender for the linen. I've dirt under my nails and nothing up my sleeves.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": first statement of suspect Fenna Moss (herbalist)"
+ },
+ {
+  "id": "l4ed75",
+  "en": "Doesn't grow in my garden, that.",
+  "max": 120,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Fenna Moss (herbalist) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "4avz68",
+  "en": "Mine, aye. I tuck a sprig behind that box every week, for the moths. Tonight, about a quarter to ten, there was no box. So I laid it down and thought: odd.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "13f2dxg",
+  "en": "Reach that? Love, I need a stool for my own top shelf. Why d'you think I took up gardening? It's all down there.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "16ie0de",
+  "en": "A catch? I thought you just lifted the lid. Never touched the thing. Music's for folk who can sit still.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "12mrl86",
+  "en": "Fog's too thick to cross, so I'm laid up by Hattie's fire with a pipe. Shut my eyes at nine. Opened them when you poked me. A fine evening's work.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": first statement of suspect Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "1r49uks",
+  "en": "Can't say. I was resting my eyes. Thoroughly.",
+  "max": 120,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Marlow Brine (ferry captain) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "aw1215",
+  "en": "Would you look at that. A whole hour and not a crumb spilt. Steady hand, steady chair. That's seamanship, that is.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "17jdmt",
+  "en": "Red? Mine went white the winter of the big ice. All at once. Frightened the gulls.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "1e7pv7j",
+  "en": "Aye, I know the catch. Hattie's gran showed me when I was a lad. Never told a soul. A captain can keep a secret.",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": Marlow Brine (ferry captain) reacts to a clue"
+ }
+]

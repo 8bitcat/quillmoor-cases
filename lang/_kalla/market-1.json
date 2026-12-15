@@ -1,0 +1,680 @@
+[
+ {
+  "id": "1tqy96u",
+  "en": "The Scales Take a Walk",
+  "max": 30,
+  "ctx": "case m1 \"The Scales Take a Walk\": case title"
+ },
+ {
+  "id": "12dt9im",
+  "en": "PORTER! MY SCALES! Brass, two pans, hung on that hook since my mother's day. GONE! How do I sell a pound of pears now? BY GUESSING?",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": intro dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "1jy330o",
+  "en": "When did you last see them, Miss Thistle?",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "nsbkfh",
+  "en": "Nine o'clock. The rain came, and I ran to pull the pears in. Back at half past: bare hook. The weights are still in their box. Who takes scales and leaves the weights?",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": intro dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "83kpqu",
+  "en": "Who was near your stall?",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1tugmmg",
+  "en": "Tilda Wick, doing the stall candles. Old Vane, buying wick. And Oskar Ferrule, selling umbrellas like hot buns. You've not met the market folk. BE NICE.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": intro dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "12j4b9i",
+  "en": "Yes, yes. I have them. On Monday I bought a pound of her pears. At home, on my own little scale: fourteen ounces. I thought: the beam is bent. A bent beam I can mend.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": confess dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "dq7uyg",
+  "en": "I've straightened ten thousand umbrella ribs. I cannot walk past a crooked thing. It was to be back by morning. A kindness. With a little glue.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": confess dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "fxuh01",
+  "en": "MY SCALES ARE STRAIGHT AS A PARSNIP!",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": confess dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "ldundk",
+  "en": "They are. I measured. Straight as a rib, Miss Thistle, and I beg your pardon. And they still say fourteen ounces is a pound.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": confess dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "morbky",
+  "en": "I tried it myself. Nell's pound weight in one pan, a pound of the Inkhorn's butter in the other. The butter went down. The scales are honest. So what is lying?",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1jjoaxm",
+  "en": "The awning cord",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "m56hml",
+  "en": "To get at the hook somebody untied the awning cord, then did it up again. Right over left, crossed the wrong way round. That is how a left hand ties.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1yh3cu2",
+  "en": "The rain has made paste of the dust by Nell's counter. Two prints in it, toes to the hook. Big boots, flat and wide. Nell's own are bigger still, and point the other way.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1r5rwo3",
+  "en": "Drips on the counter",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "n15wmi",
+  "en": "A row of white drips along the counter, right under the hook. Candle tallow, still soft. Somebody stood here with a lit taper tonight.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "kwomll",
+  "en": "A dry ring",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "7x9vps",
+  "en": "Odd. The cobbles before the hook are soaked, all but a neat round patch, dry as toast. Whoever stood here stood under an umbrella, and took their time.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "go1d1m",
+  "en": "The sticky hook",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "hh53if",
+  "en": "The empty hook is tacky to the touch. Brown, and it smells like a boiled hoof. Bone glue. Nell sells pears. Pears are sticky, but not like this.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1aru4k5",
+  "en": "Bone dry at nine, says Nell. Now there is a hand's depth of water in it. It has rained hard and without a pause since the town clock struck.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1l7nfqx",
+  "en": "A glass marble",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1v0bmun",
+  "en": "A green glass marble in the gutter, with a twist of white inside. Somebody's best shooter. It has rolled a long way to get here, probably from a winning streak.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1x5ntet",
+  "en": "The weight box",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1kypq6b",
+  "en": "Nell's weights, snug in their box: pound, half, quarter and the little ones. All present, all shining. Rather too shining, for a box that lives among pears.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1onh9ju",
+  "en": "Paper lanterns",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "21l6d4",
+  "en": "Paper lanterns on a string across the lane, red, gold and teal. The rain has not put out a single one. Tilda Wick's work, they tell me. She waxes the paper.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": what the porter sees when tapping it"
+ },
+ {
+  "id": "licock",
+  "en": "The awning cord was retied by a left hand.",
+  "max": 110,
+  "ctx": "case m1 \"The Scales Take a Walk\": notebook line for the clue"
+ },
+ {
+  "id": "1pabww0",
+  "en": "Whoever stood at the hook wears big boots.",
+  "max": 110,
+  "ctx": "case m1 \"The Scales Take a Walk\": notebook line for the clue"
+ },
+ {
+  "id": "1a4wjra",
+  "en": "Soft tallow",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": clue name (short label on a card)"
+ },
+ {
+  "id": "a11c4i",
+  "en": "Fresh candle tallow on the counter, right under the hook. A chandler's trace.",
+  "max": 110,
+  "ctx": "case m1 \"The Scales Take a Walk\": notebook line for the clue"
+ },
+ {
+  "id": "d76c9l",
+  "en": "The dry ring",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": clue name (short label on a card)"
+ },
+ {
+  "id": "bguy6e",
+  "en": "It has rained since nine. The thief stood under an umbrella. Edmund has never owned one.",
+  "max": 110,
+  "ctx": "case m1 \"The Scales Take a Walk\": notebook line for the clue"
+ },
+ {
+  "id": "71y6mf",
+  "en": "Edmund owns no umbrella and walked about soaked. The thief left a dry ring on the cobbles.",
+  "max": 120,
+  "ctx": "case m1 \"The Scales Take a Walk\": why this clue rules out Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "aljbg9",
+  "en": "Bone glue on the hook",
+  "max": 24,
+  "ctx": "case m1 \"The Scales Take a Walk\": clue name (short label on a card)"
+ },
+ {
+  "id": "4hwcgv",
+  "en": "The scale hook is tacky with bone glue. Umbrella makers boil it by the pot.",
+  "max": 110,
+  "ctx": "case m1 \"The Scales Take a Walk\": notebook line for the clue"
+ },
+ {
+  "id": "n93k57",
+  "en": "I light the stall candles at nine, every stall, rain or no rain. Nell's was the fourth. I'd my new umbrella up, and a taper. I saw the scales then. I'm fairly sure I did.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": first statement of suspect Tilda Wick (chandler)"
+ },
+ {
+  "id": "5f6pza",
+  "en": "I couldn't say, dear. I make light. I don't shed it.",
+  "max": 120,
+  "ctx": "case m1 \"The Scales Take a Walk\": Tilda Wick (chandler) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1i6cebk",
+  "en": "Mine, of course. I lit her candle from that very spot and it dripped. I drip on everything. Ask my cat. He is partly waterproof.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "tovb83",
+  "en": "Big boots? Look down, dear. Narrow as candle moulds. I've the feet of a heron and the height to match.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "xx07p0",
+  "en": "I had an umbrella up, yes. Bought it off Oskar this morning. It's the first one I've owned that doesn't leak. He's very proud of it.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "60rh7j",
+  "en": "Came for wick. Got wet. Went to stand under the baker's eaves. Didn't touch her scales. Never weigh anything. A lamp's lit or it isn't.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": first statement of suspect Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "8g11o3",
+  "en": "Umbrella. No. Forty years of weather. A man with an umbrella has given up.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "ybrc95",
+  "en": "Left-handed, aye. So am I. Wouldn't tie it that badly.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "14daqpu",
+  "en": "Big boots. Mine are. Still wet. Look.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "1fhl2kn",
+  "en": "A wet night is my harvest, young man. Eleven umbrellas since nine. I'd no time to look at scales. Though I might say a word about them. No. No, I shan't.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": first statement of suspect Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "1izw2m1",
+  "en": "Hm? No. That's not properly made, whatever it is.",
+  "max": 120,
+  "ctx": "case m1 \"The Scales Take a Walk\": Oskar Ferrule (umbrella maker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1ggu5ji",
+  "en": "Bone glue? Well. I do carry a pot. Every seam of mine is glued and stitched. It gets about. I've found it in my soup.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Oskar Ferrule (umbrella maker) reacts to a clue"
+ },
+ {
+  "id": "1hclttx",
+  "en": "I'm left-handed, yes. So is the keeper. Left hands make the best umbrellas. That's not a clue, that's a fact of the trade.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Oskar Ferrule (umbrella maker) reacts to a clue"
+ },
+ {
+  "id": "3u8x28",
+  "en": "A dry ring? Then it was a good umbrella. Eight ribs, properly sprung. ...I mean to say, anybody's. Half the market has one of mine.",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": Oskar Ferrule (umbrella maker) reacts to a clue"
+ },
+ {
+  "id": "2zo4le",
+  "en": "The Honest Beam",
+  "max": 170,
+  "ctx": "case m1 \"The Scales Take a Walk\": other text.trophyName"
+ },
+ {
+  "id": "8bvovx",
+  "en": "A Pound of Honey, Nearly",
+  "max": 30,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": case title"
+ },
+ {
+  "id": "1pvzduh",
+  "en": "Oh, porter! My honey's gone! A whole pound of heather honey, bought at the market today. It's for the Mayor's gingerbread, and you know how she is about gingerbread!",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": intro dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "1f03xux",
+  "en": "Where did you keep it?",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "v7ubgn",
+  "en": "On the floor shelf behind the flour bins, where it's cool. There at half past eight. At nine: a sticky ring. And the shop door was bolted! Only the bread hatch was open.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": intro dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "1lz62x1",
+  "en": "Who came by this evening?",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "tpxvx4",
+  "en": "Mirabel Fig, the fortune teller, for saffron buns. She read my tea leaves! The constable, warming up. And Juno, for the Gazette's loaf. All through the hatch, mind.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": intro dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "1rtxjkh",
+  "en": "It's NEWS, all right? Nell's scales go walkabout, old Ferrule says a pound's not a pound, so I tested one. Post office scales can't lie. Ivo would have them arrested.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": confess dialogue, spoken by Juno Pike (paper kid)"
+ },
+ {
+  "id": "1y9bsrr",
+  "en": "Fourteen ounces! In a pound jar! I was bringing it straight back. It's mostly all there.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": confess dialogue, spoken by Juno Pike (paper kid)"
+ },
+ {
+  "id": "1bh0pzm",
+  "en": "Mostly?",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": confess dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "xvrjfk",
+  "en": "I had to check it was honey. Twice. That's journalism.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": confess dialogue, spoken by Juno Pike (paper kid)"
+ },
+ {
+  "id": "lh7ele",
+  "en": "I borrowed the post scales and a pocketful of market weights. Nell's pound: fourteen ounces. Fenna's: fifteen. Bertil's: thirteen. Every stall is short. No two the same.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "xjts70",
+  "en": "The bread hatch",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1babuqx",
+  "en": "The hatch is the only way in, and it was made for loaves. I got my head and one shoulder through, and Dolly had to pull me out by the belt. Someone short went in here.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "103bbm0",
+  "en": "Flour on the floor behind the bins, and in it a neat trail from the hatch to the honey shelf and back. Small boots, set down on tiptoe.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "11yskv5",
+  "en": "Dust on the table",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "4yj3pg",
+  "en": "A scatter of golden-red dust on Dolly's table, an arm's length from the honey shelf. Spice dust: cinnamon, clove and something that makes my eyes water.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "p0as1v",
+  "en": "A print on the oven",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1msqyps",
+  "en": "On the warm oven door, at about the height of a short man's face: the waxy print of a moustache, curled at both ends. Somebody dozed off standing up.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "kit8uu",
+  "en": "A weighing slip",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1pn9ua6",
+  "en": "Dropped under the hatch: \"Post counter, 8.50 pm. One jar of honey, marked 1 lb. Weighs 14 oz. Weighed for the press, no fee. I.M.\" The jar was on its shelf at half past.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1q3j4ue",
+  "en": "A silver thimble",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1dbkeyu",
+  "en": "A thimble under the flour bin, worn thin at the tip. Too small for Dolly's thumb. It would fit a mayor. But a mayor does not sew her own buttons. Does she?",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "w17x55",
+  "en": "The order book",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1rary3w",
+  "en": "Open at Saturday: \"Her Worship. Her own weight in gingerbread, for the children, as the custom is.\" And below, in pencil: \"She's shrunk again. Poor mites.\"",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "wz2la",
+  "en": "A tower of saffron buns in the window, and a card: \"Full weight or your penny back.\" Dolly underlined it this morning. Twice.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "36ptgt",
+  "en": "Dolly's tea leaves",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "8dzery",
+  "en": "The cup Mirabel read. \"A dark stranger will take something sweet,\" she told Dolly. Dolly thought she meant a bun. She gave me one, to be on the safe side.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": what the porter sees when tapping it"
+ },
+ {
+  "id": "157afth",
+  "en": "The narrow hatch",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": clue name (short label on a card)"
+ },
+ {
+  "id": "16wupcz",
+  "en": "The thief climbed in through the bread hatch. Someone short.",
+  "max": 110,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": notebook line for the clue"
+ },
+ {
+  "id": "1jwp5i7",
+  "en": "Small prints in flour",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": clue name (short label on a card)"
+ },
+ {
+  "id": "ve7j9v",
+  "en": "Spice dust",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": clue name (short label on a card)"
+ },
+ {
+  "id": "1rcumd2",
+  "en": "Spice dust on the table by the honey shelf. Mirabel sheds it wherever she goes.",
+  "max": 110,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": notebook line for the clue"
+ },
+ {
+  "id": "10v0dd3",
+  "en": "Rook's waxed moustache is printed on the oven door. He was inside the bakery.",
+  "max": 110,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": notebook line for the clue"
+ },
+ {
+  "id": "ixmqkx",
+  "en": "Weighed for the press",
+  "max": 24,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": clue name (short label on a card)"
+ },
+ {
+  "id": "7lz140",
+  "en": "At 8.50, minutes after it vanished, the jar was weighed at the post office, \"for the press\".",
+  "max": 110,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": notebook line for the clue"
+ },
+ {
+  "id": "313xje",
+  "en": "Got the Gazette's loaf, legged it. That's all. Why would I want honey? I'm not a bear. Although, speaking as the press: what does a pound of honey weigh, would you say?",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": first statement of suspect Juno Pike (paper kid)"
+ },
+ {
+  "id": "1vod39d",
+  "en": "No comment. That's what people say to me. Feels great.",
+  "max": 120,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Juno Pike (paper kid) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "84v3m0",
+  "en": "\"For the press\" could be anybody. There's loads of press. There's me, and... there's loads. Anyway the public has a right to know. What the public weighs.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "12xx8y5",
+  "en": "Yeah, I'd fit. So would the constable, if you buttered him. Being small isn't a crime. It's a career. You try getting a scoop at six foot.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "vfoln3",
+  "en": "Small boots, fine. Mine are small. So are the fortune lady's. Hers jingle, though.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "qkagq5",
+  "en": "I came for saffron buns, and I read the baker's leaves. I saw a loss in the cup. I see a great deal, porter. I saw you coming, for instance. You are later than foretold.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": first statement of suspect Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "chpqtf",
+  "en": "The mists are thick on that one. Try again with a penny.",
+  "max": 120,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Mirabel Fig (fortune teller) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "er5jd6",
+  "en": "My dust, yes. I leant over the table to read her cup. I have been leaving that dust since I was a girl. One day they will follow it and find my youth.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "25xz40",
+  "en": "Through THAT? I am a tall woman with a great deal of shawl. The spirits pass through walls, porter. I use doors.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "109oeyz",
+  "en": "Small boots. Mine are small, and silent, and embroidered with stars. You will not find stars in that flour.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "10b8as0",
+  "en": "I was conducting a patrol of the oven. From the inside of the shop, which is warmer. Dolly let me in at eight and out at half past. I observed nothing. Thoroughly.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": first statement of suspect Rook Hobble (constable)"
+ },
+ {
+  "id": "l6iayk",
+  "en": "I'll make a note. When I find the pencil.",
+  "max": 120,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Rook Hobble (constable) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "16ocw5a",
+  "en": "That's me, that is. I rested my face on the oven door. Purely to check the temperature. It was lovely. I mean: within regulations.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "jqczj6",
+  "en": "Tiptoe? In these? Porter, when I go on tiptoe, they hear it in the harbor.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "llnrmx",
+  "en": "I'm short enough, I grant you. But I'm not narrow enough. A hatch has two measurements. I learnt that in March. Gus got me out with lamp oil.",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1w5aqm9",
+  "en": "The Golden Honeypot",
+  "max": 170,
+  "ctx": "case m2 \"A Pound of Honey, Nearly\": other text.trophyName"
+ },
+ {
+  "id": "1pyrmq3",
+  "en": "The Queen Has Left",
+  "max": 30,
+  "ctx": "case m3 \"The Queen Has Left\": case title"
+ },
+ {
+  "id": "ofywf1",
+  "en": "Porter! Queen Marigold's gone! My leading lady! Nine years on the strings and never missed a show. Somebody's cut her down off the rail like a ham.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": intro dialogue, spoken by Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "1x1if9q",
+  "en": "When, Mr Kettle?",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "129z5ih",
+  "en": "I hung her up at seven and went to the Inkhorn for my supper. Back at nine: four cut strings. The wagon's never locked. Who'd rob a puppet wagon? We're all made of wood.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": intro dialogue, spoken by Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "jes1v0",
+  "en": "Who called while you were out?",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "wsq4sk",
+  "en": "Tilda Wick, with my footlight candles. Miss Finch, bringing back my script. With corrections. And Gus, who lights my door lantern. Good folk! That's what stings.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": intro dialogue, spoken by Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "t0r8tn",
+  "en": "I made that head, dear. Nine years ago, my best white wax. On Tuesday her nose ran down to her chin and forty children screamed. I've not slept since.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": confess dialogue, spoken by Tilda Wick (chandler)"
+ },
+ {
+  "id": "f11qi4",
+  "en": "She's on my bench with a new nose cooling. I meant to have her back by breakfast, and nobody the wiser. I didn't like to say. It was my nose that failed.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": confess dialogue, spoken by Tilda Wick (chandler)"
+ },
+ {
+  "id": "2sy2ld",
+  "en": "A new nose! Tilda Wick, I've played her three days as a queen with a cold. Give her a proud one. She's royalty.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": confess dialogue, spoken by Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "bng1wb",
+  "en": "On my way out, Blot was batting a half-pound weight across the wagon floor. It did not ring on the boards. It thudded. And it had tooth marks in it.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "12emhl5",
+  "en": "\"Stage prop,\" said Bram, and put it in his pocket. Perhaps. But the market's own weights have looked very new of late. And brass does not take tooth marks.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": confess dialogue, spoken by You (night porter)"
+ }
+]

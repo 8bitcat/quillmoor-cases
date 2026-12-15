@@ -1,0 +1,836 @@
+[
+ {
+  "id": "425r0z",
+  "en": "The Silent Clock",
+  "max": 30,
+  "ctx": "case l1 \"The Silent Clock\": case title"
+ },
+ {
+  "id": "15ebi6q",
+  "en": "Porter! You found the Inkhorn's missing soup ladle, so you shall find my pocket watch. It is gold. It is mine. It is GONE.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "nm8b4a",
+  "en": "I left it with Ada for mending. This evening it hung on the top hook in her shop. Now there is only the hook.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "41q1a0",
+  "en": "Who was in the shop tonight?",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "5aadc8",
+  "en": "Ada herself, that fisherman Bertil with his dripping crate, and Mr Plume, who looks at everything and buys nothing.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "1u4ijj9",
+  "en": "Then nobody goes home until I have had a look around.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1vcl5ot",
+  "en": "Very well! I took it. But only to wind it properly. That woman keeps it eleven seconds slow, and it has haunted me for weeks.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": confess dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "u7sfdq",
+  "en": "Eleven seconds! Mr Plume, you shall wind the town hall clock every morning for a month. On time.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "16yk6u",
+  "en": "Inside the watch case there was a scrap of paper, blotted with ink: \"Well found, porter. This was only the first.\" No name. Just a small drawing of a quill.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "6wfxig",
+  "en": "Small boot prints",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "lzt3f8",
+  "en": "Neat little prints in the brass dust, leading from the hook to the door. Small boots. Narrow heels.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1arakai",
+  "en": "The top hook",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "yu33n2",
+  "en": "The watch hung up here, well above my head. Ada's step stool is still folded in the corner with a week of dust on it. Nobody climbed.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "jt5ah2",
+  "en": "Peppermint wrapper",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "17fccrs",
+  "en": "A striped sweet wrapper under the workbench, still smelling of peppermint. Fresh. The floor was swept at six.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ts6zvr",
+  "en": "Greasy smudge",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "wrrk6j",
+  "en": "A shiny thumbprint on the glass case, and it smells of lavender. Hair pomade. Somebody leaned in close to admire the watch.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1vu9lzz",
+  "en": "Harbor receipt",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "19btjt5",
+  "en": "A damp receipt: \"One crate of herring, signed for at the quay, nine o'clock. B. Saltgrim.\" The watch was seen on its hook at a quarter past.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ytr96",
+  "en": "Broom",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1kb0on3",
+  "en": "Ada's broom. She sweeps at six every evening, on the dot. Of course she does.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1mllz2k",
+  "en": "The wall of clocks",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "u87y0r",
+  "en": "Forty clocks, and every one of them stopped at seven minutes past nine. Ada stops them when she is upset. It is very quiet in here.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "4ixh8z",
+  "en": "Shop window",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1cf56v0",
+  "en": "Latched from the inside. Whoever took the watch walked out through the door like a customer.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": what the porter sees when tapping it"
+ },
+ {
+  "id": "109jk",
+  "en": "The thief wears small boots.",
+  "max": 110,
+  "ctx": "case l1 \"The Silent Clock\": notebook line for the clue"
+ },
+ {
+  "id": "hnwqsn",
+  "en": "The high hook",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": clue name (short label on a card)"
+ },
+ {
+  "id": "12f3kj2",
+  "en": "The thief reached the top hook without a stool. Someone tall.",
+  "max": 110,
+  "ctx": "case l1 \"The Silent Clock\": notebook line for the clue"
+ },
+ {
+  "id": "1qhdoy4",
+  "en": "The thief eats peppermints.",
+  "max": 110,
+  "ctx": "case l1 \"The Silent Clock\": notebook line for the clue"
+ },
+ {
+  "id": "o4glse",
+  "en": "Lavender pomade",
+  "max": 24,
+  "ctx": "case l1 \"The Silent Clock\": clue name (short label on a card)"
+ },
+ {
+  "id": "x0iyh4",
+  "en": "A thumbprint of hair pomade on the glass case.",
+  "max": 110,
+  "ctx": "case l1 \"The Silent Clock\": notebook line for the clue"
+ },
+ {
+  "id": "4hmmgs",
+  "en": "Bertil signed for herring at the quay at nine.",
+  "max": 110,
+  "ctx": "case l1 \"The Silent Clock\": notebook line for the clue"
+ },
+ {
+  "id": "fuijez",
+  "en": "Bertil was at the quay signing for herring when the watch vanished.",
+  "max": 120,
+  "ctx": "case l1 \"The Silent Clock\": why this clue rules out Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "1q8pjpq",
+  "en": "I turned my back for one minute to wind the cuckoo. One! I would never lose a customer's watch. I have small hands and a perfect record.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": first statement of suspect Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "1js12ir",
+  "en": "I mend clocks, dear. I do not read riddles.",
+  "max": 120,
+  "ctx": "case l1 \"The Silent Clock\": Ada Brasswick (clockmaker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1fumcrk",
+  "en": "That hook? I need the stool to reach it, and the stool has not moved in a week. Look at the dust.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1g2vzjg",
+  "en": "Peppermint? Never. It spoils the taste of tea.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1noprq5",
+  "en": "I brought Ada her herring and went straight back to the quay. What would I do with a gold watch? The fish don't care what time it is.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": first statement of suspect Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "1mpsu1c",
+  "en": "Hrm. Means nothing to me.",
+  "max": 120,
+  "ctx": "case l1 \"The Silent Clock\": Bertil Saltgrim (fisherman) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1c946tr",
+  "en": "Those dainty things? Put my boot next to them. Go on. You could sail to sea in my boot.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "zsmmo5",
+  "en": "Aye, that's my mark. Nine o'clock at the quay, with twenty gulls as witnesses.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "1a8c3j3",
+  "en": "I merely stepped in to admire the craftsmanship. One does not TOUCH. One appreciates. From a tasteful distance.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": first statement of suspect Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "454fm6",
+  "en": "How quaint. Is this what detectives do all night?",
+  "max": 120,
+  "ctx": "case l1 \"The Silent Clock\": Corvin Plume (gentleman of leisure) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "v87sds",
+  "en": "A wrapper? Anyone might enjoy a peppermint. I happen to carry a few. Purely for the breath.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "5ih1fb",
+  "en": "Lavender? I... one must look one's best. Half of Quillmoor uses pomade. Surely. Probably.",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "xghks7",
+  "en": "The Mayor's Thanks",
+  "max": 170,
+  "ctx": "case l1 \"The Silent Clock\": other text.trophyName"
+ },
+ {
+  "id": "1k72b5n",
+  "en": "The Wandering Pumpkin",
+  "max": 30,
+  "ctx": "case l2 \"The Wandering Pumpkin\": case title"
+ },
+ {
+  "id": "itl1na",
+  "en": "Porter. My pumpkin is gone. Forty kilos, answers to Gertrude, due at the Harvest Fair on Saturday. A pumpkin that size does not just wander off.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": intro dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "88pdnb",
+  "en": "She sat on her straw at seven, when I went in to put the kettle on. One cup of tea later there was only the straw.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": intro dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "1sil6q4",
+  "en": "Who has been in the garden today?",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "12flgor",
+  "en": "Ada mended my gate latch. Bertil left fish heads for the compost. And Edmund stood by the wall for a whole hour and said \"evening\". Once.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": intro dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "15rfccf",
+  "en": "Then let us see what Gertrude left behind.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1vi0asi",
+  "en": "She is at the lighthouse. In front of the lamp. I wanted you to look up tonight and see a harvest moon, Fenna. Couldn't find the words. Found a barrow.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": confess dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "42w333",
+  "en": "You wheeled forty kilos up a cliff because you couldn't say \"nice evening\"? ...It IS a nice evening. Have her back by Saturday, Edmund. And stay for tea.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": confess dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "ei2taa",
+  "en": "Tied to Gertrude's stalk was a scrap of paper, blotted with ink: \"Two out of two, porter. Now ask yourself who the Inkhorn is named after.\" And the little quill again.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1rej681",
+  "en": "Big boot prints",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "t415zg",
+  "en": "Prints in the pumpkin bed, big as bread loaves and sunk deep. Whoever made them was carrying something heavy. Something Gertrude-shaped.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1mn1e95",
+  "en": "Loop of twine",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "18t3hdm",
+  "en": "A spare loop of twine by the straw, knotted back to front. A mirror knot. That is how a left-handed person ties.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "p4got9",
+  "en": "Pipe ash",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "9dzdla",
+  "en": "A tidy little heap of pipe ash on the wall, still warm. Somebody stood here and thought it over for a good long while.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ta0dib",
+  "en": "Wheel rut",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "14aiun5",
+  "en": "One narrow rut through the spilled soil: a barrow, heavily loaded. Out of the gate and up the cliff path, where there is nothing but the net sheds and the lighthouse.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1bmo2i6",
+  "en": "Bertil's fish crate",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1us5xc2",
+  "en": "Fish heads for the compost, and a chalked line on the lid: \"Out with the five o'clock tide. Back for the crate at dawn. B.S.\" Gertrude was still here at seven.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1h8j74w",
+  "en": "Gertrude's straw",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "beigeb",
+  "en": "A bed of straw with a dent the size of a washtub. Fenna has tucked a blanket around the dent. I shall not mention it.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "152osus",
+  "en": "Water barrel",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "56hgre",
+  "en": "Blot is sitting on the lid, watching a snail with professional interest. Neither of them saw anything. Neither of them would say.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1540btf",
+  "en": "The gate",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "i3zpwo",
+  "en": "Tomorrow's Gazette is already wedged in the latch, with small inky fingerprints on the string. The paper kid is early today. Or was hanging about.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": what the porter sees when tapping it"
+ },
+ {
+  "id": "11zfv3n",
+  "en": "The thief wears big boots and carried something heavy.",
+  "max": 110,
+  "ctx": "case l2 \"The Wandering Pumpkin\": notebook line for the clue"
+ },
+ {
+  "id": "6o3s6w",
+  "en": "Mirror knot",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": clue name (short label on a card)"
+ },
+ {
+  "id": "bejgbi",
+  "en": "The twine was knotted by a left-handed person.",
+  "max": 110,
+  "ctx": "case l2 \"The Wandering Pumpkin\": notebook line for the clue"
+ },
+ {
+  "id": "1x7peje",
+  "en": "Whoever waited by the wall smokes a pipe.",
+  "max": 110,
+  "ctx": "case l2 \"The Wandering Pumpkin\": notebook line for the clue"
+ },
+ {
+  "id": "k6988k",
+  "en": "A loaded barrow went up the cliff path, towards the net sheds and the lighthouse.",
+  "max": 110,
+  "ctx": "case l2 \"The Wandering Pumpkin\": notebook line for the clue"
+ },
+ {
+  "id": "1cq0n8p",
+  "en": "Chalk on the crate",
+  "max": 24,
+  "ctx": "case l2 \"The Wandering Pumpkin\": clue name (short label on a card)"
+ },
+ {
+  "id": "ft8vso",
+  "en": "Bertil went out with the five o'clock tide. The pumpkin was still here at seven.",
+  "max": 110,
+  "ctx": "case l2 \"The Wandering Pumpkin\": notebook line for the clue"
+ },
+ {
+  "id": "7uyjbs",
+  "en": "Bertil sailed with the five o'clock tide. Gertrude was still on her straw at seven.",
+  "max": 120,
+  "ctx": "case l2 \"The Wandering Pumpkin\": why this clue rules out Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "fdxw82",
+  "en": "I mended the latch, oiled the hinge and went home. A pumpkin has no moving parts, dear. It holds no interest for me whatsoever.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": first statement of suspect Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "hvl3k8",
+  "en": "I deal in minutes, dear. Not in vegetables.",
+  "max": 120,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Ada Brasswick (clockmaker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1bbp9rf",
+  "en": "Big as bread loaves? I take a child's size. I have my boots made specially, and they cost a fortune.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "4j7384",
+  "en": "Pipe smoke gets into the clockwork. And into the tea. I will not have it near me.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "nkonpz",
+  "en": "A mirror knot. Yes, mine look like that, I am left-handed. But I tie with watchmaker's thread, not garden twine.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1647l41",
+  "en": "Fish heads for the compost, same as every week. Then out with the tide. I've seen bigger pumpkins. No. I haven't. But I've seen bigger cod.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": first statement of suspect Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "h1teau",
+  "en": "Hrm. Can't eat it, can't sell it.",
+  "max": 120,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Bertil Saltgrim (fisherman) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1yrkrcw",
+  "en": "My own chalk, that. Out at five, nets down by six. Marlow's ferry passed me at the harbour mouth. Ask the old walrus.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "ju6ilk",
+  "en": "Back to front, that is. I've tied knots right-handed for fifty years and not one of them came out like that.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "mo426g",
+  "en": "Aye, I smoke a pipe. So does half the harbour. Edmund, Marlow, the constable. Go and sniff at them.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "6bzk4b",
+  "en": "Evening. Aye. I stood by the wall. It is a good wall.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": first statement of suspect Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "12no534",
+  "en": "Hm.",
+  "max": 120,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Edmund Vane (lighthouse keeper) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "l6ln49",
+  "en": "Left-handed knot. Aye. ...So am I. Left-handed.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "1hpmd6x",
+  "en": "My pipe. I think better with it lit. Had a lot to think about.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "kzfdu6",
+  "en": "Path goes up to the light. Aye. ...Long way to push a barrow. I should imagine.",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "u7hp9s",
+  "en": "Gertrude in Miniature",
+  "max": 170,
+  "ctx": "case l2 \"The Wandering Pumpkin\": other text.trophyName"
+ },
+ {
+  "id": "1uhzq50",
+  "en": "A Hat Full of Trouble",
+  "max": 30,
+  "ctx": "case l3 \"A Hat Full of Trouble\": case title"
+ },
+ {
+  "id": "1celixm",
+  "en": "Porter! A catastrophe. My top hat. Silk. Parisian. It was airing on the lamp hook outside the barber's while I was being trimmed, and now the hook is NAKED.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": intro dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "1blrjby",
+  "en": "I hung it up at half past twelve. The barber admired it as the clock struck one. At two it was gone. I cannot be seen like this. I am practically in disguise.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": intro dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "15ccxok",
+  "en": "Who was on the square?",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1np52xm",
+  "en": "I saw three on my way in. That fiddler Lark by the fountain, Miss Thistle bellowing about pears, and Mrs Crumb with her buns. Not one of them has ever owned a decent hat.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": intro dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "1mx5bxy",
+  "en": "Then your hat is new to someone. Let me have a look.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1h3iy5h",
+  "en": "I only borrowed it. Blot fell asleep in my cap, and one doesn't wake Blot. But people kept throwing pennies at the cat. I needed a hat. It was the tallest I could see.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": confess dialogue, spoken by Percy Lark (street musician)"
+ },
+ {
+  "id": "14mt58k",
+  "en": "My Parisian silk? Full of COPPERS? ...How many? ...Hm. It has never earned a penny in its life before. Keep the takings, Lark. And buy a second cap.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": confess dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "w85vte",
+  "en": "Inside the hatband sat an ink-blotted strip of paper:\"The first Quill signed in every guest with a pen of solid gold. Ask Hattie where it is now. She has no idea either.\"",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1xglwzt",
+  "en": "Prints in the lather",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1mono3x",
+  "en": "Small, narrow prints in the barber's spilled lather under the hook. They come from the fountain, and they go back to the fountain.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "12yy22k",
+  "en": "The hat hook",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "pmwb61",
+  "en": "The hook on the lamp post sits a good two metres up. Corvin hangs his hat there so that nobody short can breathe on it. No box below, no crate. Nothing was climbed on.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "12l4qdy",
+  "en": "Nell's auction slate",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1d6b3p5",
+  "en": "A chalked tally on Nell's stall: \"Pear auction. Lot 1 at one o'clock. Lot 14 at two.\" The barber says his mirrors rattled for the whole hour, without one pause.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1m2y51y",
+  "en": "Dolly's bun basket",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "11su9ub",
+  "en": "An empty basket with a card pinned to it: \"SOLD OUT at a quarter to one! Gone home to bake more. Kisses, D.\" With a floury thumbprint for a full stop.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1mjczzr",
+  "en": "Coins on the cobbles",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1via4cp",
+  "en": "Two pennies and a trouser button by the fountain, just where a busker's cap ought to lie. But there is no cap here. So what have people been throwing them into?",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "111vzj5",
+  "en": "Paw prints",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "xny9p2",
+  "en": "Paw prints lead to the bench, where Blot is asleep in a flat tweed cap, overflowing on every side. Nobody in Quillmoor has ever dared to wake Blot.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1l4omje",
+  "en": "Town hall clock",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "49jkvv",
+  "en": "Dead on time, which is new. Somebody has been winding it every morning for weeks now. Somebody is not happy about it.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1wmdh3t",
+  "en": "Stack of Gazettes",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1elx1pw",
+  "en": "Juno Pike's pitch: a pile of Gazettes under a stone, and no Juno. The paper kid sees everything that happens on this square and gives nothing away for free.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": what the porter sees when tapping it"
+ },
+ {
+  "id": "131c1jl",
+  "en": "Small boots walked from the fountain to the hook and back again.",
+  "max": 110,
+  "ctx": "case l3 \"A Hat Full of Trouble\": notebook line for the clue"
+ },
+ {
+  "id": "a0rqiw",
+  "en": "The high hat hook",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": clue name (short label on a card)"
+ },
+ {
+  "id": "s207q3",
+  "en": "The hat hung two metres up and nothing was climbed on. Someone tall.",
+  "max": 110,
+  "ctx": "case l3 \"A Hat Full of Trouble\": notebook line for the clue"
+ },
+ {
+  "id": "1arei2k",
+  "en": "Pear auction",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": clue name (short label on a card)"
+ },
+ {
+  "id": "1pjmgx1",
+  "en": "Nell called fourteen lots of pears from one to two, without a pause.",
+  "max": 110,
+  "ctx": "case l3 \"A Hat Full of Trouble\": notebook line for the clue"
+ },
+ {
+  "id": "nkv7ro",
+  "en": "Nell auctioned pears from one to two without a pause. The whole square heard every lot.",
+  "max": 120,
+  "ctx": "case l3 \"A Hat Full of Trouble\": why this clue rules out Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "j4euvw",
+  "en": "Sold-out card",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": clue name (short label on a card)"
+ },
+ {
+  "id": "1f1xd7x",
+  "en": "Dolly sold out at a quarter to one and went home. The hat still hung there at one.",
+  "max": 110,
+  "ctx": "case l3 \"A Hat Full of Trouble\": notebook line for the clue"
+ },
+ {
+  "id": "1rwkcy4",
+  "en": "Dolly went home at a quarter to one. The barber saw the hat on its hook at one.",
+  "max": 120,
+  "ctx": "case l3 \"A Hat Full of Trouble\": why this clue rules out Dolly Crumb (baker)"
+ },
+ {
+  "id": "6znnmq",
+  "en": "Coins without a cap",
+  "max": 24,
+  "ctx": "case l3 \"A Hat Full of Trouble\": clue name (short label on a card)"
+ },
+ {
+  "id": "1e3i4eb",
+  "en": "Coins lie where a busker's cap should be. The cap is on the bench, with a cat in it.",
+  "max": 110,
+  "ctx": "case l3 \"A Hat Full of Trouble\": notebook line for the clue"
+ },
+ {
+  "id": "g4csyt",
+  "en": "A hat? I never left the fountain. I was playing \"The Fog Lifts at Dawn\", all nineteen verses. It is a hat sort of day, though, isn't it. So much sky.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": first statement of suspect Percy Lark (street musician)"
+ },
+ {
+  "id": "opvadb",
+  "en": "Mm? Sorry. I was listening to the pigeons.",
+  "max": 120,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Percy Lark (street musician) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "6as4ce",
+  "en": "Small feet, yes. Dancer's feet, my mother said. But lots of people have feet. Nearly everyone, I think.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "13srjnn",
+  "en": "Oh. Those. People are kind. They do need somewhere to throw them, don't they. One can't ask them to aim at a cat.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "y0lll9",
+  "en": "I can reach it, I suppose. I can reach most things. It gets a little lonely up here.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Percy Lark (street musician) reacts to a clue"
+ },
+ {
+  "id": "12yu5w3",
+  "en": "One to two I was selling PEARS, love! Fourteen lots, and they heard me down in the harbour! What would I want with a hat? It'd hold three plums at most!",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": first statement of suspect Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "hz0uvz",
+  "en": "NEVER SEEN IT! Fancy a pear?",
+  "max": 120,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Nell Thistle (fruit seller) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "wa5uc4",
+  "en": "FOURTEEN LOTS and not a breath between them! Ask the barber. His mirror cracked at lot nine!",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Nell Thistle (fruit seller) reacts to a clue"
+ }
+]

@@ -1,0 +1,812 @@
+[
+ {
+  "id": "akxdib",
+  "en": "The Runaway Weathervane",
+  "max": 30,
+  "ctx": "case h1 \"The Runaway Weathervane\": case title"
+ },
+ {
+  "id": "1tbih0",
+  "en": "Weathervane's gone. Brass herring. Off the gallery roof.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": intro dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "1aff08r",
+  "en": "Mr Vane, that is the most I have ever heard you say. When did it go?",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1a2pr7l",
+  "en": "Squeaked at seven, when the tide closed the causeway. Silent at nine, when it opened. Nobody came or went in between.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": intro dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "b37jsf",
+  "en": "Then the thief was shut in the tower with you for two hours. Who called today?",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "cw5yn3",
+  "en": "Juno, with the paper. Ivo, with the post. Miss Finch, to read my logbook. Says it's a public record. It isn't.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": intro dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "3p80bw",
+  "en": "FINE! My Weather Corner's been wrong nineteen days running. Bertil keeps a tally on the fish shed door. I only borrowed the herring for my roof, so I could check!",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": confess dialogue, spoken by Juno Pike (paper kid)"
+ },
+ {
+  "id": "1e7b0f7",
+  "en": "Could have asked. I'd have said no. But you could have asked.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": confess dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "1xkzin0",
+  "en": "It goes back up tonight. And tomorrow you print: \"Wind: wherever it likes.\"",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": confess dialogue, spoken by Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "1be8p68",
+  "en": "Going down, I counted the stubs in the logbook: thirty-one pages gone. And the lamp blinked: long, short, short, long. A signal no captain knows. \"Damp,\" said Edmund.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1x8owm1",
+  "en": "Dragged stepladder",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1vbif4w",
+  "en": "The keeper's stepladder, dragged out to the gallery door. Fresh scrapes on the boards. Edmund lifts the vane down from the rail. Whoever did this needed four rungs.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "m0zjri",
+  "en": "Prints in lamp oil",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1g1alx8",
+  "en": "Somebody kicked over an oil can on the gallery step and walked straight through it. Small boots, narrow heels, in rather a hurry.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1ku6x3g",
+  "en": "Edmund's evening post",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "11shzpm",
+  "en": "A letter on the desk, stamped: \"Quay box, emptied 8 pm. I.M.\" Ivo carried it over at half past nine, once the causeway was dry again.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "fnu4s0",
+  "en": "Miss Finch's notes",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1gqxczk",
+  "en": "A burnt-down candle and a sheaf of notes: forty-one log entries copied out, the time in the margin every ten minutes from seven to nine. Edmund heard the pen all evening.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1estz1v",
+  "en": "Bundle of Gazettes",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "4g5xhj",
+  "en": "Tonight's Gazettes for Quay Row, still tied, under the stairs. A round never walked. The top copy lies open at Juno's Weather Corner. In pencil: \"Wrong again. 19.\"",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "mda2uj",
+  "en": "The logbook",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "148xkir",
+  "en": "The lighthouse log. Whole pages are missing, cut out neatly along a ruler. \"Damp,\" says Edmund. I have met damp. Damp does not own a ruler.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "qxfrsb",
+  "en": "The great lens",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "3224lr",
+  "en": "In the lens I am eleven feet tall and upside down. I have never looked so important, or so worried.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "mz09mf",
+  "en": "Gallery window",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "ffaw52",
+  "en": "Out on the gallery roof: a bare iron spike where a brass herring ought to swim. Two gulls are sitting on it, looking as if they had arranged the whole thing.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1bo9263",
+  "en": "The thief needed a ladder to reach the vane. Someone short.",
+  "max": 110,
+  "ctx": "case h1 \"The Runaway Weathervane\": notebook line for the clue"
+ },
+ {
+  "id": "g5al2x",
+  "en": "Small oily prints",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": clue name (short label on a card)"
+ },
+ {
+  "id": "2hpcwj",
+  "en": "Eight o'clock postmark",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": clue name (short label on a card)"
+ },
+ {
+  "id": "1fulrzi",
+  "en": "Ivo emptied the quay letterbox at eight, in the middle of the high tide.",
+  "max": 110,
+  "ctx": "case h1 \"The Runaway Weathervane\": notebook line for the clue"
+ },
+ {
+  "id": "17efg1",
+  "en": "Ivo was emptying the quay letterbox at eight. The thief was shut in the tower then.",
+  "max": 120,
+  "ctx": "case h1 \"The Runaway Weathervane\": why this clue rules out Ivo Marsh (postman)"
+ },
+ {
+  "id": "1m7687x",
+  "en": "Timed notes",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": clue name (short label on a card)"
+ },
+ {
+  "id": "g4ah33",
+  "en": "Sable sat copying the logbook from seven to nine. Edmund heard her pen the whole time.",
+  "max": 110,
+  "ctx": "case h1 \"The Runaway Weathervane\": notebook line for the clue"
+ },
+ {
+  "id": "jcf34z",
+  "en": "Sable never left the desk: a note every ten minutes, and Edmund heard the pen scratching.",
+  "max": 120,
+  "ctx": "case h1 \"The Runaway Weathervane\": why this clue rules out Sable Finch (librarian)"
+ },
+ {
+  "id": "1kglb0d",
+  "en": "Undelivered papers",
+  "max": 24,
+  "ctx": "case h1 \"The Runaway Weathervane\": clue name (short label on a card)"
+ },
+ {
+  "id": "yatgqe",
+  "en": "Juno never walked her evening round. She was still in the tower when the tide came in.",
+  "max": 110,
+  "ctx": "case h1 \"The Runaway Weathervane\": notebook line for the clue"
+ },
+ {
+  "id": "etnr9a",
+  "en": "I dropped the paper at half six and legged it. Before the tide. Obviously. Who hangs about in a lighthouse? It's a tall shed with a lamp in it.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": first statement of suspect Juno Pike (paper kid)"
+ },
+ {
+  "id": "dq28cz",
+  "en": "Dunno. Not my department. I do news.",
+  "max": 120,
+  "ctx": "case h1 \"The Runaway Weathervane\": Juno Pike (paper kid) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "11g2uc9",
+  "en": "So someone's short. Loads of people are short. Ivo's short! It's not a crime. Being short, I mean.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "1odjge9",
+  "en": "Small boots, fine, mine are small. So are Miss Finch's. She's just got more leg on top of them.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "1nt5aws",
+  "en": "That's... okay, that's my bundle. I got stuck by the tide, all right? Two hours on the stairs. And don't read the Weather Corner.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "1oo34mq",
+  "en": "Afternoon post delivered at five, signed for. Evening post at half past nine, when the causeway cleared. In between I walked my round. The round does not wait.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": first statement of suspect Ivo Marsh (postman)"
+ },
+ {
+  "id": "gomk68",
+  "en": "That is not a postal matter.",
+  "max": 120,
+  "ctx": "case h1 \"The Runaway Weathervane\": Ivo Marsh (postman) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1dceik0",
+  "en": "My stamp, my initials. Eight o'clock sharp at the quay box. I have never emptied it at one minute past.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "11ls4fj",
+  "en": "Small? Sir. A postman walks eleven miles a day. Observe the boots. They have their own postcode.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "9uepvs",
+  "en": "I would have needed the ladder, yes. I am not ashamed of it. But I was not here to climb it.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "kt3jkj",
+  "en": "I came to consult a public record and found a third of it missing. I sat at that desk from half past six. I did not steal a herring. I was busy being appalled.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": first statement of suspect Sable Finch (librarian)"
+ },
+ {
+  "id": "nlbzth",
+  "en": "Unremarkable. Next.",
+  "max": 120,
+  "ctx": "case h1 \"The Runaway Weathervane\": Sable Finch (librarian) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "9mr2rv",
+  "en": "Every ten minutes, timed. I annotate, porter. It is what separates us from the gulls.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "1cw3f28",
+  "en": "I can reach the top shelf of any library in the county. A ladder would be an insult.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "13d983u",
+  "en": "Small boots, yes. Narrow, sensible, and under that desk all evening.",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "1g97ku0",
+  "en": "The Brass Herring",
+  "max": 170,
+  "ctx": "case h1 \"The Runaway Weathervane\": other text.trophyName"
+ },
+ {
+  "id": "jw16jn",
+  "en": "A Letter Gets Cold Feet",
+  "max": 30,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": case title"
+ },
+ {
+  "id": "1xkaqei",
+  "en": "Porter. In thirty-one years the Quillmoor post has not lost one letter. Tonight the ferry sack is one short. I have counted four times. I am counting now.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": intro dialogue, spoken by Ivo Marsh (postman)"
+ },
+ {
+  "id": "18c0u4f",
+  "en": "Which letter?",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "xkj2pd",
+  "en": "Number forty-one. Lilac envelope, to Captain Brine of the ferry, no sender. I set the sack on that crate at six and fetched my ledger. Back at half past: sixty letters.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": intro dialogue, spoken by Ivo Marsh (postman)"
+ },
+ {
+  "id": "5nfeg4",
+  "en": "Who was near the sack?",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "wti8tw",
+  "en": "Nell Thistle, whose stall is three steps off. Dolly Crumb, with bread for the ferry. And Mr Vane, down from the lighthouse, staring at the ferry as if it owed him money.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": intro dialogue, spoken by Ivo Marsh (postman)"
+ },
+ {
+  "id": "mbypfb",
+  "en": "Then the post shall have its letter back. Please stop counting.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1m9tc5e",
+  "en": "ALL RIGHT! I wrote it. Eleven years I've admired that man and his daft whiskers, and tonight I posted it. Then I remembered he reads his post aloud to the whole crew!",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": confess dialogue, spoken by Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "17pw0ca",
+  "en": "Nell Thistle. Eleven years I've bought pears off you, twice a week. I can't abide pears.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": confess dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "6731me",
+  "en": "Letter forty-one will now be delivered. By hand. I shall face the other way, which is not in the regulations.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": confess dialogue, spoken by Ivo Marsh (postman)"
+ },
+ {
+  "id": "9noaoj",
+  "en": "As the ferry pulled out, the lighthouse blinked its odd pattern. This time a lamp on the ferry's mast blinked back. \"Loose shutter,\" said Marlow, not looking at me.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "5tluj0",
+  "en": "The drawcord knot",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "yz43j9",
+  "en": "Ivo ties the sack left over right, tight as a drum: regulation, and he is left-handed. This knot runs right over left and is frankly a mess. A right hand in a hurry.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1hhzg2l",
+  "en": "Prints in the puddle",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1dlssi9",
+  "en": "A puddle by the crate, and in it two deep prints, side by side. Big boots. Somebody stood here a good while, working up to something.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1yd3kf",
+  "en": "Galley receipt",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "puj7bj",
+  "en": "Pinned to the gangway post: \"Forty rolls received 5.55. Baker stayed aboard arguing about raisins until the bell at half past six. Signed, the cook.\"",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "zzfq7n",
+  "en": "The lighting-up slate",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "o3v159",
+  "en": "Under the quay lamp hangs a slate: \"Lighthouse lit 6.10, on the minute.\" Only Edmund lights it, and the tower is a twenty-minute walk from here.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "dywx6c",
+  "en": "Flour on the crate",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "fbs8jf",
+  "en": "A dusting of flour on the crate lid, in a ring the size of a bread basket. Someone from the bakery rested here. The ring runs on under the spot where the sack stood.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "184jh9c",
+  "en": "Ivo's mail list",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1pfiu32",
+  "en": "\"No. 41: one letter, lilac, Capt. M. Brine, no sender.\" That is all it says. Nothing about scent, or ribbon, or what colour of wax it was sealed with.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1pk3faf",
+  "en": "Barrel of pears",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "14xhcm1",
+  "en": "Nell's best pears. One has a single bite out of it and has been put back with the bite turned to the wall. Somebody's nerves have been at the fruit.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "pn6vda",
+  "en": "The ferry sack",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "mjvjnz",
+  "en": "Sixty letters. I counted too. Ivo watched my lips move and nodded, the way one professional nods to another.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": what the porter sees when tapping it"
+ },
+ {
+  "id": "13yd1ti",
+  "en": "Right-handed knot",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": clue name (short label on a card)"
+ },
+ {
+  "id": "a5k108",
+  "en": "The sack was retied by a right-handed person.",
+  "max": 110,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": notebook line for the clue"
+ },
+ {
+  "id": "iy40mf",
+  "en": "Whoever stood by the sack wears big boots.",
+  "max": 110,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": notebook line for the clue"
+ },
+ {
+  "id": "qh7szr",
+  "en": "Dolly was in the ferry galley from 5.55 until the bell at 6.30.",
+  "max": 110,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": notebook line for the clue"
+ },
+ {
+  "id": "1srue5v",
+  "en": "Dolly was aboard from 5.55 until the bell, arguing about raisins. The sack came at six.",
+  "max": 120,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": why this clue rules out Dolly Crumb (baker)"
+ },
+ {
+  "id": "1yh6xbi",
+  "en": "Lighthouse lit at 6.10",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": clue name (short label on a card)"
+ },
+ {
+  "id": "1o4xgmk",
+  "en": "Edmund lit the lighthouse at 6.10. It is twenty minutes from the quay.",
+  "max": 110,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": notebook line for the clue"
+ },
+ {
+  "id": "1ddqdqg",
+  "en": "Edmund lit the lighthouse at 6.10. He had left the quay before the sack was even put down.",
+  "max": 120,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": why this clue rules out Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "6e9uw1",
+  "en": "A bread basket stood on the crate. Dolly was right where the sack was put.",
+  "max": 110,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": notebook line for the clue"
+ },
+ {
+  "id": "rljqtg",
+  "en": "What the list leaves out",
+  "max": 24,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": clue name (short label on a card)"
+ },
+ {
+  "id": "sjrrvc",
+  "en": "Nell spoke of green sealing wax. The list never mentions the seal. How did she know?",
+  "max": 110,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": notebook line for the clue"
+ },
+ {
+  "id": "1igmpu7",
+  "en": "Bought wick. Looked at the ferry. Went home. Lit the lamp.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": first statement of suspect Edmund Vane (lighthouse keeper)"
+ },
+ {
+  "id": "mtgzbw",
+  "en": "No.",
+  "max": 120,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Edmund Vane (lighthouse keeper) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "kh2fve",
+  "en": "Six ten. Forty years. Never late.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "1igddo1",
+  "en": "Right-handed, that. I'm left. Ask the lamp.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "1c48acc",
+  "en": "Big boots. Aye. Didn't stand there, though.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Edmund Vane (lighthouse keeper) reacts to a clue"
+ },
+ {
+  "id": "ar0vqr",
+  "en": "Oh, I only popped by with the rolls! Then the cook said raisins don't belong in a bun, and, well. I may have stayed a while. I won, by the way.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": first statement of suspect Dolly Crumb (baker)"
+ },
+ {
+  "id": "dmf9ja",
+  "en": "Ooh, I couldn't say! Would you like a bun while you think?",
+  "max": 120,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Dolly Crumb (baker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1lqj06k",
+  "en": "Five to six until the bell, yes! He signed it himself. Raisins, porter. Imagine a grown man who can't see the point of raisins.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "1gk1x09",
+  "en": "That's my basket ring! I put it down to tie my apron before I went aboard. There was no sack there then. I'd have dusted it.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "wmapgn",
+  "en": "Big boots? Me? Look at these. I buy them in the children's shop. They come with a balloon.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "tqlepl",
+  "en": "A letter? Lilac, sealed with green wax, to Captain Brine? NEVER SEEN IT. I sell fruit. I haven't time to go writing to ferry captains. Pear?",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": first statement of suspect Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "id5hb4",
+  "en": "CAN'T HEAR YOU, LOVE. BUSY. PEARS!",
+  "max": 120,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Nell Thistle (fruit seller) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1buuq2e",
+  "en": "Right-handed? So's half the quay! So am I, so's Dolly. If you want a left-hander, go and bother a postman.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "100ib0y",
+  "en": "Big boots, yes, and what of it? I stand in puddles all day. A fruit seller with dry feet isn't trying.",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "n9ek89",
+  "en": "Green wax? Did I say green? I meant... a colour. Any colour. Letters have wax. It's well known. PEARS, TWO A PENNY!",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "1fx3j1m",
+  "en": "The Pen That Dared",
+  "max": 170,
+  "ctx": "case h2 \"A Letter Gets Cold Feet\": other text.trophyName"
+ },
+ {
+  "id": "iixage",
+  "en": "The Compass Goes Astray",
+  "max": 30,
+  "ctx": "case h3 \"The Compass Goes Astray\": case title"
+ },
+ {
+  "id": "afbf99",
+  "en": "My compass is gone. Off my own boat. Not that I need it. I know where the fish are. But it was my father's, and he never knew where anything was.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": intro dialogue, spoken by Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "hjxono",
+  "en": "When did you last see it?",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "f9t867",
+  "en": "Quarter to nine, in its box by the tiller. I went up to the Inkhorn for my supper. Back at ten past: empty box. And somebody's walked on my fresh tar.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": intro dialogue, spoken by Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "x3yrgi",
+  "en": "Who was about on the quay?",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "bcpbyg",
+  "en": "Ada, fussing over the hinge she mended. That Plume, admiring himself in my brass. The baker, with daft questions. \"How big is a compass, Bertil?\" Compass-sized, I said.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": intro dialogue, spoken by Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "anxh6o",
+  "en": "Stay off the tar, Mr Saltgrim. I shall be needing it.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1tap5hg",
+  "en": "Oh, I'm so sorry! It's Bertil's birthday on Sunday, and I wanted to bake him a compass cake. So I borrowed it to copy. In marzipan. And I copied it rather too well.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": confess dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "sbdshl",
+  "en": "Now there are two compasses on my table and one of them is cake, and I daren't bite either!",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": confess dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "n3m6yo",
+  "en": "Hrm. Which one points north? ...Bring both on Sunday. I'll eat the one that's lost.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": confess dialogue, spoken by Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "i20hny",
+  "en": "Dolly had wrapped the real compass in a sheet of old paper she found blowing about the quay. It was a page cut from the lighthouse log.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "t4mfgm",
+  "en": "\"Tuesday. Fog. He took my bishop at midnight.\" Quillmoor has never had a bishop. I asked at the church. They were quite short with me.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "w2za4m",
+  "en": "A tin cup of tea",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "q19xdi",
+  "en": "A tin cup on the rail with an inch of milky tea, still lukewarm. Bertil drinks only coffee, \"black as the bilge\". The thief stopped for a sip and forgot the cup.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1hiexd4",
+  "en": "The cut lashing",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "b9xb14",
+  "en": "The cord that held the compass in its box was cut with scissors: three neat snips, slanting the way a right hand cuts. Tidy work. The ends were even tucked away.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "qtgwir",
+  "en": "Tarry footprints",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "sqeb71",
+  "en": "The deck was tarred at five and is still tacky. Whoever went aboard has tar on their soles. Corvin's cream spats are spotless. Dolly keeps her feet under her skirt.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1txovlz",
+  "en": "Rook's chalk marks",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1kx6rlp",
+  "en": "Chalked on the lamp post, as every night: \"9.00 exact: town clock wound. A. Brasswick up the tower. All well. R.H.\" The clock tower is a quarter of an hour from the quay.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "d5gs3g",
+  "en": "Oil on the hinge",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1c4jvfj",
+  "en": "One bright drop of fine oil on the hinge of the compass box. Clock oil: it smells of Ada's shop. Somebody has cared for this lid, and recently.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "843x34",
+  "en": "White dust on the tiller",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "vxvjlq",
+  "en": "A sprinkle of white on the tiller. I tasted it, in the line of duty. Sweet. Not salt, not flour: icing sugar. Odd cargo for a herring boat.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "8958fk",
+  "en": "Crate of herring",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "j9rqaq",
+  "en": "Bertil's catch. One herring is looking straight at me. I have been looked at more kindly, but not often by a witness.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "d4wjd4",
+  "en": "Tar barrel",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "5awv5j",
+  "en": "The tar barrel, with Bertil's brush stuck upright in it. On the lid he has written, in tar: \"WET. THIS MEANS YOU.\" Nobody ever thinks it means them.",
+  "max": 170,
+  "ctx": "case h3 \"The Compass Goes Astray\": what the porter sees when tapping it"
+ },
+ {
+  "id": "qna381",
+  "en": "Lukewarm tea",
+  "max": 24,
+  "ctx": "case h3 \"The Compass Goes Astray\": clue name (short label on a card)"
+ }
+]

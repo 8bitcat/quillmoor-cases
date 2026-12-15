@@ -42,21 +42,18 @@ The same twenty townsfolk return case after case, and everything you learn about
 NEW: THE MARKET
 Eight harder cases among the stalls, where every suspect answers only one question. Four new townsfolk, eight curios hidden in the scenes, collections that reward you with new coats, missions, awards and Game Center leaderboards.
 
-Free: the eight cases of the Lantern Quarter, the first Market case and the daily case, forever. Optional one-time purchases unlock more case files. No ads, no subscriptions. English and Swedish.
+Free: the eight cases of the Lantern Quarter, the first Market case and the daily case, forever. Optional one-time purchases unlock more case files. No ads, no subscriptions. In 15 languages.
 
 Made by 8bitcat.
 ```
 
 **What's New**
 ```
-The Market is open!
+Quillmoor now speaks 15 languages.
 
-• A new district: eight harder cases among the market stalls. The first one is free.
-• Four new townsfolk: the chandler, the umbrella maker, the fortune teller and the puppeteer.
-• Eight curios to find, and collections that reward you with new coats.
-• Missions, awards and Game Center leaderboards.
-• The Market Fair: gifts for every case you solve in the first ten days.
-• A hands-on guide for the first case.
+• The whole game, all 26 cases and the daily case, in English, Swedish, German, French, Spanish, Italian, Portuguese, Dutch, Norwegian, Danish, Finnish, Polish, Turkish, Indonesian and Czech.
+• Pick your language in the settings. The game follows your phone to begin with.
+• Smaller fixes around the Market.
 ```
 
 **Keywords**
@@ -97,5 +94,5 @@ https://8bitcat.github.io/quillmoor-cases/
 
 8) Game Center (new in 1.1): three leaderboards (rank points, longest streak, flawless cases) and 14 achievements. The player is signed in quietly at start if Game Center is on; the game is fully playable without it. Settings > Game Center opens the dashboard. The Market Fair is an in-game event that runs for ten days from the first start of 1.1: every solved case gives a small gift (hints), nothing is sold in it.
 
-9) Regional differences: none. English and Swedish, following the device language. Not offered in China mainland. All content is original (8bitcat).
+9) Regional differences: none. 15 languages, following the device language (changeable in the settings). Not offered in China mainland. All content is original (8bitcat).
 ```

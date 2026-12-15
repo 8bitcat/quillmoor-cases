@@ -1,0 +1,812 @@
+[
+ {
+  "id": "1fghj8g",
+  "en": "The Lullaby Anchor",
+  "max": 170,
+  "ctx": "case h5 \"The Lullaby Goes Missing\": other text.trophyName"
+ },
+ {
+  "id": "180htyb",
+  "en": "Insufficient Postage",
+  "max": 30,
+  "ctx": "case h6 \"Insufficient Postage\": case title"
+ },
+ {
+  "id": "1842fdp",
+  "en": "Porter! The Harbor Day Medal for Citizen of the Year has been stolen. I have won it eleven years running. The committee, which is me, is outraged.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "100fdec",
+  "en": "Where was it, Your Worship?",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "u6p52",
+  "en": "In a parcel on the harbor handcart, here in Quay Street. The ferry landed it at a quarter past seven. By half past eight: gone. Constable Hobble was guarding the cart.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "xh3hm",
+  "en": "Guarding it how?",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1mm2tnc",
+  "en": "Lying down, eyes shut. Miss Finch was there too, for a crate of books. And the postman, sorting the mail. Find it! I have already written my speech of surprise.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "149q861",
+  "en": "I confess. Item seven was addressed to \"The Mayer\" and was one stamp short. Regulations are clear. Undeliverable mail goes in the dead letter cupboard. For thirty days.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": confess dialogue, spoken by Ivo Marsh (postman)"
+ },
+ {
+  "id": "15cz5sx",
+  "en": "You locked MY medal in a cupboard? Over a penny stamp?",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "j8jo93",
+  "en": "And a spelling, Your Worship. I would have done the same to the King. Sooner, in fact. He would be easier to find.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": confess dialogue, spoken by Ivo Marsh (postman)"
+ },
+ {
+  "id": "yaq86t",
+  "en": "...Here is a penny. And Mr Marsh: next year's medal is yours. For being the most infuriatingly honest citizen in Quillmoor.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "lr0ryo",
+  "en": "In the dead letter cupboard lay one more stray: a page from the lighthouse log, blown in at the door. \"Lost a rook before dawn.\"",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "r4f988",
+  "en": "I checked. Constable Rook Hobble was asleep at the station. Nobody had lost him. Nobody had tried.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1cfzw3k",
+  "en": "Prints round the cart",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "b1px9j",
+  "en": "Lamp soot and drizzle make fine mud in Quay Street. Around the cart: big boot prints, back and forth, back and forth. Someone large of foot was busy here.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "3o5fry",
+  "en": "The cart cord",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "nxavlr",
+  "en": "The cord round the remaining parcels has been untied and done up again. Beautifully. Loop over from the left, ends squared off: a left-hander's knot, and a proud one.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "i4e5mh",
+  "en": "The freight list",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "5t806j",
+  "en": "\"Item 7: parcel for The Mayer, Town Hall.\" The word Mayer has been underlined twice in red, with a small, furious exclamation mark.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "2an1ob",
+  "en": "Notice on the door",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1d1f1o1",
+  "en": "On the harbor office door: \"Reading Circle, Thursdays 7 to 9 sharp, at the Library. Miss Finch presiding. Latecomers will be discussed.\" It is Thursday.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "omwniu",
+  "en": "A waxy imprint",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "hw8suz",
+  "en": "On the cart's tarpaulin: the perfect waxy print of a moustache, curled at both ends. Somebody slept face down exactly where item 7 used to lie.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "10kki8v",
+  "en": "The street lamp",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "4a65wo",
+  "en": "Gus has lit the lamp and tied a luggage label to the post: \"If found asleep here, please return this constable to the station.\"",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "17cj67p",
+  "en": "Rain barrel",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "uuu3xv",
+  "en": "A rain barrel. In it: my reflection and half a moon. Neither of us has the medal.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "b7hfa3",
+  "en": "Library crate",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "12nymwl",
+  "en": "Miss Finch's crate of books, still on the cart, unopened. Stencilled on the lid: \"RETURNS. HANDLE AS YOU WOULD WISH TO BE HANDLED.\"",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1nw7xlj",
+  "en": "The thief wears big boots.",
+  "max": 110,
+  "ctx": "case h6 \"Insufficient Postage\": notebook line for the clue"
+ },
+ {
+  "id": "s2n1cf",
+  "en": "Left-handed knot",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": clue name (short label on a card)"
+ },
+ {
+  "id": "8aak3q",
+  "en": "The cart was retied, neatly, by a left-handed person.",
+  "max": 110,
+  "ctx": "case h6 \"Insufficient Postage\": notebook line for the clue"
+ },
+ {
+  "id": "1h1vrbv",
+  "en": "Red underlining",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": clue name (short label on a card)"
+ },
+ {
+  "id": "ggchxo",
+  "en": "Somebody spotted the misspelt \"Mayer\" and underlined it in red. A stickler for words.",
+  "max": 110,
+  "ctx": "case h6 \"Insufficient Postage\": notebook line for the clue"
+ },
+ {
+  "id": "8tbo7z",
+  "en": "Rook wouldn't spot a spelling mistake if it arrested him. He writes \"constabel\".",
+  "max": 120,
+  "ctx": "case h6 \"Insufficient Postage\": why this clue rules out Rook Hobble (constable)"
+ },
+ {
+  "id": "12a9s3c",
+  "en": "Reading Circle, 7 to 9",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": clue name (short label on a card)"
+ },
+ {
+  "id": "18ckkor",
+  "en": "Sable presides over her reading circle from seven. The parcel landed at 7.15.",
+  "max": 110,
+  "ctx": "case h6 \"Insufficient Postage\": notebook line for the clue"
+ },
+ {
+  "id": "184s3yw",
+  "en": "Sable was presiding over her reading circle from seven. The parcel only landed at 7.15.",
+  "max": 120,
+  "ctx": "case h6 \"Insufficient Postage\": why this clue rules out Sable Finch (librarian)"
+ },
+ {
+  "id": "1kdv78j",
+  "en": "Moustache print",
+  "max": 24,
+  "ctx": "case h6 \"Insufficient Postage\": clue name (short label on a card)"
+ },
+ {
+  "id": "zx3n9g",
+  "en": "Rook slept with his face on the very spot where the parcel lay.",
+  "max": 110,
+  "ctx": "case h6 \"Insufficient Postage\": notebook line for the clue"
+ },
+ {
+  "id": "1amujxw",
+  "en": "I waited at that cart from half past six for my book crate. The ferry was late. At five to seven I left: my reading circle does not start without me. Nor would it dare.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": first statement of suspect Sable Finch (librarian)"
+ },
+ {
+  "id": "bhrfty",
+  "en": "Irrelevant. Like most things said aloud.",
+  "max": 120,
+  "ctx": "case h6 \"Insufficient Postage\": Sable Finch (librarian) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1eb1vvt",
+  "en": "Seven to nine, eleven witnesses. We did Chapter Four twice, because the Mayor's cousin hadn't read it. I rather wish I HAD been out stealing something.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "x1ve1r",
+  "en": "\"Mayer.\" Yes, I would have underlined it. In red. Twice. But I'd have added the correct spelling and a reading list.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "szjc80",
+  "en": "Big boots? I take a narrow four. Librarians tread lightly. It is how we catch people eating.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "urzzsw",
+  "en": "I sorted the ferry mail at that cart from a quarter past seven, as regulations require. Every item was dealt with correctly. I can say no more. Postal confidentiality.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": first statement of suspect Ivo Marsh (postman)"
+ },
+ {
+  "id": "1ojirdy",
+  "en": "That falls outside the Postal Regulations.",
+  "max": 120,
+  "ctx": "case h6 \"Insufficient Postage\": Ivo Marsh (postman) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "63s0qr",
+  "en": "The spelling was wrong. The red pencil is regulation issue. I underline what is incorrect. It is not a hobby. It is section nine.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "ajbft6",
+  "en": "A regulation knot, yes. Left over right. I... may have tidied the cart. A badly tied cart is the first step towards chaos.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "1imzgms",
+  "en": "The constable was asleep on the mail. I lifted his head, with both hands and all due respect. He said: \"Five more minutes, Mother.\"",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "1jod38n",
+  "en": "I never took my eyes off that cart. They were shut, I grant you, but they were ON it. Nobody got past me. Except whoever did.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": first statement of suspect Rook Hobble (constable)"
+ },
+ {
+  "id": "18chhl0",
+  "en": "I'd have noticed that. If I'd been up.",
+  "max": 120,
+  "ctx": "case h6 \"Insufficient Postage\": Rook Hobble (constable) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1p4mzpu",
+  "en": "That's my moustache, that is. Wax holds its shape lovely. I was guarding the parcel at close quarters. Very close. With my face.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "dne4rc",
+  "en": "Is it spelt wrong? Looks all right to me. M, A, Y... there's a Y in it somewhere, I know that much.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "9p443q",
+  "en": "A left-handed knot? I'm right-handed. I can prove it. I salute with it. Usually.",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1pa69qj",
+  "en": "The Official Shell",
+  "max": 170,
+  "ctx": "case h6 \"Insufficient Postage\": other text.trophyName"
+ },
+ {
+  "id": "1nvb8zz",
+  "en": "Maud Has Gone Ashore",
+  "max": 30,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": case title"
+ },
+ {
+  "id": "rtgjys",
+  "en": "Forty years next week my ferry's crossed that water, and for forty years Maud has stood at her bow. Tonight the bow is bare. Somebody's unbolted my figurehead.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "16oni2s",
+  "en": "When, Captain?",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "yp23ak",
+  "en": "At low water the ferry lies in the mud, bow far below the quay. Nobody can reach Maud. High water was eleven till one. I went up for supper. Came back: no Maud.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "4temnj",
+  "en": "Who is about on the quay at that hour?",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "85c1n8",
+  "en": "Gus does the lamps at eleven. Bertil lands his catch across my bow, the old pirate. And that paper girl has bet her friends she'll kiss Maud on the nose.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": intro dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "ks54d0",
+  "en": "It was meant to be a surprise! Forty years of ferry next week, and poor Maud with a face like a boiled haddock. I only took her to give her a lick of paint!",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": confess dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "t7fbap",
+  "en": "But the fog won't let her dry. She's in my lamp shed, bright blue, looking as if she's seen a ghost.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": confess dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "334fb6",
+  "en": "Blue. Hrm. She was blue when she was new. I'd forgotten that. Bring her home when she's dry, you daft lamp-post. And keep your bows for your boots.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": confess dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "13rhkbx",
+  "en": "Gus had wiped his brushes on a sheet of paper off the quay. Under the blue: the lighthouse log. \"He took my last knight. Said sorry. Did not mean it.\"",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1mr36jj",
+  "en": "Bishops, queens, rooks, knights. Either Quillmoor is at war, or somebody is having a very grand party without me.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1wxcsz2",
+  "en": "Prints at the edge",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "qrcljs",
+  "en": "Boot prints in the dew along the edge of the quay, toes to the water, just where the bow rides at high tide. Big ones. Somebody leaned out a long way.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "l1u4g8",
+  "en": "A striped peppermint paper, tucked neatly under the bow rope where the wind can't have it. A tidy litterer. It still smells fresh.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "suvj0a",
+  "en": "The bow line",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "57xr23",
+  "en": "The bow line was cast off to swing her in, then made fast again. With a bow. A big double bow, like on a shoe. No sailor alive would moor a ferry with that.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1lyzubc",
+  "en": "The late Gazette",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "gswtcc",
+  "en": "Tonight's late Gazette, left on a bollard, ink still damp. \"Printed eleven till one,\" says the masthead. There is a small inky thumbprint on every single page.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "7pe5js",
+  "en": "Scales on the rail",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "yy5gbs",
+  "en": "Fish scales glitter all along the ferry's bow rail. Bertil lands his herring straight across Marlow's bow when he thinks nobody is looking. Everybody is looking.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1lhucj8",
+  "en": "A drip of paint",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "9ji8f1",
+  "en": "A drip of sky-blue paint on the bollard, still tacky. Nothing on this quay is sky blue. Not yet, anyway.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1rc4uc2",
+  "en": "The bow lamp",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1l47xtp",
+  "en": "Lit at eleven sharp. Gus has also polished the glass, but only the half that faces away from the ferry. Something caught his eye mid-polish.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1a8dk6g",
+  "en": "Marlow's supper",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "k9qo31",
+  "en": "A pie dish from the Inkhorn, scraped clean, and a note in Hattie's hand: \"Dish back by Friday or I keep the ferry.\"",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": what the porter sees when tapping it"
+ },
+ {
+  "id": "tbvefs",
+  "en": "A shoelace bow",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": clue name (short label on a card)"
+ },
+ {
+  "id": "1jvo672",
+  "en": "The ferry was moored again with a shoelace bow. The thief is no sailor.",
+  "max": 110,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": notebook line for the clue"
+ },
+ {
+  "id": "s54dck",
+  "en": "Bertil would sooner swallow an anchor than tie a shoelace bow on a mooring line.",
+  "max": 120,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": why this clue rules out Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "yx53a1",
+  "en": "Printed eleven till one",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": clue name (short label on a card)"
+ },
+ {
+  "id": "13990bt",
+  "en": "The late Gazette was printed during high tide, with Juno's thumb on every page.",
+  "max": 110,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": notebook line for the clue"
+ },
+ {
+  "id": "1vi03n4",
+  "en": "From eleven to one Juno was inking the press at the Gazette. Her thumb is on every page.",
+  "max": 120,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": why this clue rules out Juno Pike (paper kid)"
+ },
+ {
+  "id": "1lreymc",
+  "en": "Scales on the bow",
+  "max": 24,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": clue name (short label on a card)"
+ },
+ {
+  "id": "1cr3v32",
+  "en": "Bertil's fish scales are all over the ferry's bow rail.",
+  "max": 110,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": notebook line for the clue"
+ },
+ {
+  "id": "12inw7s",
+  "en": "Yeah, I bet I'd kiss Maud on the nose. Haven't done it yet. Now someone's nicked her, so the bet's off and I'm out tuppence. I'm the VICTIM here.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": first statement of suspect Juno Pike (paper kid)"
+ },
+ {
+  "id": "fdj3s",
+  "en": "Not a clue. And I know all the clues. I sell the news.",
+  "max": 120,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Juno Pike (paper kid) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1qwkn8y",
+  "en": "Eleven till one I ink the press. Every night. Look at my thumbs. They've not been clean since I was nine.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "7aj2zo",
+  "en": "Big boots? These are a size two. I could kip in one of Bertil's.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "c2pzw9",
+  "en": "Everyone eats mints. Me, Gus, Nell. It's the fish smell. You either eat mints or you turn into Bertil.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Juno Pike (paper kid) reacts to a clue"
+ },
+ {
+  "id": "1u7c0oz",
+  "en": "Aye, I land my catch over his bow. Shortest way. He knows. He moans. That's our arrangement. But I'd not touch Maud. Face like a boiled haddock. I respect that.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": first statement of suspect Bertil Saltgrim (fisherman)"
+ },
+ {
+  "id": "1cellcz",
+  "en": "Hrm. Not my net, not my fish.",
+  "max": 120,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Bertil Saltgrim (fisherman) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "row2pk",
+  "en": "A BOW? On a mooring line? Take it away. I'll not sleep. My grandmother tied better knots, and she kept goats.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "monf04",
+  "en": "My scales, aye. Herring don't unload themselves. Scales on a rail is fishing. It isn't thieving.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "1fwrq30",
+  "en": "Peppermint. Hrm. I'd sooner chew the pipe.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Bertil Saltgrim (fisherman) reacts to a clue"
+ },
+ {
+  "id": "1g4rgia",
+  "en": "Evening! I did the quay lamps at eleven, same as ever. Lit them, trimmed them, bid them goodnight. Didn't see a thing. Mind you, I was looking at the lamps. Ha!",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": first statement of suspect Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "1641qo0",
+  "en": "Ha! Search me. No, don't. I'm ticklish.",
+  "max": 120,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Gus Tallow (lamplighter) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "zz1z59",
+  "en": "Peppermint? Guilty! Of peppermint, I mean. Only of peppermint. Want one? I've a pocketful. Well. I had a pocketful.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "dpfwvm",
+  "en": "What's wrong with a bow? Good knot, a bow. Holds my boots on. Er. Is that not what you'd... on a boat? No?",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "s037hu",
+  "en": "Big feet, me, yes. Keeps me steady on the ladder. Lots of big feet about, though. Bertil. Marlow. That statue of the first mayor.",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "1h6aabj",
+  "en": "The Startled Haddock",
+  "max": 170,
+  "ctx": "case h7 \"Maud Has Gone Ashore\": other text.trophyName"
+ },
+ {
+  "id": "cb6ipg",
+  "en": "A Regatta Best Forgotten",
+  "max": 30,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": case title"
+ },
+ {
+  "id": "1bbr4w5",
+  "en": "Porter. Bit awkward. The Regatta painting's been stolen off the Harbor Day display. On the square. Which I was guarding. From quite nearby.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": intro dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "1paozp0",
+  "en": "How nearby, Constable?",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1mlrfko",
+  "en": "I was leaning on it. Sat down at eight for a moment's vigilance. Stood up at half past, and there was a nail where the art had been.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": intro dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "gb5nth",
+  "en": "Her Worship, with her speech. That Plume, glaring at it. And Gus, on his lamp round. All three are in the picture: the old regatta, the year the ferry was new.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": intro dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "1s0hi9k",
+  "en": "The library lent it. Miss Finch must not find out. She would look at me. Over the glasses. Find it before she opens.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": intro dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "18couo5",
+  "en": "Very well! That is me in the top hat. I was young! The boat was faulty! For years that painting hung in a dark library corridor, and now it's on the SQUARE? In daylight?",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": confess dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "13xwrtn",
+  "en": "I only meant to have it corrected. A little paint. The hat back on my head, the boat the right way up. History is so careless.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": confess dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "xiudr6",
+  "en": "Mr Plume, I sentence you to stand beside it all Harbor Day and explain it to the children. In the hat.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": confess dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "ep32zf",
+  "en": "Hanging it back, I saw what the programme leaves out. Far behind the race: two lads in a rowing boat, dead last, bent over a chequered board.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1dytff2",
+  "en": "One wears a lighthouse keeper's cap. The other, a ferryman's. Neither is looking where he is rowing.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "y13uer",
+  "en": "The empty nail",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1ycpevd",
+  "en": "The painting hung from the top nail of the display board, a good arm's length above Rook's helmet. No box moved, no ladder. Lifted off as easily as a hat.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "16wxz5x",
+  "en": "Steps in the sawdust",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "18mz3ta",
+  "en": "Sawdust was strewn round the display for Harbor Day, and it has kept every step. Small boots, narrow and elegant, set down as if the ground were lucky to have them.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1dy9f4v",
+  "en": "The square lamp",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "12vbqr5",
+  "en": "Lit at eight on the stroke: always the first on Gus's round. From here I can count Quay Row: fourteen lamps, all burning by half past. Two minutes a lamp, plus the walk.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "d7uulb",
+  "en": "Harbor Day programme",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "c8t8sn",
+  "en": "The cover shows the painting. Centre: the Mayor, radiant, a head taller than life. Left: a gent in a top hat, mid-capsize. Right: a boy setting the finish flag alight.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1nbhdyv",
+  "en": "Sooty handprint",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1ul0l7x",
+  "en": "A sooty handprint on the display board, right beside the empty nail. A big hand. Lamplighter's soot, or I am no porter.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1vgwuk5",
+  "en": "Ada keeps it exact to the second, so the whole square always knows precisely how long the Constable has been asleep.",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1hj3iod",
+  "en": "Rook's crate",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "gusvsp",
+  "en": "The crate Rook sat on for his moment's vigilance. The lid has sagged into the shape of him. There is a small pillow. It is embroidered: \"ON DUTY\".",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "i69ksg",
+  "en": "Town hall window",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "9hxvgq",
+  "en": "The balcony where the Mayor rehearses. Her speech lies on the sill, fourteen pages. Page one begins: \"Unaccustomed as I am.\" Page two begins: \"However.\"",
+  "max": 170,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1351nfp",
+  "en": "The top nail",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": clue name (short label on a card)"
+ },
+ {
+  "id": "15vtoys",
+  "en": "The thief lifted the painting off the top nail without climbing. Someone tall.",
+  "max": 110,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": notebook line for the clue"
+ },
+ {
+  "id": "9bhmyq",
+  "en": "Elegant small prints",
+  "max": 24,
+  "ctx": "case h8 \"A Regatta Best Forgotten\": clue name (short label on a card)"
+ }
+]

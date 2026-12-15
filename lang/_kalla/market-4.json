@@ -1,0 +1,680 @@
+[
+ {
+  "id": "19onrst",
+  "en": "Keep it. ...Tell me another. Something about rain on Saturday. I've forty umbrellas to shift.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": confess dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "t9yfyo",
+  "en": "Oskar counted the box: fourteen shillings and tuppence, and a penny more that nobody could explain. Every till in the market has been a penny over, every night this week.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1t0qv1q",
+  "en": "Whoever made the pounds light is paying the market back. And in Tilda's order book: \"Forty candles, no wicks, customer's own moulds. A Mr Punch. Paid in ha'pennies.\"",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "3sg6lw",
+  "en": "The folded step",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1elb8ee",
+  "en": "Oskar's step, folded flat against the stall, with today's rain still beaded on it. Nobody opened it. The box sat a full head above my own. The thief simply reached up.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "jrh72d",
+  "en": "An apple core",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "2k7k3j",
+  "en": "An apple core on the counter, right under the rack, still white. Eaten in four bites by somebody with a good jaw and no time for a plate.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "b2mb9s",
+  "en": "Soil on the counter",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "ciwgpq",
+  "en": "A scatter of black garden soil on Oskar's counter, and in it the print of four fingers. Somebody leant here, looking up at the rack.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "15tjibz",
+  "en": "A card on the rack",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1bnapej",
+  "en": "Where the cashbox stood, somebody has left a playing card, face up: the Ace of Coins. Not dropped. Placed, square to the edge. It is meant to be found.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1sq3nnn",
+  "en": "\"SCENES AT THE POST OFFICE. From nine until half past, Miss N. Thistle had every weight in her box weighed on the post scales, and said what she thought of each. Loudly.\"",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1fg9xx1",
+  "en": "Oskar's cash book",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "11yjih1",
+  "en": "Today's page: \"Sold: 3 umbrellas. Paid out: 1 penny, fortune teller. Told I shall part with my takings before midnight. Rubbish. Asked for penny back. Refused.\"",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "7gwgb5",
+  "en": "A tin whistle",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "k2mpzm",
+  "en": "A tin whistle in the gutter, of the kind issued to constables. I blew it. Nothing came out but a small moth. It has not been used in some years.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1sys99w",
+  "en": "The umbrella barrel",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "8cuvp2",
+  "en": "Mended umbrellas, each with a label. One label hangs alone: \"Madame Fig. One rib, bent. Says she did not see it coming.\" Her umbrella is gone. Tuppence lies in its place.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1htdsoe",
+  "en": "Oskar's penny jar",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "tm5p9w",
+  "en": "A jam jar on a crate, labelled \"OVER\". Seven pennies in it. Every night this week his takings have been one penny more than his cash book says. It worries him.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "37wx53",
+  "en": "Lantern on a pole",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1xqhiq3",
+  "en": "Oskar hangs his lantern from an umbrella, opened upside down, so that it catches the rain and waters his geranium. He says it is the future.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": what the porter sees when tapping it"
+ },
+ {
+  "id": "wjau6w",
+  "en": "The unused step",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": clue name (short label on a card)"
+ },
+ {
+  "id": "1ccj74b",
+  "en": "The thief reached the top of the rack without the step. Someone tall.",
+  "max": 110,
+  "ctx": "case m7 \"A Fortune Comes True\": notebook line for the clue"
+ },
+ {
+  "id": "10tb49a",
+  "en": "Fresh apple core",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": clue name (short label on a card)"
+ },
+ {
+  "id": "1tngm3y",
+  "en": "Nell's apple core lies on the counter, right under the rack.",
+  "max": 110,
+  "ctx": "case m7 \"A Fortune Comes True\": notebook line for the clue"
+ },
+ {
+  "id": "1sc94s2",
+  "en": "Soily fingerprints",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": clue name (short label on a card)"
+ },
+ {
+  "id": "qb3yiz",
+  "en": "Fenna leant on the counter with soil on her hands, looking up at the rack.",
+  "max": 110,
+  "ctx": "case m7 \"A Fortune Comes True\": notebook line for the clue"
+ },
+ {
+  "id": "1alhycm",
+  "en": "The Ace of Coins",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": clue name (short label on a card)"
+ },
+ {
+  "id": "17wj1pf",
+  "en": "The thief left a card in the cashbox's place. Nell deals cards. Mirabel reads them.",
+  "max": 110,
+  "ctx": "case m7 \"A Fortune Comes True\": notebook line for the clue"
+ },
+ {
+  "id": "1t13sdc",
+  "en": "Scenes at the post",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": clue name (short label on a card)"
+ },
+ {
+  "id": "o0xtxi",
+  "en": "From nine to half past Nell was at the post office, having her weights weighed. Loudly.",
+  "max": 110,
+  "ctx": "case m7 \"A Fortune Comes True\": notebook line for the clue"
+ },
+ {
+  "id": "hto1hj",
+  "en": "From nine to half past Nell was at the post office, shouting at her own weights.",
+  "max": 120,
+  "ctx": "case m7 \"A Fortune Comes True\": why this clue rules out Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "2kuorg",
+  "en": "\"Before midnight\"",
+  "max": 24,
+  "ctx": "case m7 \"A Fortune Comes True\": clue name (short label on a card)"
+ },
+ {
+  "id": "1gsvfn0",
+  "en": "This morning Mirabel foretold that Oskar would lose his takings before midnight. He laughed.",
+  "max": 110,
+  "ctx": "case m7 \"A Fortune Comes True\": notebook line for the clue"
+ },
+ {
+  "id": "1ju56ug",
+  "en": "I collected my umbrella. I paid for the rib. I left. If the umbrella maker has lost something tonight, I can only say that some of us were warned. For a penny.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": first statement of suspect Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "ej6pn7",
+  "en": "I see nothing. That is unusual. Ask again.",
+  "max": 120,
+  "ctx": "case m7 \"A Fortune Comes True\": Mirabel Fig (fortune teller) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "s4ylj0",
+  "en": "He wrote it down? Good. Then it is on record that I said it. Before midnight. And what is the time now, porter? Well, then.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "wan6dr",
+  "en": "The Ace of Coins. Money changes hands. I would know that card anywhere. It is... a very common card. There are several in the world.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "1icj5ob",
+  "en": "I am tall, yes. It is useful in my trade. People trust a prophecy that comes from above.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "9om4n3",
+  "en": "I HAD AN APPLE AT HIM, YES. He says my pears are light! Then I took my weights to the post office to prove him wrong. HE WASN'T WRONG. I'm not ready to talk about it.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": first statement of suspect Nell Thistle (fruit seller)"
+ },
+ {
+  "id": "zrxxze",
+  "en": "NOT NOW, LOVE. I'M UPSET.",
+  "max": 120,
+  "ctx": "case m7 \"A Fortune Comes True\": Nell Thistle (fruit seller) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "19qoqdp",
+  "en": "LOUDLY? I was FIRM. Nine till half past, ask Ivo. He weighed every one twice and then he had to sit down. Thirteen ounces! IN MY MOTHER'S BOX!",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "xbnns2",
+  "en": "That's my core. I ate it at him at a quarter to nine and left it there on purpose. THAT'S NOT A CRIME. That's an opinion.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "1c47toc",
+  "en": "I deal a hand now and then, when trade's slow. With a FULL pack. Count it. Fifty-two. I don't leave aces lying about, I need them.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "13sd36g",
+  "en": "I brought him coltsfoot for that cough, same as last week. He was out, so I left it on the counter and went home to my beans. Money's no use to me. You can't plant it.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": first statement of suspect Fenna Moss (herbalist)"
+ },
+ {
+  "id": "1a7v961",
+  "en": "Not in my beds, love. Never seen it.",
+  "max": 120,
+  "ctx": "case m7 \"A Fortune Comes True\": Fenna Moss (herbalist) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1mp6u11",
+  "en": "My hands, aye. I leant there and looked up and thought: daft place to keep your money, Oskar. Then I thought: well, I can't reach it. Nor can he.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "15ddhgm",
+  "en": "Up there? Love, I talk to my sunflowers from underneath. I've not been tall since I was sitting on my father's shoulders.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "kr144v",
+  "en": "Cards? I've no head for them. The only suits I know are parsley, sage, rosemary and thyme.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": Fenna Moss (herbalist) reacts to a clue"
+ },
+ {
+  "id": "1ckymvp",
+  "en": "Right, for Once",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": other text.trophyName"
+ },
+ {
+  "id": "59kxf1",
+  "en": "The Mayor's Full Weight",
+  "max": 30,
+  "ctx": "case m8 \"The Mayor's Full Weight\": case title"
+ },
+ {
+  "id": "bzyror",
+  "en": "They're my candles, dear. I'll say it before you do. Forty, no wicks, poured in the customer's own moulds. I thought they were toys. I never dreamt they were pounds.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": intro dialogue, spoken by Tilda Wick (chandler)"
+ },
+ {
+  "id": "12hxkoy",
+  "en": "And Mr Punch?",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "m17ue6",
+  "en": "A squeaky voice from below my counter. I saw no face. But that's not why I came. I'm Market Warden this year, and the Town Standard has gone: the one true set of weights.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": intro dialogue, spoken by Tilda Wick (chandler)"
+ },
+ {
+  "id": "uazho2",
+  "en": "It sat in its chest on the Weighing platform. Locked at six, empty at eight. With that gone, Her Worship is weighed tomorrow against my candles, and nobody can prove it.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": intro dialogue, spoken by Tilda Wick (chandler)"
+ },
+ {
+  "id": "idftr3",
+  "en": "The constable was guarding it. Dolly was setting out her gingerbread trays. And Bram Kettle was touching up his paint. There's nobody else on the square after six.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": intro dialogue, spoken by Tilda Wick (chandler)"
+ },
+ {
+  "id": "1qerrmd",
+  "en": "It was me, friend. All of it. Forty wax pounds, brass paint, a lump of lead in each. And tonight the true set, lifted out on my Queen's own strings. It's under my stage.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": confess dialogue, spoken by Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "uwxsxj",
+  "en": "She's given up buns! Half a stone since Easter! Each year there's less mayor and more children. I count them through the curtain. Last year they got a leg each.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": confess dialogue, spoken by Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "jpfs7g",
+  "en": "Light weights mean more brass in the pan, and more gingerbread. And a penny back in every till each night, out of my hat. I'm no thief. I'm a rounder-up.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": confess dialogue, spoken by Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "12rzqj8",
+  "en": "Mr Kettle! I gave up buns to cut a figure on those scales. And all this time Quillmoor wanted me STOUT?",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "he4czb",
+  "en": "The custom says my weight. It does not say in what. Bring back the brass. I shall be weighed in my robes, my chain and my hat. Holding the mace. And that cat.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "1uhnu3c",
+  "en": "On Saturday the Mayor of Quillmoor was weighed against honest brass, with the mace, both ledgers and Blot, who slept. Eleven stone four. The children are still eating.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1ugbvf1",
+  "en": "The forty wax pounds got their wicks at last. Tilda lit them all down the lane that night. For once the whole market could see exactly what its weights were made of.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "p5iwyx",
+  "en": "Prints in the sugar",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1v5npq6",
+  "en": "Icing sugar has sifted off the gingerbread trays and lies like frost round the platform. In it, to the chest and away: big boots, planted wide, as under a heavy load.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1l7dbyz",
+  "en": "A mug on the step",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "xocc8z",
+  "en": "A tin mug on the platform step, a third full of strong tea, with the string of a tea ball hung over the rim. Still warm. Heavy work, and somebody stopped for a brew.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "r98h30",
+  "en": "The empty chest",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "x3ht3r",
+  "en": "The Standard's chest, lid open, lined in green baize with a hollow for each weight. In the largest hollow: gingerbread crumbs, and one currant.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1o6lxmk",
+  "en": "The chest lock",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "s1mhwm",
+  "en": "Not forced. Not scratched. Opened with its key and left hanging. The label on the hasp reads: \"One key only. Held by the Constable. Signed, R. Hobble.\"",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1q7zvnu",
+  "en": "The lamp bracket",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "af6xbv",
+  "en": "Seven stone of brass did not walk down those steps. Over the lamp bracket: four fresh grooves, and four fine black cords, cut. The chest was emptied on strings.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "10zcd4g",
+  "en": "Tilda's order book",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "vph5r8",
+  "en": "\"Mr Punch. 40 candles, no wicks. Not visible over the counter. Paid from a hat: 212 ha'pennies, two buttons and a boiled sweet.\" That is what children pay at a show.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "uery61",
+  "en": "A lucky coin",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "rcoqjg",
+  "en": "A coin with a hole, on a loop of red thread, rubbed smooth by a thumb. The kind a man holds before a first night. Or before the only crime of his life.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "129rc2z",
+  "en": "The gingerbread trays",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "hn2y3c",
+  "en": "Dolly's trays, covered with cloths. Her note: \"Her Worship's weight as of Friday: not enough. Have baked double. Will be told to take half home again, as the custom is.\"",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1vaka7a",
+  "en": "The town clock",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1eqg794",
+  "en": "A quarter to midnight. In nine hours the Mayor steps into one pan and the market's weights go into the other. And every weight in the market is a candle.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "2jw1qf",
+  "en": "One window is lit. The Mayor, in her dressing gown, is weighing herself on the kitchen scales in two halves. She looks pleased. Nobody else in Quillmoor will be.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "kqxb7h",
+  "en": "The town hall door",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "iaz81h",
+  "en": "Pinned to the door, in the Mayor's hand: \"The Weighing. The children shall have my weight in gingerbread, and not one crumb more. The custom is the custom. O.P.\"",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1wufc6c",
+  "en": "Big prints in sugar",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": clue name (short label on a card)"
+ },
+ {
+  "id": "1whs3kx",
+  "en": "Whoever carried off the weights wears big boots.",
+  "max": 110,
+  "ctx": "case m8 \"The Mayor's Full Weight\": notebook line for the clue"
+ },
+ {
+  "id": "nyhztd",
+  "en": "A mug of strong tea",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": clue name (short label on a card)"
+ },
+ {
+  "id": "uhlfuw",
+  "en": "The thief stopped for a mug of tea on the platform step.",
+  "max": 110,
+  "ctx": "case m8 \"The Mayor's Full Weight\": notebook line for the clue"
+ },
+ {
+  "id": "1csoakv",
+  "en": "Gingerbread crumbs",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": clue name (short label on a card)"
+ },
+ {
+  "id": "ohhcjo",
+  "en": "Dolly's gingerbread crumbs lie inside the empty chest.",
+  "max": 110,
+  "ctx": "case m8 \"The Mayor's Full Weight\": notebook line for the clue"
+ },
+ {
+  "id": "kdwbk1",
+  "en": "The only key",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": clue name (short label on a card)"
+ },
+ {
+  "id": "1mv7yl4",
+  "en": "The chest was opened with its key. Rook holds the only one.",
+  "max": 110,
+  "ctx": "case m8 \"The Mayor's Full Weight\": notebook line for the clue"
+ },
+ {
+  "id": "17tx8cw",
+  "en": "Worked on strings",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": clue name (short label on a card)"
+ },
+ {
+  "id": "11taf7u",
+  "en": "The weights were hoisted out on four cords over the lamp bracket. Who works things on strings?",
+  "max": 110,
+  "ctx": "case m8 \"The Mayor's Full Weight\": notebook line for the clue"
+ },
+ {
+  "id": "1oceg8n",
+  "en": "Paid from a hat",
+  "max": 24,
+  "ctx": "case m8 \"The Mayor's Full Weight\": clue name (short label on a card)"
+ },
+ {
+  "id": "ghnn2",
+  "en": "\"Mr Punch\" was too short to see, and paid in what children give at a puppet show.",
+  "max": 110,
+  "ctx": "case m8 \"The Mayor's Full Weight\": notebook line for the clue"
+ },
+ {
+  "id": "137kycr",
+  "en": "I was guarding the chest. Closely. I had the key on a string round my neck the whole time. I've still got the string. I've... I've still got the string.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": first statement of suspect Rook Hobble (constable)"
+ },
+ {
+  "id": "4xuq9z",
+  "en": "I'll investigate that. When I've found my key.",
+  "max": 120,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Rook Hobble (constable) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "9exja8",
+  "en": "It was round my neck at six. At eight there was a boiled sweet on the string. I don't know how. It's quite a nice sweet. I am keeping it as evidence.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "jh8wfk",
+  "en": "Tea on duty? Never. Tea makes a man drowsy. I take a pipe, which keeps me sharp. I was sharp for nearly ten minutes tonight.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "oemezt",
+  "en": "Big boots, yes, regulation. But I never left the crate I was sitting on. Look at it. It has taken my shape. That takes hours.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1xxds5i",
+  "en": "I was touching up the platform, friend. Red wants two coats. Then the footlights wanted trimming, and I trotted home. Sad business. A great pity. Is it tomorrow already?",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": first statement of suspect Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "3qj3vq",
+  "en": "Couldn't say, friend. I only do the voices.",
+  "max": 120,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Bram Kettle (puppeteer) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "ykk29v",
+  "en": "Strings? Anybody can buy string. Fishermen. Kites. That's a four-point lift over a fixed bar, mind, nicely balanced. I mean: I'd imagine. If I knew.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Bram Kettle (puppeteer) reacts to a clue"
+ },
+ {
+  "id": "j6lvga",
+  "en": "Mr Punch? Never met him. Short fellow, was he? There's a lot of us. And half the town pays in ha'pennies. Mine just happen to come in a hat.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Bram Kettle (puppeteer) reacts to a clue"
+ },
+ {
+  "id": "ugnawa",
+  "en": "That's a good strong cup, that. Whoever left it knows their tea. I'd shake his hand. With my other hand.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Bram Kettle (puppeteer) reacts to a clue"
+ },
+ {
+  "id": "z66w4g",
+  "en": "Oh dear, oh dear. I only set out my trays! I bake her weight every year and every year it's less, and the little ones look at me. But I'd never touch the Standard!",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": first statement of suspect Dolly Crumb (baker)"
+ },
+ {
+  "id": "18fpsvf",
+  "en": "Ooh, I don't know, I'm sure! Gingerbread man?",
+  "max": 120,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Dolly Crumb (baker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "9disso",
+  "en": "Crumbs? In the chest? I did put a tray down on the lid, at half past five, to tie my apron. The lid was shut! Crumbs get in anywhere. They're worse than Blot.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "1gbe42z",
+  "en": "Big boots? Me? Porter, I've left prints in that sugar myself. Go and look. You'll need your glass.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "gdzgye",
+  "en": "I do like my tea, but milky, in a proper cup, with a bun. That's a workman's brew. You could stand a spoon in it. You could stand a baker in it.",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "xa6p6s",
+  "en": "The Mayor's Ounce",
+  "max": 170,
+  "ctx": "case m8 \"The Mayor's Full Weight\": other text.trophyName"
+ }
+]

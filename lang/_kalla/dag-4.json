@@ -1,0 +1,812 @@
+[
+ {
+  "id": "1g6d1e8",
+  "en": "Large boot prints",
+  "max": 170,
+  "ctx": "gen.js:65"
+ },
+ {
+  "id": "l6hvoe",
+  "en": "Heavy prints, deep in the dust. Whoever walked here has big feet.",
+  "max": 170,
+  "ctx": "gen.js:65"
+ },
+ {
+  "id": "1lbri1i",
+  "en": "The culprit wears big boots.",
+  "max": 170,
+  "ctx": "gen.js:65"
+ },
+ {
+  "id": "oochx7",
+  "en": "Neat little prints with narrow heels. Small boots.",
+  "max": 170,
+  "ctx": "gen.js:66"
+ },
+ {
+  "id": "1f83n0h",
+  "en": "The culprit wears small boots.",
+  "max": 170,
+  "ctx": "gen.js:66"
+ },
+ {
+  "id": "7tmrmt",
+  "en": "The cord was retied afterwards, and the knot turns the wrong way round. A left-handed knot.",
+  "max": 170,
+  "ctx": "gen.js:69"
+ },
+ {
+  "id": "1cyg661",
+  "en": "The culprit is left-handed.",
+  "max": 170,
+  "ctx": "gen.js:69"
+ },
+ {
+  "id": "8ndom5",
+  "en": "Cut ribbon",
+  "max": 170,
+  "ctx": "gen.js:70"
+ },
+ {
+  "id": "1jq40w5",
+  "en": "The ribbon was snipped clean, and the cut slants the way a right hand cuts.",
+  "max": 170,
+  "ctx": "gen.js:70"
+ },
+ {
+  "id": "10ptkqw",
+  "en": "The culprit is right-handed.",
+  "max": 170,
+  "ctx": "gen.js:70"
+ },
+ {
+  "id": "h8qfbn",
+  "en": "Snuffed candle",
+  "max": 170,
+  "ctx": "gen.js:73"
+ },
+ {
+  "id": "6acpos",
+  "en": "The candle on the high bracket was pinched out. No chair was moved. Someone tall did that.",
+  "max": 170,
+  "ctx": "gen.js:73"
+ },
+ {
+  "id": "11uljwy",
+  "en": "The culprit is tall.",
+  "max": 170,
+  "ctx": "gen.js:73"
+ },
+ {
+  "id": "ibvepy",
+  "en": "Dragged stool",
+  "max": 170,
+  "ctx": "gen.js:74"
+ },
+ {
+  "id": "4rkq4w",
+  "en": "A stool has been dragged over, with scuff marks on the seat. Someone needed the extra height.",
+  "max": 170,
+  "ctx": "gen.js:74"
+ },
+ {
+  "id": "1yv9piz",
+  "en": "The culprit is short.",
+  "max": 170,
+  "ctx": "gen.js:74"
+ },
+ {
+  "id": "4wrggu",
+  "en": "Cup of tea",
+  "max": 170,
+  "ctx": "gen.js:77"
+ },
+ {
+  "id": "1d1l01k",
+  "en": "A cup of tea, half drunk and still lukewarm. Somebody made themselves at home.",
+  "max": 170,
+  "ctx": "gen.js:77"
+ },
+ {
+  "id": "85az7q",
+  "en": "The culprit drinks tea.",
+  "max": 170,
+  "ctx": "gen.js:77"
+ },
+ {
+  "id": "1eupxnr",
+  "en": "A small heap of pipe ash, knocked out against the edge. It still smells of smoke.",
+  "max": 170,
+  "ctx": "gen.js:78"
+ },
+ {
+  "id": "11qynyy",
+  "en": "The culprit smokes a pipe.",
+  "max": 170,
+  "ctx": "gen.js:78"
+ },
+ {
+  "id": "9xdn8w",
+  "en": "A striped sweet wrapper that smells of peppermint. Fresh.",
+  "max": 170,
+  "ctx": "gen.js:79"
+ },
+ {
+  "id": "m247pr",
+  "en": "The culprit eats peppermints.",
+  "max": 170,
+  "ctx": "gen.js:79"
+ },
+ {
+  "id": "1dquhp9",
+  "en": "Clock oil",
+  "max": 170,
+  "ctx": "gen.js:82"
+ },
+ {
+  "id": "1v2za4r",
+  "en": "A drop of thin golden oil, the kind used on tiny gears.",
+  "max": 170,
+  "ctx": "gen.js:82"
+ },
+ {
+  "id": "vspl6i",
+  "en": "Fish scales",
+  "max": 170,
+  "ctx": "gen.js:83"
+ },
+ {
+  "id": "ch4ug7",
+  "en": "A few silver fish scales, glinting like tiny coins.",
+  "max": 170,
+  "ctx": "gen.js:83"
+ },
+ {
+  "id": "1ueuzy5",
+  "en": "A greasy thumbprint that smells of lavender. Hair pomade.",
+  "max": 170,
+  "ctx": "gen.js:84"
+ },
+ {
+  "id": "1xsyq2w",
+  "en": "Dusting of flour",
+  "max": 170,
+  "ctx": "gen.js:85"
+ },
+ {
+  "id": "1u7k79v",
+  "en": "A white handprint. Flour, fine as fog.",
+  "max": 170,
+  "ctx": "gen.js:85"
+ },
+ {
+  "id": "bcicdr",
+  "en": "Lamp oil",
+  "max": 170,
+  "ctx": "gen.js:86"
+ },
+ {
+  "id": "s8bb8p",
+  "en": "A smear of heavy lamp oil. It smells like the lighthouse stairs.",
+  "max": 170,
+  "ctx": "gen.js:86"
+ },
+ {
+  "id": "1gyl6qb",
+  "en": "Garden soil",
+  "max": 170,
+  "ctx": "gen.js:87"
+ },
+ {
+  "id": "1jufdck",
+  "en": "Crumbs of dark, rich soil with a bit of root in it.",
+  "max": 170,
+  "ctx": "gen.js:87"
+ },
+ {
+  "id": "1y12sd1",
+  "en": "Soot smudge",
+  "max": 170,
+  "ctx": "gen.js:88"
+ },
+ {
+  "id": "kvhs2h",
+  "en": "A black smudge of soot at about shoulder height.",
+  "max": 170,
+  "ctx": "gen.js:88"
+ },
+ {
+  "id": "6lo8yo",
+  "en": "Ink blot",
+  "max": 170,
+  "ctx": "gen.js:89"
+ },
+ {
+  "id": "xfvp71",
+  "en": "A fresh blot of ink, and half an inky fingerprint beside it.",
+  "max": 170,
+  "ctx": "gen.js:89"
+ },
+ {
+  "id": "4mh02e",
+  "en": "Rose perfume",
+  "max": 170,
+  "ctx": "gen.js:90"
+ },
+ {
+  "id": "1uztxh1",
+  "en": "The air here still smells of roses. Expensive ones.",
+  "max": 170,
+  "ctx": "gen.js:90"
+ },
+ {
+  "id": "aqpqr4",
+  "en": "Moustache wax",
+  "max": 170,
+  "ctx": "gen.js:91"
+ },
+ {
+  "id": "1m47y1q",
+  "en": "A dab of stiff wax with one black hair in it. Moustache wax.",
+  "max": 170,
+  "ctx": "gen.js:91"
+ },
+ {
+  "id": "idddn",
+  "en": "Smear of tar",
+  "max": 170,
+  "ctx": "gen.js:92"
+ },
+ {
+  "id": "pk3qv3",
+  "en": "A sticky black smear of tar, the kind they use on boat hulls.",
+  "max": 170,
+  "ctx": "gen.js:92"
+ },
+ {
+  "id": "weera9",
+  "en": "Fruit juice",
+  "max": 170,
+  "ctx": "gen.js:93"
+ },
+ {
+  "id": "ttz1wm",
+  "en": "A sticky red stain. Plum juice, by the smell.",
+  "max": 170,
+  "ctx": "gen.js:93"
+ },
+ {
+  "id": "1oi3a8",
+  "en": "Rosin dust",
+  "max": 170,
+  "ctx": "gen.js:94"
+ },
+ {
+  "id": "siy4xo",
+  "en": "A dusting of pale rosin, the kind musicians use.",
+  "max": 170,
+  "ctx": "gen.js:94"
+ },
+ {
+  "id": "4sflqt",
+  "en": "Candle tallow",
+  "max": 170,
+  "ctx": "gen.js:95"
+ },
+ {
+  "id": "1bunne",
+  "en": "A hardened drip of pale tallow. It was still soft an hour ago.",
+  "max": 170,
+  "ctx": "gen.js:95"
+ },
+ {
+  "id": "1erfcqs",
+  "en": "Bone glue",
+  "max": 170,
+  "ctx": "gen.js:96"
+ },
+ {
+  "id": "1ago04",
+  "en": "A sticky amber thread of bone glue, the kind that holds umbrella ribs.",
+  "max": 170,
+  "ctx": "gen.js:96"
+ },
+ {
+  "id": "1qvna0e",
+  "en": "A pinch of red-gold dust. Cinnamon, clove and something secret.",
+  "max": 170,
+  "ctx": "gen.js:97"
+ },
+ {
+  "id": "qojymw",
+  "en": "Red paint",
+  "max": 170,
+  "ctx": "gen.js:98"
+ },
+ {
+  "id": "gzfcyu",
+  "en": "A smear of bright red paint, the kind on a puppet's cheeks.",
+  "max": 170,
+  "ctx": "gen.js:98"
+ },
+ {
+  "id": "1he3s9d",
+  "en": "an auburn",
+  "max": 170,
+  "ctx": "gen.js:101"
+ },
+ {
+  "id": "bwfc73",
+  "en": "a grey",
+  "max": 170,
+  "ctx": "gen.js:101"
+ },
+ {
+  "id": "19ramxj",
+  "en": "a black",
+  "max": 170,
+  "ctx": "gen.js:101"
+ },
+ {
+  "id": "1k6z04w",
+  "en": "a blonde",
+  "max": 170,
+  "ctx": "gen.js:101"
+ },
+ {
+  "id": "1ihler5",
+  "en": "a white",
+  "max": 170,
+  "ctx": "gen.js:101"
+ },
+ {
+  "id": "95zz3n",
+  "en": "a red",
+  "max": 170,
+  "ctx": "gen.js:101"
+ },
+ {
+  "id": "863fw0",
+  "en": "a brown",
+  "max": 170,
+  "ctx": "gen.js:101"
+ },
+ {
+  "id": "1j7tq43",
+  "en": "Big boots, yes. So has half the harbor.",
+  "max": 170,
+  "ctx": "gen.js:109"
+ },
+ {
+  "id": "1n5atb7",
+  "en": "Those? My feet are half that size. Look.",
+  "max": 170,
+  "ctx": "gen.js:109"
+ },
+ {
+  "id": "zoo7y7",
+  "en": "Small boots are no crime, last I heard.",
+  "max": 170,
+  "ctx": "gen.js:109"
+ },
+ {
+  "id": "1uaz3xr",
+  "en": "Those little things? I would not get my toes in.",
+  "max": 170,
+  "ctx": "gen.js:109"
+ },
+ {
+  "id": "xuafpa",
+  "en": "Left-handed, yes. Since birth. What of it?",
+  "max": 170,
+  "ctx": "gen.js:110"
+ },
+ {
+  "id": "109sz1o",
+  "en": "I tie with my right hand, like any sensible person.",
+  "max": 170,
+  "ctx": "gen.js:110"
+ },
+ {
+  "id": "1c0olxs",
+  "en": "Most people are right-handed. Me too.",
+  "max": 170,
+  "ctx": "gen.js:110"
+ },
+ {
+  "id": "ufia2s",
+  "en": "I do everything with my left. Ask anyone.",
+  "max": 170,
+  "ctx": "gen.js:110"
+ },
+ {
+  "id": "npml8h",
+  "en": "I can reach high things. It is hardly my fault.",
+  "max": 170,
+  "ctx": "gen.js:111"
+ },
+ {
+  "id": "9e94j9",
+  "en": "Up there? I would need a ladder and a prayer.",
+  "max": 170,
+  "ctx": "gen.js:111"
+ },
+ {
+  "id": "13ltmcy",
+  "en": "I use a stool for everything. So?",
+  "max": 170,
+  "ctx": "gen.js:111"
+ },
+ {
+  "id": "p739tk",
+  "en": "A stool? I duck under doorways.",
+  "max": 170,
+  "ctx": "gen.js:111"
+ },
+ {
+  "id": "1iaj6kn",
+  "en": "That could be mine. I shed. It proves nothing.",
+  "max": 170,
+  "ctx": "gen.js:112"
+ },
+ {
+  "id": "1a3rk9n",
+  "en": "Wrong colour entirely. See for yourself.",
+  "max": 170,
+  "ctx": "gen.js:112"
+ },
+ {
+  "id": "1guq550",
+  "en": "I do like my tea. Is that against the law now?",
+  "max": 170,
+  "ctx": "gen.js:113"
+ },
+ {
+  "id": "mg0ijb",
+  "en": "Tea? Dishwater. Not mine.",
+  "max": 170,
+  "ctx": "gen.js:113"
+ },
+ {
+  "id": "1ieurbf",
+  "en": "I smoke a pipe. Half the quay does.",
+  "max": 170,
+  "ctx": "gen.js:113"
+ },
+ {
+  "id": "1doyeuz",
+  "en": "Never touched a pipe in my life.",
+  "max": 170,
+  "ctx": "gen.js:113"
+ },
+ {
+  "id": "1s6hixv",
+  "en": "I may have dropped a wrapper. Somewhere. Sometime.",
+  "max": 170,
+  "ctx": "gen.js:113"
+ },
+ {
+  "id": "3ovlu3",
+  "en": "Peppermints? They make me sneeze.",
+  "max": 170,
+  "ctx": "gen.js:113"
+ },
+ {
+  "id": "1upqagv",
+  "en": "I... well. That does look like mine, I suppose.",
+  "max": 170,
+  "ctx": "gen.js:114"
+ },
+ {
+  "id": "1cyfb2g",
+  "en": "Not from me. Smell my sleeve if you must.",
+  "max": 170,
+  "ctx": "gen.js:114"
+ },
+ {
+  "id": "1msiwks",
+  "en": "I was regulating a mantel clock all evening. It takes both hands and total silence.",
+  "max": 170,
+  "ctx": "gen.js:118"
+ },
+ {
+  "id": "fo31la",
+  "en": "Mending nets. Same as every night. The nets do not gossip, so you will have to trust me.",
+  "max": 170,
+  "ctx": "gen.js:119"
+ },
+ {
+  "id": "78whb3",
+  "en": "I was taking the evening air. A gentleman does not keep a timetable.",
+  "max": 170,
+  "ctx": "gen.js:120"
+ },
+ {
+  "id": "8d70az",
+  "en": "Kneading! Tomorrow's loaves do not make themselves, pet. Look at these arms.",
+  "max": 170,
+  "ctx": "gen.js:121"
+ },
+ {
+  "id": "6h8k6c",
+  "en": "Trimming the lamp. Then watching the water. Then trimming the lamp.",
+  "max": 170,
+  "ctx": "gen.js:122"
+ },
+ {
+  "id": "89mjo3",
+  "en": "Out picking night-blooming herbs. They only open in fog, you know.",
+  "max": 170,
+  "ctx": "gen.js:123"
+ },
+ {
+  "id": "15uqljh",
+  "en": "Lighting lamps from the square to the quay. Count them. Every one is lit.",
+  "max": 170,
+  "ctx": "gen.js:124"
+ },
+ {
+  "id": "190rjdl",
+  "en": "Running an inn, that is where I was. Somebody has to.",
+  "max": 170,
+  "ctx": "gen.js:125"
+ },
+ {
+  "id": "19c06ze",
+  "en": "On my evening round. The post is never late and neither am I.",
+  "max": 170,
+  "ctx": "gen.js:126"
+ },
+ {
+  "id": "6skj7i",
+  "en": "Selling the late edition. Sold eleven. Wanna buy the twelfth?",
+  "max": 170,
+  "ctx": "gen.js:127"
+ },
+ {
+  "id": "33mt7",
+  "en": "I was composing a speech. An important one. They all are.",
+  "max": 170,
+  "ctx": "gen.js:128"
+ },
+ {
+  "id": "g1sj1a",
+  "en": "On patrol. Very alert. I may have rested my eyes near the fountain.",
+  "max": 170,
+  "ctx": "gen.js:129"
+ },
+ {
+  "id": "wjefki",
+  "en": "Shelving returns. Alphabetically. Unlike some people, books can be relied upon.",
+  "max": 170,
+  "ctx": "gen.js:130"
+ },
+ {
+  "id": "ms1q5c",
+  "en": "Tied up the ferry at dusk and stayed aboard. A captain stays with his boat.",
+  "max": 170,
+  "ctx": "gen.js:131"
+ },
+ {
+  "id": "plzcjo",
+  "en": "Packing up my stall! Forty crates of plums do not carry themselves!",
+  "max": 170,
+  "ctx": "gen.js:132"
+ },
+ {
+  "id": "16yiv8d",
+  "en": "Playing by the fountain. I was in the middle of a very long, very sad song.",
+  "max": 170,
+  "ctx": "gen.js:133"
+ },
+ {
+  "id": "l7bi2c",
+  "en": "Dipping candles. Forty dips a candle, and you cannot leave a vat of hot tallow alone.",
+  "max": 170,
+  "ctx": "gen.js:134"
+ },
+ {
+  "id": "qpg147",
+  "en": "Mending an umbrella for the mayor. Eight ribs, one of them stubborn. Like its owner.",
+  "max": 170,
+  "ctx": "gen.js:135"
+ },
+ {
+  "id": "5vrvrb",
+  "en": "I was reading the cards. They told me you would ask. They did not say I had to answer.",
+  "max": 170,
+  "ctx": "gen.js:136"
+ },
+ {
+  "id": "1xe10ha",
+  "en": "Rehearsing! The dragon has a new voice. Want to hear it? No? Everyone says no.",
+  "max": 170,
+  "ctx": "gen.js:137"
+ },
+ {
+  "id": "1rwv95n",
+  "en": "I could not say.",
+  "max": 170,
+  "ctx": "gen.js:139"
+ },
+ {
+  "id": "o0jyxt",
+  "en": "Means nothing to me.",
+  "max": 170,
+  "ctx": "gen.js:139"
+ },
+ {
+  "id": "li5wiq",
+  "en": "Why show me that?",
+  "max": 170,
+  "ctx": "gen.js:139"
+ },
+ {
+  "id": "nwceua",
+  "en": "Never seen it before.",
+  "max": 170,
+  "ctx": "gen.js:139"
+ },
+ {
+  "id": "g6pksp",
+  "en": "Ferry ticket",
+  "max": 170,
+  "ctx": "gen.js:141"
+ },
+ {
+  "id": "1byaht0",
+  "en": "Choir list",
+  "max": 170,
+  "ctx": "gen.js:142"
+ },
+ {
+  "id": "1bfmhup",
+  "en": "Evening paper",
+  "max": 170,
+  "ctx": "gen.js:143"
+ },
+ {
+  "id": "1t7oi6s",
+  "en": "A broom, leaning where it always leans. It has seen nothing.",
+  "max": 170,
+  "ctx": "gen.js:146"
+ },
+ {
+  "id": "1r2hopj",
+  "en": "Bucket",
+  "max": 170,
+  "ctx": "gen.js:147"
+ },
+ {
+  "id": "9g4xre",
+  "en": "A bucket of grey water. Blot the cat has been drinking from it again.",
+  "max": 170,
+  "ctx": "gen.js:147"
+ },
+ {
+  "id": "h011bw",
+  "en": "Old sack",
+  "max": 170,
+  "ctx": "gen.js:148"
+ },
+ {
+  "id": "65f1u8",
+  "en": "Just a sack. I checked inside anyway. More sack.",
+  "max": 170,
+  "ctx": "gen.js:148"
+ },
+ {
+  "id": "1vfgso7",
+  "en": "Small crate",
+  "max": 170,
+  "ctx": "gen.js:149"
+ },
+ {
+  "id": "amlswf",
+  "en": "Nailed shut, and dusty. Nobody has opened this in years.",
+  "max": 170,
+  "ctx": "gen.js:149"
+ },
+ {
+  "id": "1r0hn72",
+  "en": "Keg",
+  "max": 170,
+  "ctx": "gen.js:150"
+ },
+ {
+  "id": "cx4psw",
+  "en": "Empty. It rings like a bell when I knock.",
+  "max": 170,
+  "ctx": "gen.js:150"
+ },
+ {
+  "id": "dvj1df",
+  "en": "Basket",
+  "max": 170,
+  "ctx": "gen.js:151"
+ },
+ {
+  "id": "19v7dtt",
+  "en": "A wicker basket with a few black cat hairs in it. Blot naps everywhere.",
+  "max": 170,
+  "ctx": "gen.js:151"
+ },
+ {
+  "id": "fpqr0f",
+  "en": "Mop",
+  "max": 170,
+  "ctx": "gen.js:152"
+ },
+ {
+  "id": "1gagtv",
+  "en": "Still damp. Someone cleaned here today, but long before any of this.",
+  "max": 170,
+  "ctx": "gen.js:152"
+ },
+ {
+  "id": "14yz9o9",
+  "en": "Flowerpot",
+  "max": 170,
+  "ctx": "gen.js:153"
+ },
+ {
+  "id": "sinknx",
+  "en": "A geranium, doing its best in the fog.",
+  "max": 170,
+  "ctx": "gen.js:153"
+ },
+ {
+  "id": "ip0u8y",
+  "en": "Stack of books",
+  "max": 170,
+  "ctx": "gen.js:154"
+ },
+ {
+  "id": "vx3g1d",
+  "en": "Overdue library books. Sable would have opinions.",
+  "max": 170,
+  "ctx": "gen.js:154"
+ },
+ {
+  "id": "1ldo2iw",
+  "en": "Small inky paw prints, one of them paler than the rest. Blot was here. Blot is always here.",
+  "max": 170,
+  "ctx": "gen.js:155"
+ },
+ {
+  "id": "k3t7nw",
+  "en": "A single hair",
+  "max": 170,
+  "ctx": "gen.js:231"
+ },
+ {
+  "id": "5axadm",
+  "en": "Shut tight against the fog. Nobody came or went this way.",
+  "max": 170,
+  "ctx": "gen.js:240"
+ },
+ {
+  "id": "1nau9h8",
+  "en": "The door",
+  "max": 170,
+  "ctx": "gen.js:241"
+ },
+ {
+  "id": "13uj3op",
+  "en": "The door was unlocked all evening. Anyone could have walked in. Three people did.",
+  "max": 170,
+  "ctx": "gen.js:241"
+ },
+ {
+  "id": "g4wwhs",
+  "en": "There, you see? That is me. I told you.",
+  "max": 170,
+  "ctx": "gen.js:245"
+ },
+ {
+  "id": "1pfk82p",
+  "en": "Then one of them knows more than they are saying. Let me look around.",
+  "max": 170,
+  "ctx": "gen.js:256"
+ }
+]

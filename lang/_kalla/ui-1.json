@@ -1,0 +1,947 @@
+[
+ {
+  "id": "10sy6h3",
+  "en": "That does not fit.",
+  "sv": "Det stämmer inte.",
+  "max": 28,
+  "ctx": "cases.js:41"
+ },
+ {
+  "id": "1wbhwmn",
+  "en": "clockmaker",
+  "sv": "urmakare",
+  "max": 19,
+  "ctx": "data.js:5"
+ },
+ {
+  "id": "558rb8",
+  "en": "fisherman",
+  "sv": "fiskare",
+  "max": 18,
+  "ctx": "data.js:6"
+ },
+ {
+  "id": "1grj5ei",
+  "en": "gentleman of leisure",
+  "sv": "dandy",
+  "max": 30,
+  "ctx": "data.js:7"
+ },
+ {
+  "id": "1irk9h2",
+  "en": "baker",
+  "sv": "bagare",
+  "max": 14,
+  "ctx": "data.js:8"
+ },
+ {
+  "id": "kggknx",
+  "en": "lighthouse keeper",
+  "sv": "fyrvaktare",
+  "max": 27,
+  "ctx": "data.js:9"
+ },
+ {
+  "id": "fec3jx",
+  "en": "herbalist",
+  "sv": "örtkunnig",
+  "max": 18,
+  "ctx": "data.js:10"
+ },
+ {
+  "id": "1fnt49i",
+  "en": "lamplighter",
+  "sv": "lykttändare",
+  "max": 21,
+  "ctx": "data.js:11"
+ },
+ {
+  "id": "19ylnq2",
+  "en": "innkeeper",
+  "sv": "värdshusvärdinna",
+  "max": 25,
+  "ctx": "data.js:12"
+ },
+ {
+  "id": "1120lkp",
+  "en": "postman",
+  "sv": "brevbärare",
+  "max": 19,
+  "ctx": "data.js:13"
+ },
+ {
+  "id": "c6dd1p",
+  "en": "paper kid",
+  "sv": "tidningsbud",
+  "max": 21,
+  "ctx": "data.js:14"
+ },
+ {
+  "id": "1uo5wzf",
+  "en": "mayor",
+  "sv": "borgmästare",
+  "max": 21,
+  "ctx": "data.js:15"
+ },
+ {
+  "id": "1d25ca4",
+  "en": "constable",
+  "sv": "konstapel",
+  "max": 18,
+  "ctx": "data.js:16"
+ },
+ {
+  "id": "1qxr7nr",
+  "en": "librarian",
+  "sv": "bibliotekarie",
+  "max": 21,
+  "ctx": "data.js:17"
+ },
+ {
+  "id": "s4mykf",
+  "en": "ferry captain",
+  "sv": "färjekapten",
+  "max": 21,
+  "ctx": "data.js:18"
+ },
+ {
+  "id": "169wn8k",
+  "en": "fruit seller",
+  "sv": "frukthandlare",
+  "max": 21,
+  "ctx": "data.js:19"
+ },
+ {
+  "id": "1bmibh3",
+  "en": "street musician",
+  "sv": "gatumusikant",
+  "max": 24,
+  "ctx": "data.js:20"
+ },
+ {
+  "id": "13tz4ca",
+  "en": "chandler",
+  "sv": "ljusstöpare",
+  "max": 21,
+  "ctx": "data.js:22"
+ },
+ {
+  "id": "dbwvfx",
+  "en": "umbrella maker",
+  "sv": "paraplymakare",
+  "max": 23,
+  "ctx": "data.js:23"
+ },
+ {
+  "id": "1ggoq8e",
+  "en": "fortune teller",
+  "sv": "spåkvinna",
+  "max": 23,
+  "ctx": "data.js:24"
+ },
+ {
+  "id": "zn24nd",
+  "en": "puppeteer",
+  "sv": "dockspelare",
+  "max": 21,
+  "ctx": "data.js:25"
+ },
+ {
+  "id": "1efd4xo",
+  "en": "You",
+  "sv": "Du",
+  "max": 10,
+  "ctx": "data.js:26"
+ },
+ {
+  "id": "k2ve3f",
+  "en": "night porter",
+  "sv": "nattportier",
+  "max": 22,
+  "ctx": "data.js:26"
+ },
+ {
+  "id": "gh5rrz",
+  "en": "the inn cat",
+  "sv": "värdshusets katt",
+  "max": 25,
+  "ctx": "data.js:27"
+ },
+ {
+  "id": "1n0q7y1",
+  "en": "hair",
+  "sv": "height",
+  "max": 14,
+  "ctx": "data.js:32"
+ },
+ {
+  "id": "njyml5",
+  "en": "Hair",
+  "sv": "Hår",
+  "max": 12,
+  "ctx": "data.js:34"
+ },
+ {
+  "id": "7puwki",
+  "en": "Height",
+  "sv": "Längd",
+  "max": 14,
+  "ctx": "data.js:34"
+ },
+ {
+  "id": "1m9794i",
+  "en": "Boots",
+  "sv": "Stövlar",
+  "max": 16,
+  "ctx": "data.js:34"
+ },
+ {
+  "id": "j484zk",
+  "en": "Hand",
+  "sv": "Hand",
+  "max": 12,
+  "ctx": "data.js:34"
+ },
+ {
+  "id": "19xd5gt",
+  "en": "Habit",
+  "sv": "Vana",
+  "max": 13,
+  "ctx": "data.js:34"
+ },
+ {
+  "id": "15ukwsn",
+  "en": "Traces",
+  "sv": "Spår",
+  "max": 14,
+  "ctx": "data.js:34"
+ },
+ {
+  "id": "n8z649",
+  "en": "big",
+  "sv": "stora",
+  "max": 13,
+  "ctx": "data.js:37"
+ },
+ {
+  "id": "195uvm4",
+  "en": "small",
+  "sv": "små",
+  "max": 13,
+  "ctx": "data.js:37"
+ },
+ {
+  "id": "cxzmnz",
+  "en": "left-handed",
+  "sv": "vänsterhänt",
+  "max": 21,
+  "ctx": "data.js:37"
+ },
+ {
+  "id": "194ua2o",
+  "en": "right-handed",
+  "sv": "högerhänt",
+  "max": 22,
+  "ctx": "data.js:37"
+ },
+ {
+  "id": "4rk4nq",
+  "en": "tall",
+  "sv": "lång",
+  "max": 12,
+  "ctx": "data.js:38"
+ },
+ {
+  "id": "1fn8tsl",
+  "en": "short",
+  "sv": "kort",
+  "max": 13,
+  "ctx": "data.js:38"
+ },
+ {
+  "id": "1ypu3g2",
+  "en": "auburn",
+  "sv": "kastanj",
+  "max": 16,
+  "ctx": "data.js:39"
+ },
+ {
+  "id": "1djm4yu",
+  "en": "grey",
+  "sv": "grått",
+  "max": 13,
+  "ctx": "data.js:39"
+ },
+ {
+  "id": "o0md2c",
+  "en": "black",
+  "sv": "svart",
+  "max": 13,
+  "ctx": "data.js:39"
+ },
+ {
+  "id": "10k13vd",
+  "en": "blonde",
+  "sv": "blont",
+  "max": 14,
+  "ctx": "data.js:39"
+ },
+ {
+  "id": "1plkpk6",
+  "en": "white",
+  "sv": "vitt",
+  "max": 13,
+  "ctx": "data.js:39"
+ },
+ {
+  "id": "i0tgik",
+  "en": "red",
+  "sv": "rött",
+  "max": 12,
+  "ctx": "data.js:39"
+ },
+ {
+  "id": "divp67",
+  "en": "brown",
+  "sv": "brunt",
+  "max": 13,
+  "ctx": "data.js:39"
+ },
+ {
+  "id": "15bcl7g",
+  "en": "drinks tea",
+  "sv": "dricker te",
+  "max": 19,
+  "ctx": "data.js:40"
+ },
+ {
+  "id": "wqb128",
+  "en": "smokes a pipe",
+  "sv": "röker pipa",
+  "max": 21,
+  "ctx": "data.js:40"
+ },
+ {
+  "id": "3rqade",
+  "en": "peppermints",
+  "sv": "pepparmint",
+  "max": 21,
+  "ctx": "data.js:40"
+ },
+ {
+  "id": "12wzg59",
+  "en": "clock oil",
+  "sv": "klockolja",
+  "max": 18,
+  "ctx": "data.js:41"
+ },
+ {
+  "id": "1oxiogq",
+  "en": "fish scales",
+  "sv": "fiskfjäll",
+  "max": 21,
+  "ctx": "data.js:41"
+ },
+ {
+  "id": "1oykxav",
+  "en": "hair pomade",
+  "sv": "hårpomada",
+  "max": 21,
+  "ctx": "data.js:41"
+ },
+ {
+  "id": "1fbiylj",
+  "en": "flour",
+  "sv": "mjöl",
+  "max": 13,
+  "ctx": "data.js:41"
+ },
+ {
+  "id": "6x7vdb",
+  "en": "lamp oil",
+  "sv": "lampolja",
+  "max": 17,
+  "ctx": "data.js:41"
+ },
+ {
+  "id": "1sigqb",
+  "en": "garden soil",
+  "sv": "jord",
+  "max": 21,
+  "ctx": "data.js:42"
+ },
+ {
+  "id": "1ykouqc",
+  "en": "soot",
+  "sv": "sot",
+  "max": 12,
+  "ctx": "data.js:42"
+ },
+ {
+  "id": "18nb3xr",
+  "en": "ink",
+  "sv": "bläck",
+  "max": 13,
+  "ctx": "data.js:42"
+ },
+ {
+  "id": "ul3pme",
+  "en": "rose perfume",
+  "sv": "rosenparfym",
+  "max": 22,
+  "ctx": "data.js:42"
+ },
+ {
+  "id": "1ojueq8",
+  "en": "moustache wax",
+  "sv": "mustaschvax",
+  "max": 21,
+  "ctx": "data.js:42"
+ },
+ {
+  "id": "1avr4os",
+  "en": "tar",
+  "sv": "tjära",
+  "max": 13,
+  "ctx": "data.js:43"
+ },
+ {
+  "id": "1y0s3k1",
+  "en": "fruit juice",
+  "sv": "fruktsaft",
+  "max": 21,
+  "ctx": "data.js:43"
+ },
+ {
+  "id": "1lhos",
+  "en": "rosin",
+  "sv": "harts",
+  "max": 13,
+  "ctx": "data.js:43"
+ },
+ {
+  "id": "1559yk5",
+  "en": "candle tallow",
+  "sv": "stearin",
+  "max": 21,
+  "ctx": "data.js:44"
+ },
+ {
+  "id": "1jiubvo",
+  "en": "bone glue",
+  "sv": "benlim",
+  "max": 18,
+  "ctx": "data.js:44"
+ },
+ {
+  "id": "1liugxf",
+  "en": "spice dust",
+  "sv": "kryddamm",
+  "max": 19,
+  "ctx": "data.js:44"
+ },
+ {
+  "id": "gjg1vc",
+  "en": "red paint",
+  "sv": "röd färg",
+  "max": 18,
+  "ctx": "data.js:44"
+ },
+ {
+  "id": "173jh96",
+  "en": "Apprentice",
+  "sv": "Lärling",
+  "max": 19,
+  "ctx": "data.js:48"
+ },
+ {
+  "id": "14sfeyi",
+  "en": "Lookout",
+  "sv": "Spanare",
+  "max": 16,
+  "ctx": "data.js:49"
+ },
+ {
+  "id": "lmgt1q",
+  "en": "Inspector",
+  "sv": "Kommissarie",
+  "max": 21,
+  "ctx": "data.js:50"
+ },
+ {
+  "id": "1jo13c4",
+  "en": "Master Detective",
+  "sv": "Mästerdetektiv",
+  "max": 25,
+  "ctx": "data.js:51"
+ },
+ {
+  "id": "xxeegf",
+  "en": "Lantern Quarter",
+  "sv": "Lyktkvarteren",
+  "max": 24,
+  "ctx": "data.js:56"
+ },
+ {
+  "id": "16zafri",
+  "en": "Cobbled lanes around the Inkhorn. Eight cases and the riddle of the ink-stained letters.",
+  "sv": "Kullerstensgränder kring Bläckhornet. Åtta fall och gåtan med de bläckfläckade breven.",
+  "max": 119,
+  "ctx": "data.js:56"
+ },
+ {
+  "id": "n26e86",
+  "en": "The Harbor",
+  "sv": "Hamnen",
+  "max": 19,
+  "ctx": "data.js:57"
+ },
+ {
+  "id": "1jru7f2",
+  "en": "Ten cases among masts and crates, and the secret of the lighthouse log.",
+  "sv": "Tio fall bland master och lådor, och hemligheten i fyrens loggbok.",
+  "max": 97,
+  "ctx": "data.js:57"
+ },
+ {
+  "id": "etr678",
+  "en": "The Market",
+  "sv": "Marknaden",
+  "max": 19,
+  "ctx": "data.js:58"
+ },
+ {
+  "id": "o6vsn3",
+  "en": "The fog has lifted over the night market. Eight harder cases, and the riddle of the scales that lie.",
+  "sv": "Dimman har lättat över nattmarknaden. Åtta svårare fall, och gåtan med vågarna som ljuger.",
+  "max": 134,
+  "ctx": "data.js:58"
+ },
+ {
+  "id": "1r7a4fs",
+  "en": "Castle Hill",
+  "sv": "Slottsbacken",
+  "max": 22,
+  "ctx": "data.js:59"
+ },
+ {
+  "id": "1vuroef",
+  "en": "The fog has not lifted here yet. New cases arrive in a coming update.",
+  "sv": "Dimman har inte lättat här än. Nya fall kommer i en uppdatering.",
+  "max": 94,
+  "ctx": "data.js:59"
+ },
+ {
+  "id": "1k0x9hs",
+  "en": "Copied – paste it to a friend.",
+  "sv": "Kopierat – klistra in till en kompis.",
+  "max": 53,
+  "ctx": "main.js:31"
+ },
+ {
+  "id": "hb2ry1",
+  "en": "No connection to the server right now.",
+  "sv": "Ingen kontakt med servern just nu.",
+  "max": 54,
+  "ctx": "main.js:32"
+ },
+ {
+  "id": "1wife38",
+  "en": "A new trophy for your office shelf.",
+  "sv": "En ny trofé till hyllan på kontoret.",
+  "max": 51,
+  "ctx": "main.js:41"
+ },
+ {
+  "id": "1wvvkcv",
+  "en": "{0} days in a row!",
+  "sv": "{0} dagar i rad!",
+  "max": 28,
+  "ctx": "main.js:43"
+ },
+ {
+  "id": "1bsq7za",
+  "en": "The whole town has noticed. Keep the lantern lit.",
+  "sv": "Hela stan har lagt märke till det. Håll lyktan tänd.",
+  "max": 72,
+  "ctx": "main.js:43"
+ },
+ {
+  "id": "vvtn4g",
+  "en": "Collection complete! A new coat, {0}, and {1} magnifiers.",
+  "sv": "Samlingen är komplett! En ny rock, {0}, och {1} luppar.",
+  "max": 79,
+  "ctx": "main.js:45"
+ },
+ {
+  "id": "16g03o2",
+  "en": "The Lantern Quarter is at peace. Down in the harbor, pages are missing from the lighthouse log …",
+  "sv": "Lyktkvarteren har fått ro. Nere i hamnen saknas sidor ur fyrens loggbok …",
+  "max": 129,
+  "ctx": "main.js:50"
+ },
+ {
+  "id": "x5tbq",
+  "en": "The first night at the Market is on the house. Seven more cases wait among the stalls …",
+  "sv": "Första natten på Marknaden bjuder vi på. Sju fall till väntar bland stånden …",
+  "max": 118,
+  "ctx": "main.js:51"
+ },
+ {
+  "id": "6lzyos",
+  "en": "An Inspector deserves a licence.",
+  "sv": "En kommissarie förtjänar en licens.",
+  "max": 50,
+  "ctx": "main.js:52"
+ },
+ {
+  "id": "1atmtxy",
+  "en": "Thank you! Your purchase is ready.",
+  "sv": "Tack! Ditt köp är klart.",
+  "max": 49,
+  "ctx": "main.js:79"
+ },
+ {
+  "id": "1wb1nn3",
+  "en": "Weekly magnifiers",
+  "sv": "Veckans luppar",
+  "max": 27,
+  "ctx": "main.js:83"
+ },
+ {
+  "id": "1np67f5",
+  "en": "3 lupps from your Detective License.",
+  "sv": "3 luppar från din Detektivlicens.",
+  "max": 51,
+  "ctx": "main.js:83"
+ },
+ {
+  "id": "1bbvhsm",
+  "en": "Friend added!",
+  "sv": "Kompis tillagd!",
+  "max": 24,
+  "ctx": "main.js:87"
+ },
+ {
+  "id": "cweqtg",
+  "en": "Glass marble",
+  "sv": "Glaskula",
+  "max": 22,
+  "ctx": "meta.js:13"
+ },
+ {
+  "id": "1oyowzj",
+  "en": "Silver thimble",
+  "sv": "Fingerborg",
+  "max": 23,
+  "ctx": "meta.js:13"
+ },
+ {
+  "id": "1gl6fle",
+  "en": "Tin soldier",
+  "sv": "Tennsoldat",
+  "max": 21,
+  "ctx": "meta.js:13"
+ },
+ {
+  "id": "3po140",
+  "en": "Spinning top",
+  "sv": "Snurra",
+  "max": 22,
+  "ctx": "meta.js:13"
+ },
+ {
+  "id": "1sc8zqh",
+  "en": "Pair of dice",
+  "sv": "Tärningspar",
+  "max": 22,
+  "ctx": "meta.js:14"
+ },
+ {
+  "id": "pcreyj",
+  "en": "Snow globe",
+  "sv": "Snöglob",
+  "max": 19,
+  "ctx": "meta.js:14"
+ },
+ {
+  "id": "1stvfoi",
+  "en": "Tin whistle",
+  "sv": "Visselpipa",
+  "max": 21,
+  "ctx": "meta.js:14"
+ },
+ {
+  "id": "v4u4tk",
+  "en": "Lucky coin",
+  "sv": "Lyckomynt",
+  "max": 19,
+  "ctx": "meta.js:14"
+ },
+ {
+  "id": "1hepz2w",
+  "en": "Porter's green",
+  "sv": "Portierns gröna",
+  "max": 24,
+  "ctx": "meta.js:21"
+ },
+ {
+  "id": "16i8uqg",
+  "en": "Yours from the first night.",
+  "sv": "Din sedan första natten.",
+  "max": 40,
+  "ctx": "meta.js:21"
+ },
+ {
+  "id": "1kasz3g",
+  "en": "Lantern wine",
+  "sv": "Lyktröd",
+  "max": 22,
+  "ctx": "meta.js:22"
+ },
+ {
+  "id": "18yn06l",
+  "en": "Complete the Lantern Quarter trophies.",
+  "sv": "Samla alla troféer i Lyktkvarteren.",
+  "max": 54,
+  "ctx": "meta.js:22"
+ },
+ {
+  "id": "1adx7y5",
+  "en": "Harbor navy",
+  "sv": "Hamnblå",
+  "max": 21,
+  "ctx": "meta.js:23"
+ },
+ {
+  "id": "485ojd",
+  "en": "Complete the Harbor trophies.",
+  "sv": "Samla alla troféer i Hamnen.",
+  "max": 42,
+  "ctx": "meta.js:23"
+ },
+ {
+  "id": "5b2urt",
+  "en": "Market plum",
+  "sv": "Marknadsplommon",
+  "max": 24,
+  "ctx": "meta.js:24"
+ },
+ {
+  "id": "jm7v6v",
+  "en": "Complete the Market trophies.",
+  "sv": "Samla alla troféer på Marknaden.",
+  "max": 46,
+  "ctx": "meta.js:24"
+ },
+ {
+  "id": "17djsgi",
+  "en": "Curio amber",
+  "sv": "Bärnsten",
+  "max": 21,
+  "ctx": "meta.js:25"
+ },
+ {
+  "id": "fu48vh",
+  "en": "Find all eight curios.",
+  "sv": "Hitta alla åtta kuriosa.",
+  "max": 36,
+  "ctx": "meta.js:25"
+ },
+ {
+  "id": "1oq7cxp",
+  "en": "Brass-button teal",
+  "sv": "Blågrön med mässing",
+  "max": 29,
+  "ctx": "meta.js:26"
+ },
+ {
+  "id": "i1ucmk",
+  "en": "Comes with the Starter Kit.",
+  "sv": "Följer med Startpaketet.",
+  "max": 40,
+  "ctx": "meta.js:26"
+ },
+ {
+  "id": "o9s532",
+  "en": "Regatta ivory",
+  "sv": "Regattavit",
+  "max": 21,
+  "ctx": "meta.js:27"
+ },
+ {
+  "id": "n4gty6",
+  "en": "In the Tailor's Trunk.",
+  "sv": "Finns i Skräddarens koffert.",
+  "max": 41,
+  "ctx": "meta.js:27"
+ },
+ {
+  "id": "jxb14q",
+  "en": "Parade scarlet",
+  "sv": "Paradröd",
+  "max": 23,
+  "ctx": "meta.js:28"
+ },
+ {
+  "id": "1xz40td",
+  "en": "Midnight",
+  "sv": "Midnatt",
+  "max": 17,
+  "ctx": "meta.js:29"
+ },
+ {
+  "id": "vkqge7",
+  "en": "Lantern Quarter trophies",
+  "sv": "Lyktkvarterens troféer",
+  "max": 36,
+  "ctx": "meta.js:34"
+ },
+ {
+  "id": "1onr53v",
+  "en": "Harbor trophies",
+  "sv": "Hamnens troféer",
+  "max": 24,
+  "ctx": "meta.js:35"
+ },
+ {
+  "id": "1dnzxkx",
+  "en": "Market trophies",
+  "sv": "Marknadens troféer",
+  "max": 28,
+  "ctx": "meta.js:36"
+ },
+ {
+  "id": "1n7vm3o",
+  "en": "Market curios",
+  "sv": "Marknadens kuriosa",
+  "max": 28,
+  "ctx": "meta.js:37"
+ },
+ {
+  "id": "1skffyz",
+  "en": "Night Porter",
+  "sv": "Nattportier",
+  "max": 22,
+  "ctx": "meta.js:65"
+ },
+ {
+  "id": "1nlv2wn",
+  "en": "Solve your first case.",
+  "sv": "Lös ditt första fall.",
+  "max": 33,
+  "ctx": "meta.js:65"
+ },
+ {
+  "id": "1nwjwwt",
+  "en": "Lanterns Lit",
+  "sv": "Lyktorna tända",
+  "max": 23,
+  "ctx": "meta.js:66"
+ },
+ {
+  "id": "rq3rv7",
+  "en": "Solve every case in the Lantern Quarter.",
+  "sv": "Lös alla fall i Lyktkvarteren.",
+  "max": 56,
+  "ctx": "meta.js:66"
+ },
+ {
+  "id": "goo8if",
+  "en": "Harbor Master",
+  "sv": "Hamnens mästare",
+  "max": 24,
+  "ctx": "meta.js:67"
+ },
+ {
+  "id": "jg0xnj",
+  "en": "Solve every case in the Harbor.",
+  "sv": "Lös alla fall i Hamnen.",
+  "max": 45,
+  "ctx": "meta.js:67"
+ },
+ {
+  "id": "1o9yoth",
+  "en": "Honest Scales",
+  "sv": "Ärliga vågar",
+  "max": 21,
+  "ctx": "meta.js:68"
+ },
+ {
+  "id": "1phb7hz",
+  "en": "Solve every case at the Market.",
+  "sv": "Lös alla fall på Marknaden.",
+  "max": 45,
+  "ctx": "meta.js:68"
+ },
+ {
+  "id": "ciucbq",
+  "en": "Not a Thread Wrong",
+  "sv": "Inte en tråd fel",
+  "max": 28,
+  "ctx": "meta.js:69"
+ },
+ {
+  "id": "1m2lmyh",
+  "en": "Solve a Market case flawlessly.",
+  "sv": "Lös ett fall på Marknaden felfritt.",
+  "max": 50,
+  "ctx": "meta.js:69"
+ },
+ {
+  "id": "1243g8b",
+  "en": "Sharp Eyes",
+  "sv": "Skarpa ögon",
+  "max": 21,
+  "ctx": "meta.js:70"
+ },
+ {
+  "id": "6e6z00",
+  "en": "Solve 5 cases flawlessly.",
+  "sv": "Lös 5 fall felfritt.",
+  "max": 37,
+  "ctx": "meta.js:70"
+ },
+ {
+  "id": "ejtous",
+  "en": "Gold Seal",
+  "sv": "Guldsigillet",
+  "max": 22,
+  "ctx": "meta.js:71"
+ },
+ {
+  "id": "1ps99w9",
+  "en": "Solve 20 cases flawlessly.",
+  "sv": "Lös 20 fall felfritt.",
+  "max": 38,
+  "ctx": "meta.js:71"
+ },
+ {
+  "id": "1rhtc9m",
+  "en": "A Week of Knocks",
+  "sv": "En vecka av knackningar",
+  "max": 34,
+  "ctx": "meta.js:72"
+ },
+ {
+  "id": "7sw82c",
+  "en": "Solve the daily case 7 days in a row.",
+  "sv": "Lös dagens fall 7 dagar i rad.",
+  "max": 53,
+  "ctx": "meta.js:72"
+ },
+ {
+  "id": "nr3spx",
+  "en": "Lantern Never Out",
+  "sv": "Lyktan slocknar aldrig",
+  "max": 33,
+  "ctx": "meta.js:73"
+ },
+ {
+  "id": "rprwy2",
+  "en": "Solve the daily case 30 days in a row.",
+  "sv": "Lös dagens fall 30 dagar i rad.",
+  "max": 54,
+  "ctx": "meta.js:73"
+ }
+]

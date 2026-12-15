@@ -1,0 +1,401 @@
+[
+ {
+  "id": "iap.license.name",
+  "en": "Detective License",
+  "sv": "Detektivlicensen",
+  "max": 30,
+  "ctx": "in-app purchase name in the App Store (hard limit 30)"
+ },
+ {
+  "id": "iap.license.desc",
+  "en": "All case files, archive, weekly hints",
+  "sv": "Alla fallmappar, arkivet, luppar varje vecka",
+  "max": 45,
+  "ctx": "in-app purchase description in the App Store (hard limit 45)"
+ },
+ {
+  "id": "iap.harbor.name",
+  "en": "Case File: The Harbor",
+  "sv": "Fallmapp: Hamnen",
+  "max": 30,
+  "ctx": "in-app purchase name in the App Store (hard limit 30)"
+ },
+ {
+  "id": "iap.harbor.desc",
+  "en": "Ten hand-made cases by the quay",
+  "sv": "Tio handgjorda fall vid kajen",
+  "max": 45,
+  "ctx": "in-app purchase description in the App Store (hard limit 45)"
+ },
+ {
+  "id": "iap.lupps8.name",
+  "en": "Pouch of Magnifying Glasses",
+  "sv": "Luppask",
+  "max": 30,
+  "ctx": "in-app purchase name in the App Store (hard limit 30)"
+ },
+ {
+  "id": "iap.lupps8.desc",
+  "en": "8 hints for when you are stuck",
+  "sv": "8 tips när du kört fast",
+  "max": 45,
+  "ctx": "in-app purchase description in the App Store (hard limit 45)"
+ },
+ {
+  "id": "iap.market.name",
+  "en": "Case File: The Market",
+  "sv": "Fallmapp: Marknaden",
+  "max": 30,
+  "ctx": "in-app purchase name in the App Store (hard limit 30)"
+ },
+ {
+  "id": "iap.market.desc",
+  "en": "Eight harder cases at the night market",
+  "sv": "Åtta svårare fall på nattmarknaden",
+  "max": 45,
+  "ctx": "in-app purchase description in the App Store (hard limit 45)"
+ },
+ {
+  "id": "iap.starter.name",
+  "en": "Starter Kit",
+  "sv": "Startpaket",
+  "max": 30,
+  "ctx": "in-app purchase name in the App Store (hard limit 30)"
+ },
+ {
+  "id": "iap.starter.desc",
+  "en": "6 magnifying glasses and a teal coat",
+  "sv": "6 luppar och en blågrön rock",
+  "max": 45,
+  "ctx": "in-app purchase description in the App Store (hard limit 45)"
+ },
+ {
+  "id": "iap.coats.name",
+  "en": "Tailor's Trunk",
+  "sv": "Skräddarens koffert",
+  "max": 30,
+  "ctx": "in-app purchase name in the App Store (hard limit 30)"
+ },
+ {
+  "id": "iap.coats.desc",
+  "en": "Three coats for the night porter",
+  "sv": "Tre rockar till nattportiern",
+  "max": 45,
+  "ctx": "in-app purchase description in the App Store (hard limit 45)"
+ },
+ {
+  "id": "iap.lupps100.name",
+  "en": "Chest of Magnifying Glasses",
+  "sv": "Luppkista",
+  "max": 30,
+  "ctx": "in-app purchase name in the App Store (hard limit 30)"
+ },
+ {
+  "id": "iap.lupps100.desc",
+  "en": "100 hints for when you are stuck",
+  "sv": "100 tips när du kört fast",
+  "max": 45,
+  "ctx": "in-app purchase description in the App Store (hard limit 45)"
+ },
+ {
+  "id": "gc.lb.rang.name",
+  "en": "Rank Points",
+  "sv": "Rangpoäng",
+  "max": 30,
+  "ctx": "Game Center leaderboard name (hard limit 30)"
+ },
+ {
+  "id": "gc.lb.rang.unit",
+  "en": "points",
+  "sv": "poäng",
+  "max": 14,
+  "ctx": "unit after a score, plural, e.g. \"250 points\""
+ },
+ {
+  "id": "gc.lb.rang.unit1",
+  "en": "point",
+  "sv": "poäng",
+  "max": 14,
+  "ctx": "unit after the score 1, singular"
+ },
+ {
+  "id": "gc.lb.svit.name",
+  "en": "Longest Streak",
+  "sv": "Längsta sviten",
+  "max": 30,
+  "ctx": "Game Center leaderboard name (hard limit 30)"
+ },
+ {
+  "id": "gc.lb.svit.unit",
+  "en": "days",
+  "sv": "dagar",
+  "max": 14,
+  "ctx": "unit after a score, plural, e.g. \"250 points\""
+ },
+ {
+  "id": "gc.lb.svit.unit1",
+  "en": "day",
+  "sv": "dag",
+  "max": 14,
+  "ctx": "unit after the score 1, singular"
+ },
+ {
+  "id": "gc.lb.felfria.name",
+  "en": "Flawless Cases",
+  "sv": "Felfria fall",
+  "max": 30,
+  "ctx": "Game Center leaderboard name (hard limit 30)"
+ },
+ {
+  "id": "gc.lb.felfria.unit",
+  "en": "cases",
+  "sv": "fall",
+  "max": 14,
+  "ctx": "unit after a score, plural, e.g. \"250 points\""
+ },
+ {
+  "id": "gc.lb.felfria.unit1",
+  "en": "case",
+  "sv": "fall",
+  "max": 14,
+  "ctx": "unit after the score 1, singular"
+ },
+ {
+  "id": "gc.ach.first_case.name",
+  "en": "Night Porter",
+  "sv": "Nattportier",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.first_case.desc",
+  "en": "Solve your first case.",
+  "sv": "Lös ditt första fall.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.lantern_done.name",
+  "en": "Lanterns Lit",
+  "sv": "Lyktorna tända",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.lantern_done.desc",
+  "en": "Solve every case in the Lantern Quarter.",
+  "sv": "Lös alla fall i Lyktkvarteren.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.harbor_done.name",
+  "en": "Harbor Master",
+  "sv": "Hamnens mästare",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.harbor_done.desc",
+  "en": "Solve every case in the Harbor.",
+  "sv": "Lös alla fall i Hamnen.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.market_done.name",
+  "en": "Honest Scales",
+  "sv": "Ärliga vågar",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.market_done.desc",
+  "en": "Solve every case at the Market.",
+  "sv": "Lös alla fall på Marknaden.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.market_flawless.name",
+  "en": "Not a Thread Wrong",
+  "sv": "Inte en tråd fel",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.market_flawless.desc",
+  "en": "Solve a Market case flawlessly.",
+  "sv": "Lös ett fall på Marknaden felfritt.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.flawless5.name",
+  "en": "Sharp Eyes",
+  "sv": "Skarpa ögon",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.flawless5.desc",
+  "en": "Solve 5 cases flawlessly.",
+  "sv": "Lös 5 fall felfritt.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.flawless20.name",
+  "en": "Gold Seal",
+  "sv": "Guldsigillet",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.flawless20.desc",
+  "en": "Solve 20 cases flawlessly.",
+  "sv": "Lös 20 fall felfritt.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.streak7.name",
+  "en": "A Week of Knocks",
+  "sv": "En vecka av knackningar",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.streak7.desc",
+  "en": "Solve the daily case 7 days in a row.",
+  "sv": "Lös dagens fall 7 dagar i rad.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.streak30.name",
+  "en": "Lantern Never Out",
+  "sv": "Lyktan slocknar aldrig",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.streak30.desc",
+  "en": "Solve the daily case 30 days in a row.",
+  "sv": "Lös dagens fall 30 dagar i rad.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.daily10.name",
+  "en": "Regular at the Inkhorn",
+  "sv": "Stamgäst på Bläckhornet",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.daily10.desc",
+  "en": "Solve 10 daily cases.",
+  "sv": "Lös 10 dagsfall.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.daily50.name",
+  "en": "Talk of the Town",
+  "sv": "Hela stans samtalsämne",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.daily50.desc",
+  "en": "Solve 50 daily cases.",
+  "sv": "Lös 50 dagsfall.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.curios_all.name",
+  "en": "Magpie",
+  "sv": "Skata",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.curios_all.desc",
+  "en": "Find all eight curios at the Market.",
+  "sv": "Hitta alla åtta kuriosa på Marknaden.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.folk_all.name",
+  "en": "Knows Everyone",
+  "sv": "Känner alla",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.folk_all.desc",
+  "en": "Fill in every note about the townsfolk.",
+  "sv": "Fyll i alla anteckningar om stadsborna.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "gc.ach.rank_master.name",
+  "en": "Master Detective",
+  "sv": "Mästerdetektiv",
+  "max": 30,
+  "ctx": "Game Center achievement title (hard limit 30)"
+ },
+ {
+  "id": "gc.ach.rank_master.desc",
+  "en": "Reach the highest rank.",
+  "sv": "Nå den högsta rangen.",
+  "max": 200,
+  "ctx": "achievement description"
+ },
+ {
+  "id": "event.name",
+  "en": "The Market Fair",
+  "sv": "Marknadsfesten",
+  "max": 30,
+  "ctx": "App Store in-app event name (hard limit 30, no emoji)"
+ },
+ {
+  "id": "event.short",
+  "en": "A new district: eight harder cases",
+  "sv": "Nytt kvarter: åtta svårare fall",
+  "max": 50,
+  "ctx": "event short description (hard limit 50)"
+ },
+ {
+  "id": "event.long",
+  "en": "The Market opens with eight new cases and four new townsfolk. Solve cases during the fair for gifts. First one is free.",
+  "sv": "Marknaden öppnar med åtta nya fall och fyra nya bybor. Lös fall under festen och få gåvor. Första fallet är gratis.",
+  "max": 120,
+  "ctx": "event long description (hard limit 120)"
+ },
+ {
+  "id": "push.van",
+  "en": "{0} solved today's case. Hints used: {1}. Can you beat that?",
+  "sv": "{0} löste dagens fall med {1} tips. Klarar du det?",
+  "max": 150,
+  "ctx": "push notification; {0} is a friend nickname, {1} a number"
+ },
+ {
+  "id": "push.tillbaka",
+  "en": "There's a knock at the door – a new case is waiting at the Inkhorn.",
+  "sv": "Det knackar på dörren – ett nytt fall väntar på Bläckhornet.",
+  "max": 150,
+  "ctx": "push notification to a player who has been away"
+ },
+ {
+  "id": "push.nyhet",
+  "en": "New district open! The fog has lifted over the Market: eight new cases, and the first one is free.",
+  "sv": "Ny stadsdel öppen! Dimman har lättat över Marknaden: åtta nya fall, och det första är gratis.",
+  "max": 150,
+  "ctx": "push notification about the new district"
+ }
+]

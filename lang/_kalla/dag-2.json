@@ -1,0 +1,812 @@
+[
+ {
+  "id": "8iz2zi",
+  "en": "Yes, yes. I hid the blue teapot. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "13lyi8i",
+  "en": "I confess. I only wanted to hold the blue teapot for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "gtuyf9",
+  "en": "You have me. I needed the blue teapot for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "y6s2zc",
+  "en": "Porter! My silver cup is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "8qk8fx",
+  "en": "Fine! I borrowed the silver cup. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "12b8wlc",
+  "en": "All right. I took the silver cup to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "pvypp1",
+  "en": "It was me. I wanted to polish the silver cup as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1lfy8qa",
+  "en": "Yes, yes. I hid the silver cup. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "162okuy",
+  "en": "I confess. I only wanted to hold the silver cup for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1lhbujv",
+  "en": "You have me. I needed the silver cup for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "158r38",
+  "en": "Porter! My violin is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "1fnc3b5",
+  "en": "Fine! I borrowed the violin. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "zeawhk",
+  "en": "All right. I took the violin to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1vz3ew5",
+  "en": "It was me. I wanted to polish the violin as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "e492fq",
+  "en": "Yes, yes. I hid the violin. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1jsd8ii",
+  "en": "I confess. I only wanted to hold the violin for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1au2783",
+  "en": "You have me. I needed the violin for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1w13tox",
+  "en": "Porter! My little painting is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "o39tes",
+  "en": "Fine! I borrowed the little painting. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "8u80ox",
+  "en": "All right. I took the little painting to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "17z1avq",
+  "en": "It was me. I wanted to polish the little painting as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1md08yl",
+  "en": "Yes, yes. I hid the little painting. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "12ujvyx",
+  "en": "I confess. I only wanted to hold the little painting for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1624c86",
+  "en": "You have me. I needed the little painting for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "8nf0ab",
+  "en": "Porter! My signet ring is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "11y5tkm",
+  "en": "Fine! I borrowed the signet ring. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1i9qzoz",
+  "en": "All right. I took the signet ring to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "i1q8x0",
+  "en": "It was me. I wanted to polish the signet ring as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "mm2rff",
+  "en": "Yes, yes. I hid the signet ring. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "14hge27",
+  "en": "I confess. I only wanted to hold the signet ring for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "19osadc",
+  "en": "You have me. I needed the signet ring for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "od2l5j",
+  "en": "Porter! My spyglass is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "viov7u",
+  "en": "Fine! I borrowed the spyglass. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "4bymzh",
+  "en": "All right. I took the spyglass to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "ae8w38",
+  "en": "It was me. I wanted to polish the spyglass as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1ife6fr",
+  "en": "Yes, yes. I hid the spyglass. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "17p4kr3",
+  "en": "I confess. I only wanted to hold the spyglass for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "zgiolm",
+  "en": "You have me. I needed the spyglass for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "oblxce",
+  "en": "Porter! A whole wheel of cheese is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "1od2b9i",
+  "en": "Fine! I borrowed the whole wheel of cheese. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1r86t5b",
+  "en": "All right. I took the whole wheel of cheese to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "15jf05s",
+  "en": "It was me. I wanted to polish the whole wheel of cheese as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1ub1mb7",
+  "en": "Yes, yes. I hid the whole wheel of cheese. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "xsvuo3",
+  "en": "I confess. I only wanted to hold the whole wheel of cheese for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "19c420s",
+  "en": "You have me. I needed the whole wheel of cheese for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1g09ccd",
+  "en": "Porter! My compass is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "yxgs0",
+  "en": "Fine! I borrowed the compass. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1sefpfx",
+  "en": "All right. I took the compass to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "y5iw5i",
+  "en": "It was me. I wanted to polish the compass as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1l2hh4h",
+  "en": "Yes, yes. I hid the compass. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1b0ypzt",
+  "en": "I confess. I only wanted to hold the compass for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1ujkx6q",
+  "en": "You have me. I needed the compass for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "11fc7q7",
+  "en": "Porter! My music box is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "62o3fm",
+  "en": "Fine! I borrowed the music box. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "24rien",
+  "en": "All right. I took the music box to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1k7jlm0",
+  "en": "It was me. I wanted to polish the music box as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "c7hw9r",
+  "en": "Yes, yes. I hid the music box. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "7xypd7",
+  "en": "I confess. I only wanted to hold the music box for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1ezyen0",
+  "en": "You have me. I needed the music box for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1hi5z43",
+  "en": "Porter! My silver candlestick is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "24qwoe",
+  "en": "Fine! I borrowed the silver candlestick. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1lfj4lt",
+  "en": "All right. I took the silver candlestick to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "4zp6rs",
+  "en": "It was me. I wanted to polish the silver candlestick as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "157pyt7",
+  "en": "Yes, yes. I hid the silver candlestick. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "lzn87v",
+  "en": "I confess. I only wanted to hold the silver candlestick for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1yxsenq",
+  "en": "You have me. I needed the silver candlestick for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "bh53ym",
+  "en": "Porter! My good umbrella is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "643377",
+  "en": "Fine! I borrowed the good umbrella. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "sotdhk",
+  "en": "All right. I took the good umbrella to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "dulg63",
+  "en": "It was me. I wanted to polish the good umbrella as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1ahvyjw",
+  "en": "Yes, yes. I hid the good umbrella. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "nkfe4w",
+  "en": "I confess. I only wanted to hold the good umbrella for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "4emtgj",
+  "en": "You have me. I needed the good umbrella for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "12jdxiq",
+  "en": "Porter! My birdcage is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "1oou7b",
+  "en": "Fine! I borrowed the birdcage. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "29vq3u",
+  "en": "All right. I took the birdcage to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "194vn4n",
+  "en": "It was me. I wanted to polish the birdcage as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1gar9c8",
+  "en": "Yes, yes. I hid the birdcage. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1qn3m04",
+  "en": "I confess. I only wanted to hold the birdcage for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "87kddh",
+  "en": "You have me. I needed the birdcage for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1q0jm93",
+  "en": "Porter! My ship in a bottle is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "cpsapm",
+  "en": "Fine! I borrowed the ship in a bottle. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1rf6lh5",
+  "en": "All right. I took the ship in a bottle to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "an8qs4",
+  "en": "It was me. I wanted to polish the ship in a bottle as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "hifm9z",
+  "en": "Yes, yes. I hid the ship in a bottle. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "16ykrxr",
+  "en": "I confess. I only wanted to hold the ship in a bottle for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "xgvl26",
+  "en": "You have me. I needed the ship in a bottle for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1b4cym1",
+  "en": "Porter! My stamp album is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "1hizzi4",
+  "en": "Fine! I borrowed the stamp album. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1x1lm6h",
+  "en": "All right. I took the stamp album to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1kgjk6q",
+  "en": "It was me. I wanted to polish the stamp album as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "5n4evp",
+  "en": "Yes, yes. I hid the stamp album. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1u4h4l9",
+  "en": "I confess. I only wanted to hold the stamp album for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1es9f8u",
+  "en": "You have me. I needed the stamp album for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "vkcgwe",
+  "en": "Porter! My lucky fishing rod is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "b9nlc3",
+  "en": "Fine! I borrowed the lucky fishing rod. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1u0bgnc",
+  "en": "All right. I took the lucky fishing rod to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "vtbotj",
+  "en": "It was me. I wanted to polish the lucky fishing rod as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1ekar0c",
+  "en": "Yes, yes. I hid the lucky fishing rod. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "131qgok",
+  "en": "I confess. I only wanted to hold the lucky fishing rod for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1afqm0j",
+  "en": "You have me. I needed the lucky fishing rod for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "6cljgx",
+  "en": "Porter! My brass scales is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "budnno",
+  "en": "Fine! I borrowed the brass scales. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1wtr97r",
+  "en": "All right. I took the brass scales to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1alwmwy",
+  "en": "It was me. I wanted to polish the brass scales as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "m845v1",
+  "en": "Yes, yes. I hid the brass scales. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "fjruzh",
+  "en": "I confess. I only wanted to hold the brass scales for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "ot2sck",
+  "en": "You have me. I needed the brass scales for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "10vp60v",
+  "en": "Porter! My best marionette is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "17fdn2q",
+  "en": "Fine! I borrowed the best marionette. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1xh848n",
+  "en": "All right. I took the best marionette to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "uj6504",
+  "en": "It was me. I wanted to polish the best marionette as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "bf3fy7",
+  "en": "Yes, yes. I hid the best marionette. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "3mm0bj",
+  "en": "I confess. I only wanted to hold the best marionette for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1jn0kwk",
+  "en": "You have me. I needed the best marionette for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "10kg3vd",
+  "en": "Porter! My jar of heather honey is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "tjame4",
+  "en": "Fine! I borrowed the jar of heather honey. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "akfbtf",
+  "en": "All right. I took the jar of heather honey to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "bt0tm",
+  "en": "It was me. I wanted to polish the jar of heather honey as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1jo7e39",
+  "en": "Yes, yes. I hid the jar of heather honey. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "cmke0l",
+  "en": "I confess. I only wanted to hold the jar of heather honey for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "p2wsfc",
+  "en": "You have me. I needed the jar of heather honey for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1yao432",
+  "en": "Porter! My crystal ball is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "8u21oj",
+  "en": "Fine! I borrowed the crystal ball. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1qb1q8e",
+  "en": "All right. I took the crystal ball to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "brraor",
+  "en": "It was me. I wanted to polish the crystal ball as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "l3ahjg",
+  "en": "Yes, yes. I hid the crystal ball. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "17z70s0",
+  "en": "I confess. I only wanted to hold the crystal ball for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1s3nrtl",
+  "en": "You have me. I needed the crystal ball for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "o5kq1t",
+  "en": "Porter! My best rug is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "1m9x88k",
+  "en": "Fine! I borrowed the best rug. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1f1k9i3",
+  "en": "All right. I took the best rug to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1px6x5y",
+  "en": "It was me. I wanted to polish the best rug as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "s4v625",
+  "en": "Yes, yes. I hid the best rug. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "170hcuh",
+  "en": "I confess. I only wanted to hold the best rug for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ }
+]

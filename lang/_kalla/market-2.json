@@ -1,0 +1,680 @@
+[
+ {
+  "id": "12hqihn",
+  "en": "Four cut strings",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "l45q1d",
+  "en": "Four strings dangle from the Queen's hook, snipped with scissors. Every cut slants the same way, down to the left. That is how a right hand cuts.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "150djpq",
+  "en": "Prints in the sawdust",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "16l4nz2",
+  "en": "Bram strews sawdust for the children's muddy feet. From the door to the rail and back: small boots, narrow, in no hurry at all.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1a1ljg0",
+  "en": "A cup on the bench",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1jx32nc",
+  "en": "On the audience bench: one of Bram's little prop teacups, with real tea in it, half drunk and lukewarm. The thief sat down first. For a good look, I think.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "160pnjk",
+  "en": "A sooty handprint",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "z5mzl9",
+  "en": "A big black handprint on the inside of the wagon door, at the height of the latch. Lamp soot, and fresh enough to come off on my cuff.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "19kh491",
+  "en": "Ink on the rail",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1agqk1s",
+  "en": "A blue-black ink blot on the rail, a hand's breadth from the empty hook. Bram's script lies beneath it, with forty-one corrections in the same ink.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "16dkuuq",
+  "en": "The puppet rail",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "nbqs6p",
+  "en": "Eleven puppets left, all carved lime wood, worth a week's wages apiece. The Queen was the cheap one: the only one with a wax head. The thief passed over eleven better.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "11hefgs",
+  "en": "The footlight",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "mrmbz1",
+  "en": "Chalked on the boards beside it: \"NO CLOSER.\" On Tuesday it stood too near the Queen and her nose ran down to her chin, mid-speech. Forty children screamed.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "12wchm5",
+  "en": "A tin soldier",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "92dc3m",
+  "en": "A tin soldier under the bench, standing guard over a crumb. One leg is shorter than the other. Dropped by a small general, I should think, in the retreat on Tuesday.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ay6rp3",
+  "en": "The prop trunk",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "6kd1ro",
+  "en": "Crowns, a dragon's tail, and the tiny scales from \"The Honest Grocer\". I tried them with two peas. They balance to a hair. The only scales in the market that do.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "k1a2ql",
+  "en": "The red curtain",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1b5xr20",
+  "en": "Behind it, pinned up for tomorrow: \"The Queen with a Cold. A new play. The part of the Queen will be sneezed by B. Kettle.\" He had already made plans.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": what the porter sees when tapping it"
+ },
+ {
+  "id": "7wg311",
+  "en": "The strings were cut with scissors by a right hand.",
+  "max": 110,
+  "ctx": "case m3 \"The Queen Has Left\": notebook line for the clue"
+ },
+ {
+  "id": "deag8w",
+  "en": "Small prints",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": clue name (short label on a card)"
+ },
+ {
+  "id": "txsba8",
+  "en": "Tea in a prop cup",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": clue name (short label on a card)"
+ },
+ {
+  "id": "1v5kqkz",
+  "en": "The thief sat on the bench and drank tea first.",
+  "max": 110,
+  "ctx": "case m3 \"The Queen Has Left\": notebook line for the clue"
+ },
+ {
+  "id": "1il1pnx",
+  "en": "Gus's sooty hand is printed on the inside of the wagon door.",
+  "max": 110,
+  "ctx": "case m3 \"The Queen Has Left\": notebook line for the clue"
+ },
+ {
+  "id": "1tj8tlj",
+  "en": "Ink beside the hook",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": clue name (short label on a card)"
+ },
+ {
+  "id": "1qsieiq",
+  "en": "Sable's ink is on the rail, a hand's breadth from the Queen's hook.",
+  "max": 110,
+  "ctx": "case m3 \"The Queen Has Left\": notebook line for the clue"
+ },
+ {
+  "id": "dodtoy",
+  "en": "The wax head",
+  "max": 24,
+  "ctx": "case m3 \"The Queen Has Left\": clue name (short label on a card)"
+ },
+ {
+  "id": "rxhf8d",
+  "en": "The thief left eleven costly puppets and took the one with a wax head and a melted nose.",
+  "max": 110,
+  "ctx": "case m3 \"The Queen Has Left\": notebook line for the clue"
+ },
+ {
+  "id": "f6aug4",
+  "en": "I returned Mr Kettle's script. He spells \"sceptre\" three ways, one of them with a K. I laid it under the rail at half past seven and left. I did not look up.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": first statement of suspect Sable Finch (librarian)"
+ },
+ {
+  "id": "1en8516",
+  "en": "I have no note on that. I have notes on everything else.",
+  "max": 120,
+  "ctx": "case m3 \"The Queen Has Left\": Sable Finch (librarian) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "3exko",
+  "en": "My ink, yes. My pen leaks when I am provoked, and page nine provoked me. The blot is where I leant to breathe.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "r9l6ad",
+  "en": "A right-handed cut. I am left-handed, porter. And I would have untied her. One does not cut string. One saves it.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "vda179",
+  "en": "I take tea, certainly. From a cup of the proper size, at a table, sitting down. Not from dolls' china.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "1eol33b",
+  "en": "I brought his footlight candles at eight, a dozen, and set them in the box. Lovely puppets. I hardly glanced at the Queen. Poor thing. I mean: fine thing. Fine.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": first statement of suspect Tilda Wick (chandler)"
+ },
+ {
+  "id": "bdwr9d",
+  "en": "That's not wax, dear, so I can't help you.",
+  "max": 120,
+  "ctx": "case m3 \"The Queen Has Left\": Tilda Wick (chandler) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1q4hytd",
+  "en": "Wax, is she? Well. Yes. I suppose she would be. A nose like that doesn't mend itself, you know. Not that I've thought about it. All week.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "6fxjiq",
+  "en": "I do like a cup, and I may have sat a minute. My feet, dear. Twelve stalls of candles before supper. Sitting down is not stealing.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "1wq9qc0",
+  "en": "Right-handed, yes. And wick scissors in my apron, like every chandler since candles began. They cut wick. Only wick.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "12sfm04",
+  "en": "Evening! I lit Bram's door lantern at half seven, same as always. Stuck my head in to say goodnight to the dragon. I always do. He never answers. Ha!",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": first statement of suspect Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "fcrgg3",
+  "en": "Ha! Not a notion. Is it a riddle? I'm bad at riddles.",
+  "max": 120,
+  "ctx": "case m3 \"The Queen Has Left\": Gus Tallow (lamplighter) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "ycxfra",
+  "en": "That's my paw! I held the door while I trimmed the wick. I sign everything I touch. Saves on calling cards.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "77lp2l",
+  "en": "Small boots? Me? Bram won't let me past the sawdust. Says I leave craters.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "1h1o43m",
+  "en": "Tea? Out of that thimble? I'd swallow the cup. Peppermint's my poison. Here, have one.",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "mnavdd",
+  "en": "The Queen's New Nose",
+  "max": 170,
+  "ctx": "case m3 \"The Queen Has Left\": other text.trophyName"
+ },
+ {
+  "id": "9dm7vg",
+  "en": "The Carpet Is Not at Home",
+  "max": 30,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": case title"
+ },
+ {
+  "id": "1qpjz62",
+  "en": "Porter! The Weighing Carpet has been stolen! On Saturday I walk it to the great scales, as every mayor has since 1604. One does not walk to the scales on bare cobbles.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "192ebze",
+  "en": "The Weighing, Your Worship?",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "106gf2h",
+  "en": "I am weighed on the square against the market's brass weights, and the children are given my weight in gingerbread. It takes every weight in the market. I am no trifle.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "1g1rv7r",
+  "en": "At seven I practised my walk, chin up. At eight: bare boards. Mrs Quill came with the accounts, Mr Plume to see his portrait, and Mr Kettle painted the platform.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": intro dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "1lx6k6c",
+  "en": "Then a carpet has walked out between seven and eight. I shall ask it why.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1yrsszf",
+  "en": "Oh, stop fussing. I've got it. On Monday Blot followed me in and sharpened his claws on that fringe till it looked like a haystack. Eleven tassels, all in ribbons.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "86zbuy",
+  "en": "So tonight I took it home to mend before you saw it, Ottoline. I've done nine. You'd have had it back on Friday and never found a stitch.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1hefy70",
+  "en": "That animal has attacked the dignity of this office!",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "1c3c2wl",
+  "en": "He's a cat. He attacked a rug. Sit down and have a bun, you look half starved.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1plzicq",
+  "en": "Rolling the carpet out again, I found a slip of paper caught in the weave. A list of every stall in the market. Thistle, ticked. Moss, ticked. Saltgrim, ticked.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "f6n61h",
+  "en": "Twelve names, nine ticks. Not the Mayor's hand, nor Hattie's. Somebody is working through the market stall by stall. And Saturday needs every weight in it.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1ca3jsd",
+  "en": "Sawdust from the new platform has drifted across the floor. In it: small boots, close together, and beside them a long smooth track. A rolled carpet, dragged by one end.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "19puqxf",
+  "en": "Stool by the side door",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "109bxa4",
+  "en": "The side door has a bolt at the top. The Mayor's footstool has been carried over and set beneath it, with sawdust on the seat. Somebody could not reach the bolt.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "5g71s1",
+  "en": "Paint on the door",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1c91zfv",
+  "en": "A smear of red paint on the frame of the great door, shoulder-high to a short man. Still wet. It is exactly the red of the new Weighing platform.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "b2tie9",
+  "en": "The Mayor's portrait",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "tf59sn",
+  "en": "On the gilt frame, a shiny thumbprint that smells of lavender. Hair pomade. Somebody stood very close to this painting tonight, right where the carpet began.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "14nb5h6",
+  "en": "Tufts of red wool",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1ozxrj1",
+  "en": "Where the fringe lay: tufts of red wool, hooked out in fours by something small and sharp. And three black hairs, far too short to belong to anybody on two legs.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "mmihuf",
+  "en": "A playbill",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "86v4w8",
+  "en": "\"Tonight at the puppet wagon, seven till eight: The Queen with a Cold. All voices by B. Kettle.\" Pencilled across it by a child: \"He did the dragon AND the sneezing.\"",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1wpww7n",
+  "en": "The Mayor's desk",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "13qcrcp",
+  "en": "A card propped on the inkstand: \"No buns since Easter. Lost so far: half a stone. Sash now goes round twice.\" Under the blotter, one bun, with a single bite out of it.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "xzkitd",
+  "en": "A spinning top",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1l1uz9r",
+  "en": "A wooden top behind the curtain, painted red and gold by somebody who paints faces for a living. I gave it a spin. It ran for a full minute and bowed when it fell.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "v094hk",
+  "en": "The velvet curtain",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "r2b5n9",
+  "en": "I looked behind it at once. In this building, things have been found behind that curtain before. Tonight: dust, and a faint outline where a portrait once hid.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1g4a640",
+  "en": "Window to the square",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1wqm7xi",
+  "en": "Out on the square stands the new platform, wet and red, and on it the great scales: two pans the size of cartwheels. One is for a mayor. One is for brass.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": what the porter sees when tapping it"
+ },
+ {
+  "id": "5v7a97",
+  "en": "Whoever dragged the carpet wears small boots.",
+  "max": 110,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": notebook line for the clue"
+ },
+ {
+  "id": "1jtlr7u",
+  "en": "The thief needed a stool to reach the top bolt. Someone short.",
+  "max": 110,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": notebook line for the clue"
+ },
+ {
+  "id": "19e5ixk",
+  "en": "Wet red paint",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": clue name (short label on a card)"
+ },
+ {
+  "id": "1d49kl2",
+  "en": "Bram's red paint is on the frame of the great door.",
+  "max": 110,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": notebook line for the clue"
+ },
+ {
+  "id": "dfvsrh",
+  "en": "Lavender thumbprint",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": clue name (short label on a card)"
+ },
+ {
+  "id": "axf4j8",
+  "en": "Corvin's pomade is on the portrait frame, right where the carpet began.",
+  "max": 110,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": notebook line for the clue"
+ },
+ {
+  "id": "vp7fgy",
+  "en": "Clawed fringe",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": clue name (short label on a card)"
+ },
+ {
+  "id": "5jdylo",
+  "en": "A cat tore the fringe to shreds before the carpet went. Who brings a black cat to the town hall?",
+  "max": 110,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": notebook line for the clue"
+ },
+ {
+  "id": "1bh4003",
+  "en": "Show, seven till eight",
+  "max": 24,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": clue name (short label on a card)"
+ },
+ {
+  "id": "o46cjk",
+  "en": "Bram did every voice in his puppet show from seven till eight. The carpet went in that hour.",
+  "max": 110,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": notebook line for the clue"
+ },
+ {
+  "id": "1swg58d",
+  "en": "From seven till eight Bram was doing every voice in his show, in front of forty children.",
+  "max": 120,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": why this clue rules out Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "1h2zbfc",
+  "en": "I brought the feast accounts on Monday and again tonight. In, down on the desk, out. I've an inn to run. I haven't time to admire the floor.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": first statement of suspect Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "287uhd",
+  "en": "Is that what I pay you for, porter? Go on.",
+  "max": 120,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Hattie Quill (innkeeper) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1aazopu",
+  "en": "A cat? What cat? There are a dozen cats in Quillmoor. Mine was asleep on your desk, I expect. ...On Monday? I couldn't say where he was on Monday.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "g9jze5",
+  "en": "I use a stool for most things. You know that. You are usually the stool.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "lkqf4r",
+  "en": "Small boots, yes. Mine, the Mayor's, Mr Plume's. Hers are smaller. His are shinier. Mine do the most work.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "zrg6jx",
+  "en": "I painted the platform till half six, red as a robin, and trotted off to my show. Doors at seven! I can't steal carpets, friend. I've a dragon to do.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": first statement of suspect Bram Kettle (puppeteer)"
+ },
+ {
+  "id": "1ypr7eh",
+  "en": "Not a clue, friend. Ask the dragon. He knows everything.",
+  "max": 120,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Bram Kettle (puppeteer) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1yoxkpo",
+  "en": "Seven till eight, every voice! The Queen, the dragon, the cold. Forty children. They'd have noticed if the Queen had popped out for a carpet.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Bram Kettle (puppeteer) reacts to a clue"
+ },
+ {
+  "id": "1y2ns8k",
+  "en": "That's mine. I carried the pot out through that door at half six and it kissed the frame. Everything I own is a bit red. Even the dog. I haven't got a dog.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Bram Kettle (puppeteer) reacts to a clue"
+ },
+ {
+  "id": "112wfc0",
+  "en": "Small? Friend, look at these. I'm short everywhere but the feet. My mother said I'd grow into them.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Bram Kettle (puppeteer) reacts to a clue"
+ },
+ {
+  "id": "13c8vv7",
+  "en": "I came to visit my portrait of Her Worship. It is my finest work. I stood before it for a time. One does not notice floors when one is looking at genius.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": first statement of suspect Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "18vina6",
+  "en": "How should I know? I was looking at art.",
+  "max": 120,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Corvin Plume (gentleman of leisure) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "6wrbfp",
+  "en": "I straightened the frame. With one thumb. It hung a hair to the left, and nobody in this building has eyes. That is not theft. That is curating.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "zgtn9n",
+  "en": "A stool? For a bolt? I can touch that bolt with my hat on. I am the one they fetch in this town when a thing is high up. It is degrading.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "1xh14zb",
+  "en": "Small and elegant, I trust? Then they may be mine. I walked to the portrait and back. I did not drag anything. I do not drag.",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "1okafyz",
+  "en": "The Mended Tassel",
+  "max": 170,
+  "ctx": "case m4 \"The Carpet Is Not at Home\": other text.trophyName"
+ },
+ {
+  "id": "1da3n0k",
+  "en": "The Brown One",
+  "max": 30,
+  "ctx": "case m5 \"The Brown One\": case title"
+ },
+ {
+  "id": "1x6r0bh",
+  "en": "My spice box has gone, porter. Twelve little drawers, cinnamon to saffron. Thirty years it's sat on the top shelf of my stall. You could smell it from the harbor.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": intro dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "14wabqm",
+  "en": "When did it go?",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1gw86p9",
+  "en": "I took Hattie her herbs at eight. Back at nine: a clean square in the dust. The whole box, mind. Nobody needs twelve spices at once. Not even the Mayor.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": intro dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "ljttmw",
+  "en": "Who was about?",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "ghxt5g",
+  "en": "Mirabel Fig, buying cloves for her pipe. Oskar, who mended my awning pole. And Captain Brine, with daft questions. \"Which is the brown one, Fenna?\" Most of them, I said.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": intro dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "1eyk76p",
+  "en": "Aye. It's in the wheelhouse. I've asked Nell Thistle to supper. Aboard, Sunday. Forty years I've lived on ship's biscuit, porter. I can't cook.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": confess dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "hghjky",
+  "en": "The book says \"season to taste\". Whose taste? So I took the lot home to smell my way through, a penny a drawer. I've sneezed since eight.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": confess dialogue, spoken by Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "xju79m",
+  "en": "You great lump. It's cinnamon you want, and not much of it. I'll write it on your hand. And keep the pepper away from her. She's loud enough.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": confess dialogue, spoken by Fenna Moss (herbalist)"
+ },
+ {
+  "id": "lvaft4",
+  "en": "Fenna weighed out his cinnamon. Her quarter-pound weight had stood by the brazier all evening. It had slumped, like a tired candle.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": confess dialogue, spoken by You (night porter)"
+ }
+]

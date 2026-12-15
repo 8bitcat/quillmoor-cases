@@ -1,0 +1,680 @@
+[
+ {
+  "id": "195bd5e",
+  "en": "Where the brass had run, it was white underneath. Wax. Painted wax, with a bit of lead in the foot. Somebody has made the market a set of candles and forgotten the wicks.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1gnyu0p",
+  "en": "Prints in the spice",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "153vsyt",
+  "en": "A drawer must have slid open on the way out: there is a drift of paprika on the cobbles, and somebody has walked straight through it. Big boots, heavy on the heel.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "hsfmwu",
+  "en": "The box stood on the top shelf, above the awning rail. Fenna hooks it down with a stick. The stick hangs on its nail, and no crate has moved. Someone just reached.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "j7m0z3",
+  "en": "A trail of dust",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "pawq5l",
+  "en": "A thin line of golden-red spice dust runs from Fenna's counter, along the lane and away towards the fortune teller's tent. It is as good as an arrow.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "s53wgc",
+  "en": "Glue on the pole",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1q8g975",
+  "en": "The awning pole is splinted and bound, and brown glue has run down it in a long tear. Bone glue, by the smell. It is a hand's breadth from where the box stood.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "mju8la",
+  "en": "Twelve pennies",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "ekk9o5",
+  "en": "On the clean square where the box stood: twelve pennies in a row. Fenna's sign says \"A pinch, a penny\". A pinch of each. The thief did not know which spice to steal.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "e2ufhs",
+  "en": "The ferry board",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "qez0au",
+  "en": "Nailed up by the lane, in the harbor master's chalk: \"FERRY. No crossings today. Laid up on the slip for tarring since noon. Back tomorrow, if dry.\"",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "h33314",
+  "en": "A pair of dice",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1x9mtfu",
+  "en": "Two bone dice between the cobbles. I rolled them six times and got twelve six times. Either I am lucky, or a certain fortune teller leaves less to fate than she says.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1yzk321",
+  "en": "Pickled walnuts",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1983nop",
+  "en": "A barrel of pickled walnuts, and on the lid a book from the library: \"Suppers for Two, for the Plain Cook.\" A page is marked with a length of tarred twine.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "sliw1c",
+  "en": "Fenna's weights",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1khixjg",
+  "en": "Fenna's weights, lined up on a crate beside her little brazier, where she keeps her hands warm. The quarter-pound stands nearest the coals. It looks tired.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "2s0xw2",
+  "en": "A paper lantern",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1grxdz3",
+  "en": "The lantern over Fenna's stall. She has painted herbs on it, each with its name. Under the parsley she has written: \"NOT hemlock. Check twice.\"",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": what the porter sees when tapping it"
+ },
+ {
+  "id": "6c8782",
+  "en": "Big prints in paprika",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": clue name (short label on a card)"
+ },
+ {
+  "id": "1m1ogz3",
+  "en": "The thief reached the top shelf without Fenna's hooked stick. Someone tall.",
+  "max": 110,
+  "ctx": "case m5 \"The Brown One\": notebook line for the clue"
+ },
+ {
+  "id": "1tmfesk",
+  "en": "Trail to the tent",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": clue name (short label on a card)"
+ },
+ {
+  "id": "16nwhve",
+  "en": "A trail of spice dust leads from the stall towards Mirabel's tent.",
+  "max": 110,
+  "ctx": "case m5 \"The Brown One\": notebook line for the clue"
+ },
+ {
+  "id": "xcvv6q",
+  "en": "Glue by the shelf",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": clue name (short label on a card)"
+ },
+ {
+  "id": "x6qk2s",
+  "en": "Oskar's bone glue has run down the pole, a hand's breadth from where the box stood.",
+  "max": 110,
+  "ctx": "case m5 \"The Brown One\": notebook line for the clue"
+ },
+ {
+  "id": "n4u1dm",
+  "en": "A penny a drawer",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": clue name (short label on a card)"
+ },
+ {
+  "id": "97j9wi",
+  "en": "The thief paid for a pinch of all twelve. Someone who cannot tell one spice from another.",
+  "max": 110,
+  "ctx": "case m5 \"The Brown One\": notebook line for the clue"
+ },
+ {
+  "id": "k0tg5e",
+  "en": "No crossings today",
+  "max": 24,
+  "ctx": "case m5 \"The Brown One\": clue name (short label on a card)"
+ },
+ {
+  "id": "xytp4j",
+  "en": "The ferry has lain on the slip since noon. Yet Marlow says he sailed at eight.",
+  "max": 110,
+  "ctx": "case m5 \"The Brown One\": notebook line for the clue"
+ },
+ {
+  "id": "1512jzt",
+  "en": "I bought cloves at half past seven and went back to my tent. The box was there. I felt it would not be there long. I feel that about most things. It keeps me cheerful.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": first statement of suspect Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "16aq5tb",
+  "en": "The cards are silent. They want a penny too.",
+  "max": 120,
+  "ctx": "case m5 \"The Brown One\": Mirabel Fig (fortune teller) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "pim9pv",
+  "en": "It leads to my tent because I walk to my tent, porter. Every evening. I shed spice as a rose sheds petals. Follow it the other way and you will find my breakfast.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "nn0r7u",
+  "en": "Big boots? These slippers have carried me over nine borders. They are small, and they have never once been heard.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "1uhmfyj",
+  "en": "A pinch of all twelve? I can name every one of them blindfold, in the dark, with a cold. I would have taken the cloves and kept my eleven pennies.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Mirabel Fig (fortune teller) reacts to a clue"
+ },
+ {
+  "id": "25msxq",
+  "en": "I looked in at Fenna's, aye. Asked a civil question. Then I'd the eight o'clock crossing to make. Can't steal spices from the middle of the water, can I? Good evening.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": first statement of suspect Marlow Brine (ferry captain)"
+ },
+ {
+  "id": "1evnqmg",
+  "en": "Couldn't tell you. I steer. I don't think.",
+  "max": 120,
+  "ctx": "case m5 \"The Brown One\": Marlow Brine (ferry captain) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "189qrwn",
+  "en": "Ah. That board. Well. She's on the slip, aye. I'd forgotten. A man can forget where he's left his own ferry. It's a big harbor.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "dv4euy",
+  "en": "Twelve pennies is honest money! Whoever left that is no thief. A decent sort. Confused, maybe. They all look the same, spices. Brown.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "1b692qz",
+  "en": "I can reach it, aye. I can reach most things, and the rest I shout at till they come down.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Marlow Brine (ferry captain) reacts to a clue"
+ },
+ {
+  "id": "sxii46",
+  "en": "I splinted her pole at six and glued it. A good job. Then home for my supper: bread and cheese, no nonsense. I don't hold with spice. It hides what the food is thinking.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": first statement of suspect Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "1ykj4cy",
+  "en": "No, no. Ask someone who's less busy.",
+  "max": 120,
+  "ctx": "case m5 \"The Brown One\": Oskar Ferrule (umbrella maker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "28xuat",
+  "en": "That's my glue, and a fine run of it. I mended the pole at six, when the box sat up there as plain as the moon. Glue takes its time. It's still deciding.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Oskar Ferrule (umbrella maker) reacts to a clue"
+ },
+ {
+  "id": "1t25joe",
+  "en": "The top shelf? Young man, I am the height of a good umbrella. I mended that pole standing on a crate, and I put the crate back.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Oskar Ferrule (umbrella maker) reacts to a clue"
+ },
+ {
+  "id": "1ko16ci",
+  "en": "I'd not know nutmeg from a button, that's true. But twelve pennies for dust? I'd want a receipt.",
+  "max": 170,
+  "ctx": "case m5 \"The Brown One\": Oskar Ferrule (umbrella maker) reacts to a clue"
+ },
+ {
+  "id": "1aewm3z",
+  "en": "Nobody Saw It Coming",
+  "max": 30,
+  "ctx": "case m6 \"Nobody Saw It Coming\": case title"
+ },
+ {
+  "id": "q12uvv",
+  "en": "Porter. My crystal ball has been taken from its stand. Before you speak: no. I did not foresee it. You will not write that down.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": intro dialogue, spoken by Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "1b88jhn",
+  "en": "I have written nothing. When did it go?",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "wp655u",
+  "en": "I close the tent from eight till nine, to smoke and to rest the spirits. The ball sat on the table at eight. At nine: three screws, and an empty stand.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": intro dialogue, spoken by Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "1hdhwgk",
+  "en": "Who knew the tent would be empty?",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1wruu3l",
+  "en": "My regulars. Three were about tonight: the postman, with my letters. Tilda Wick, with my candles. And the clockmaker, who has walked past my tent all week. Frowning.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": intro dialogue, spoken by Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "4gvxu0",
+  "en": "Very well. It said Tuesday, at noon, a tall stranger. Nobody came. An instrument that is wrong must be opened and regulated. That is not theft. That is maintenance.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": confess dialogue, spoken by Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "8701mp",
+  "en": "I have had it on my bench for an hour, under the strong glass. There is nothing inside it. Not one wheel. It cannot possibly work.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": confess dialogue, spoken by Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "j17zzi",
+  "en": "It never has, dear. It is a glass ball. I do the work, and I do it badly. Two in four hundred. People do not pay me to be right. They pay me to be interested.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": confess dialogue, spoken by Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "3dnw3p",
+  "en": "...I could fit it with a movement. Eight-day, with a strike. It would at least know the time.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": confess dialogue, spoken by Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "1jde3j5",
+  "en": "Ada screwed the ball back on its stand. Mirabel glanced in, from habit, and frowned. \"I see a queen growing lighter,\" she said. \"And a great many small, hungry faces.\"",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "e4zg7u",
+  "en": "\"And red. A good deal of red, and strings.\" Then she held out her hand for a penny. I paid. It is the first fortune in Quillmoor I have ever wanted to come true.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1175l0c",
+  "en": "The tent ties",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "f6aniw",
+  "en": "Mirabel ties her tent shut with three cords. All three have been undone and done up again, neatly, but mirrored: right over left. A left hand tied these.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1qnzzjn",
+  "en": "Prints in the ash",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1b9zr9u",
+  "en": "The incense burner has been nudged, and a fan of grey ash lies across the carpet. Through it, to the table and back: small boots, in short, exact steps.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ctwpd4",
+  "en": "Three screws",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1so11hs",
+  "en": "The ball was held to its stand by a brass collar. The collar has been unscrewed, and the three screws laid on the cloth in a row, heads up, in order of size.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "yd81c6",
+  "en": "Tallow on the cloth",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "eeqc6",
+  "en": "Three drops of candle tallow on the tablecloth, right beside the empty stand, still warm enough to take my thumbprint.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "161ci82",
+  "en": "The evening post",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "3ihfx5",
+  "en": "Two letters on the table, stamped a quarter past eight, with an inky thumbprint on the top one. They lie inside the tent. The tent was tied shut at eight.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "17a45m",
+  "en": "The fortune book",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1wnwhbz",
+  "en": "This week. \"I. Marsh: a letter will come. (It did.) T. Wick: you will burn a thumb. (She did.) A. Brasswick: a tall stranger, Tuesday noon. (No. Wants her penny.)\"",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "8ujmci",
+  "en": "A snow globe",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "f02qxq",
+  "en": "A little snow globe under the table, with a lighthouse inside. Shake it and it snows on the keeper. A crystal ball for somebody who only wants to know the weather.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "lq2win",
+  "en": "The incense burner",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "16e6d0n",
+  "en": "It smells of cloves, cedar and pipe. The smoke rises in a slow blue ribbon and then leans, very slightly, towards whoever is lying. So Mirabel says. It is leaning at her.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "qxix6a",
+  "en": "The bead curtain",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "l6rkkp",
+  "en": "Behind the beads: a camp bed, a kettle, and a slate. \"Fortunes told this year: 412. Came true: 2. (Both about post.)\"",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "14z7d2s",
+  "en": "The tent flap",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "13z7uk0",
+  "en": "Through the flap I can see the whole lane of lanterns, and the town clock beyond. It is exactly right, as always. It is the only thing in Quillmoor that never guesses.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": what the porter sees when tapping it"
+ },
+ {
+  "id": "snthbi",
+  "en": "Left-handed ties",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": clue name (short label on a card)"
+ },
+ {
+  "id": "cdcdka",
+  "en": "The tent was tied shut again by a left hand.",
+  "max": 110,
+  "ctx": "case m6 \"Nobody Saw It Coming\": notebook line for the clue"
+ },
+ {
+  "id": "mc3zxw",
+  "en": "Small exact steps",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": clue name (short label on a card)"
+ },
+ {
+  "id": "br1hws",
+  "en": "Screws in a row",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": clue name (short label on a card)"
+ },
+ {
+  "id": "ckp8pm",
+  "en": "The thief laid the three screws out in order of size. A very orderly person.",
+  "max": 110,
+  "ctx": "case m6 \"Nobody Saw It Coming\": notebook line for the clue"
+ },
+ {
+  "id": "1fij3p1",
+  "en": "Warm tallow",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": clue name (short label on a card)"
+ },
+ {
+  "id": "1ygqyne",
+  "en": "Tilda's tallow is on the tablecloth, right beside the empty stand.",
+  "max": 110,
+  "ctx": "case m6 \"Nobody Saw It Coming\": notebook line for the clue"
+ },
+ {
+  "id": "1sb9snn",
+  "en": "Post inside the tent",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": clue name (short label on a card)"
+ },
+ {
+  "id": "wh7r3n",
+  "en": "Ivo's letters lie inside the tent, stamped 8.15. The tent was tied shut at eight.",
+  "max": 110,
+  "ctx": "case m6 \"Nobody Saw It Coming\": notebook line for the clue"
+ },
+ {
+  "id": "embm97",
+  "en": "The fortune that failed",
+  "max": 24,
+  "ctx": "case m6 \"Nobody Saw It Coming\": clue name (short label on a card)"
+ },
+ {
+  "id": "105my5f",
+  "en": "Of this week's fortunes only one failed: the tall stranger promised to Ada.",
+  "max": 110,
+  "ctx": "case m6 \"Nobody Saw It Coming\": notebook line for the clue"
+ },
+ {
+  "id": "1ukpnpv",
+  "en": "I delivered Madame Fig's post at a quarter past eight. The tent was tied. Post may not be left in the weather. Section four. I will say no more about how it got in.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": first statement of suspect Ivo Marsh (postman)"
+ },
+ {
+  "id": "3b1bhz",
+  "en": "I slid them under the canvas. On my stomach. The regulations do not forbid it. I have checked. The thumbprint is regrettable.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "17cuyis",
+  "en": "Small boots. No. Observe. The Post Office issues one size, and it is this one.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "wr433q",
+  "en": "In order of size? Correct. That is how screws should lie. I approve of this thief. I did not say that.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Ivo Marsh (postman) reacts to a clue"
+ },
+ {
+  "id": "ozzlmw",
+  "en": "I bring her candles on a Wednesday, six tall purple ones. I set them on the table at ten to eight and lit one. She was grumbling at the ball then, so it was there.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": first statement of suspect Tilda Wick (chandler)"
+ },
+ {
+  "id": "1ng1hqy",
+  "en": "Can't help you there, dear. Have a candle.",
+  "max": 120,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Tilda Wick (chandler) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "19355cq",
+  "en": "Mine. I lit her candle and it wept on the cloth. Purple ones always weep. It's the dye. I've tried reasoning with them.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "1ap8nk",
+  "en": "A left-handed knot? I'm as right-handed as a corkscrew, dear. Ask me to tie my apron with the left and I'll be here till Sunday.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "kywqt6",
+  "en": "Laid in a row? I'd have lost one in my apron and found it in a candle a week later. Somebody got a screw in a candle once. They were very nice about it.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Tilda Wick (chandler) reacts to a clue"
+ },
+ {
+  "id": "1yr4gqy",
+  "en": "I have walked past this tent each evening at ten past eight, on my way to check the town clock. I have no complaint about my fortune. None. It was perfectly adequate.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": first statement of suspect Ada Brasswick (clockmaker)"
+ },
+ {
+  "id": "4xmwnj",
+  "en": "Vague. Come back when it has been measured.",
+  "max": 120,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Ada Brasswick (clockmaker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "n4ds3e",
+  "en": "So it is written down. Good. Tuesday, noon, a tall stranger. I shut the shop. I laid tea for two. At one minute past, I knew. Nobody is that late by accident.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1p4ot1z",
+  "en": "Largest to smallest, heads up. Naturally. How else would one put them back? I mean: how else would the thief.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "1lz8dxa",
+  "en": "I am left-handed, yes. So is the postman. So is Miss Fig herself, I observe. It is not a rare condition.",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": Ada Brasswick (clockmaker) reacts to a clue"
+ },
+ {
+  "id": "xtxnrf",
+  "en": "The Tall Stranger",
+  "max": 170,
+  "ctx": "case m6 \"Nobody Saw It Coming\": other text.trophyName"
+ },
+ {
+  "id": "q332xk",
+  "en": "A Fortune Comes True",
+  "max": 30,
+  "ctx": "case m7 \"A Fortune Comes True\": case title"
+ },
+ {
+  "id": "jmm99z",
+  "en": "My cashbox, young man. Tin, with a lock. The week's takings: fourteen shillings. It lives on top of my umbrella rack, where I can see it and nobody can reach it.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": intro dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "janicm",
+  "en": "Somebody reached it.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1bksdak",
+  "en": "So it seems. At nine I ran an umbrella over to the Inkhorn. Back at half past: no box. I climb a step to fetch it down myself. The step was folded, where I left it.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": intro dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "v108xd",
+  "en": "Who has been at your stall tonight?",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "swiitl",
+  "en": "Miss Thistle, eating apples at me. Fenna Moss, with a herb for my cough. And that fortune woman, about a bent rib. We've had words today. Never mind why.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": intro dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "4fjoqp",
+  "en": "Thirty years, porter. Four hundred fortunes a year, and two have come true. Both about post. This morning I told him he would lose his takings, and he laughed at me.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": confess dialogue, spoken by Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "13jovgc",
+  "en": "So at a quarter past nine I helped the future along. It is all there, under my camp bed. I added tuppence, for the fright.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": confess dialogue, spoken by Mirabel Fig (fortune teller)"
+ },
+ {
+  "id": "rt7d5q",
+  "en": "You took my cashbox so as to be RIGHT?",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": confess dialogue, spoken by Oskar Ferrule (umbrella maker)"
+ },
+ {
+  "id": "3fg3kf",
+  "en": "Once. I wanted to be right once. You may have your penny back now.",
+  "max": 170,
+  "ctx": "case m7 \"A Fortune Comes True\": confess dialogue, spoken by Mirabel Fig (fortune teller)"
+ }
+]

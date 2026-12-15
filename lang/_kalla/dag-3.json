@@ -1,0 +1,812 @@
+[
+ {
+  "id": "1944ra8",
+  "en": "You have me. I needed the best rug for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "fhwek2",
+  "en": "Porter! My spice box is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "1n0utpj",
+  "en": "Fine! I borrowed the spice box. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1wfptow",
+  "en": "All right. I took the spice box to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "173oju3",
+  "en": "It was me. I wanted to polish the spice box as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "99r8jc",
+  "en": "Yes, yes. I hid the spice box. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "tz1r5s",
+  "en": "I confess. I only wanted to hold the spice box for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1gaxhlv",
+  "en": "You have me. I needed the spice box for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "8msc9v",
+  "en": "Porter! My cash box is gone. It was right here {0} an hour ago.",
+  "max": 170,
+  "ctx": "daily case: client opens the daily case; {0} is a place phrase such as \"in the bakery\" / \"on the square\""
+ },
+ {
+  "id": "1l9p6ja",
+  "en": "Fine! I borrowed the cash box. Only to show my aunt. She never believes a word I say.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "v10b9",
+  "en": "All right. I took the cash box to win a bet. I was going to bring it back by breakfast.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "186w15s",
+  "en": "It was me. I wanted to polish the cash box as a surprise, and then I could not find the polish.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1o1najv",
+  "en": "Yes, yes. I hid the cash box. It was meant to be a birthday joke. The birthday is not until Thursday.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1hflfr7",
+  "en": "I confess. I only wanted to hold the cash box for one evening. Is that so strange?",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1v8ajru",
+  "en": "You have me. I needed the cash box for my photograph in the paper. I look so much better with it.",
+  "max": 170,
+  "ctx": "daily case: the culprit confesses, light-hearted"
+ },
+ {
+  "id": "1ov8p1l",
+  "en": "Only three people came by this evening: {0}, {1} and {2}.",
+  "max": 170,
+  "ctx": "daily case: client; {0} {1} {2} are first names"
+ },
+ {
+  "id": "q3alag",
+  "en": "Honestly, {0}! You could simply have asked.",
+  "max": 170,
+  "ctx": "daily case: client to the culprit; {0} is a first name"
+ },
+ {
+  "id": "tpi2sw",
+  "en": "Case closed. {0} has it back, and Quillmoor can sleep. Until tomorrow.",
+  "max": 170,
+  "ctx": "daily case: the porter (player) closes the case; {0} is the client's first name"
+ },
+ {
+  "id": "13otfx4",
+  "en": "{0}'s boots are big. These prints don't match.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "10rf7cz",
+  "en": "{0}'s boots are small. These prints don't match.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "tis2nw",
+  "en": "{0} is left-handed. This was done with the other hand.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "toulsr",
+  "en": "{0} is right-handed. This was done with the other hand.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1rma60v",
+  "en": "{0} is tall. That doesn't fit what happened here.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1627mzw",
+  "en": "{0} is short. That doesn't fit what happened here.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "59injx",
+  "en": "{0}'s hair is auburn. This hair is another colour.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "dz8npd",
+  "en": "{0}'s hair is grey. This hair is another colour.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1cactn3",
+  "en": "{0}'s hair is black. This hair is another colour.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1wczku",
+  "en": "{0}'s hair is blonde. This hair is another colour.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1pdtd5d",
+  "en": "{0}'s hair is white. This hair is another colour.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1q5664v",
+  "en": "{0}'s hair is red. This hair is another colour.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1te7p6s",
+  "en": "{0}'s hair is brown. This hair is another colour.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "u0tlmt",
+  "en": "{0} drinks tea. This points to someone else.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "kw1zx",
+  "en": "{0} smokes a pipe. This points to someone else.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1wckl1k",
+  "en": "{0} is always sucking peppermints. This points to someone else.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "b1hgpm",
+  "en": "{0} carries traces of clock oil, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "7fe1z",
+  "en": "{0} carries traces of fish scales, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1ed3x5w",
+  "en": "{0} carries traces of hair pomade, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "13yqxds",
+  "en": "{0} carries traces of flour, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1mhqm4s",
+  "en": "{0} carries traces of lamp oil, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "13jh9tg",
+  "en": "{0} carries traces of garden soil, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "d4rxq1",
+  "en": "{0} carries traces of soot, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "12la1oc",
+  "en": "{0} carries traces of ink, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1n6b17j",
+  "en": "{0} carries traces of rose perfume, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "kxo8zh",
+  "en": "{0} carries traces of moustache wax, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "yo822l",
+  "en": "{0} carries traces of tar, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1o3qox6",
+  "en": "{0} carries traces of fruit juice, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "xq5oox",
+  "en": "{0} carries traces of rosin, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "12enxxy",
+  "en": "{0} carries traces of candle tallow, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "gk9hl",
+  "en": "{0} carries traces of bone glue, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1hia2g8",
+  "en": "{0} carries traces of spice dust, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "1alabf9",
+  "en": "{0} carries traces of red paint, not this.",
+  "max": 120,
+  "ctx": "why a clue rules a suspect out; {0} is a first name"
+ },
+ {
+  "id": "zcsqto",
+  "en": "The Wandering Watch",
+  "max": 170,
+  "ctx": "gen.js:14"
+ },
+ {
+  "id": "xcjsbo",
+  "en": "my pocket watch",
+  "max": 170,
+  "ctx": "gen.js:14"
+ },
+ {
+  "id": "axo0yc",
+  "en": "The Prize Pumpkin",
+  "max": 170,
+  "ctx": "gen.js:15"
+ },
+ {
+  "id": "ho8hzn",
+  "en": "my prize pumpkin",
+  "max": 170,
+  "ctx": "gen.js:15"
+ },
+ {
+  "id": "1bd9ov7",
+  "en": "The Hat That Left",
+  "max": 170,
+  "ctx": "gen.js:16"
+ },
+ {
+  "id": "y6i1am",
+  "en": "my best hat",
+  "max": 170,
+  "ctx": "gen.js:16"
+ },
+ {
+  "id": "5cykb7",
+  "en": "The Vanishing Pie",
+  "max": 170,
+  "ctx": "gen.js:17"
+ },
+ {
+  "id": "rz2xj9",
+  "en": "my plum pie",
+  "max": 170,
+  "ctx": "gen.js:17"
+ },
+ {
+  "id": "ug2c6a",
+  "en": "The Brass Key",
+  "max": 170,
+  "ctx": "gen.js:18"
+ },
+ {
+  "id": "1e7w0q1",
+  "en": "my brass key",
+  "max": 170,
+  "ctx": "gen.js:18"
+ },
+ {
+  "id": "1yqibfq",
+  "en": "The Lost Lantern",
+  "max": 170,
+  "ctx": "gen.js:19"
+ },
+ {
+  "id": "1y9hjny",
+  "en": "my storm lantern",
+  "max": 170,
+  "ctx": "gen.js:19"
+ },
+ {
+  "id": "8mg1ld",
+  "en": "The Borrowed Book",
+  "max": 170,
+  "ctx": "gen.js:20"
+ },
+ {
+  "id": "1p62y51",
+  "en": "my favourite book",
+  "max": 170,
+  "ctx": "gen.js:20"
+ },
+ {
+  "id": "1mn0fxy",
+  "en": "The Quiet Accordion",
+  "max": 170,
+  "ctx": "gen.js:21"
+ },
+ {
+  "id": "kanc51",
+  "en": "my accordion",
+  "max": 170,
+  "ctx": "gen.js:21"
+ },
+ {
+  "id": "1itjohb",
+  "en": "The Missing Medal",
+  "max": 170,
+  "ctx": "gen.js:22"
+ },
+ {
+  "id": "1q7m2w0",
+  "en": "my regatta medal",
+  "max": 170,
+  "ctx": "gen.js:22"
+ },
+ {
+  "id": "1wm7hpk",
+  "en": "The Weathervane",
+  "max": 170,
+  "ctx": "gen.js:23"
+ },
+ {
+  "id": "1qjplb",
+  "en": "my weathervane",
+  "max": 170,
+  "ctx": "gen.js:23"
+ },
+ {
+  "id": "lvhf2",
+  "en": "The Silent Bell",
+  "max": 170,
+  "ctx": "gen.js:24"
+ },
+ {
+  "id": "oupkqu",
+  "en": "my shop bell",
+  "max": 170,
+  "ctx": "gen.js:24"
+ },
+ {
+  "id": "7esuoh",
+  "en": "The Unread Letter",
+  "max": 170,
+  "ctx": "gen.js:25"
+ },
+ {
+  "id": "17u72mg",
+  "en": "an important letter",
+  "max": 170,
+  "ctx": "gen.js:25"
+ },
+ {
+  "id": "1q5ydwb",
+  "en": "The Old Map",
+  "max": 170,
+  "ctx": "gen.js:26"
+ },
+ {
+  "id": "8mw0rj",
+  "en": "my old sea map",
+  "max": 170,
+  "ctx": "gen.js:26"
+ },
+ {
+  "id": "9zfpky",
+  "en": "The Teapot Affair",
+  "max": 170,
+  "ctx": "gen.js:27"
+ },
+ {
+  "id": "kpnp4a",
+  "en": "my blue teapot",
+  "max": 170,
+  "ctx": "gen.js:27"
+ },
+ {
+  "id": "1ycf11t",
+  "en": "The Silver Cup",
+  "max": 170,
+  "ctx": "gen.js:28"
+ },
+ {
+  "id": "1jcw8ts",
+  "en": "my silver cup",
+  "max": 170,
+  "ctx": "gen.js:28"
+ },
+ {
+  "id": "osrivj",
+  "en": "The Stolen Tune",
+  "max": 170,
+  "ctx": "gen.js:29"
+ },
+ {
+  "id": "84rlzo",
+  "en": "my violin",
+  "max": 170,
+  "ctx": "gen.js:29"
+ },
+ {
+  "id": "ii9m2c",
+  "en": "The Empty Frame",
+  "max": 170,
+  "ctx": "gen.js:30"
+ },
+ {
+  "id": "1vsbbp7",
+  "en": "my little painting",
+  "max": 170,
+  "ctx": "gen.js:30"
+ },
+ {
+  "id": "5dcbn2",
+  "en": "The Ring",
+  "max": 170,
+  "ctx": "gen.js:31"
+ },
+ {
+  "id": "bz03fh",
+  "en": "my signet ring",
+  "max": 170,
+  "ctx": "gen.js:31"
+ },
+ {
+  "id": "jynp3a",
+  "en": "The Spyglass",
+  "max": 170,
+  "ctx": "gen.js:32"
+ },
+ {
+  "id": "lt69qv",
+  "en": "my spyglass",
+  "max": 170,
+  "ctx": "gen.js:32"
+ },
+ {
+  "id": "jmv2bq",
+  "en": "The Great Cheese",
+  "max": 170,
+  "ctx": "gen.js:33"
+ },
+ {
+  "id": "fng82a",
+  "en": "a whole wheel of cheese",
+  "max": 170,
+  "ctx": "gen.js:33"
+ },
+ {
+  "id": "19r3hii",
+  "en": "The Lost Compass",
+  "max": 170,
+  "ctx": "gen.js:34"
+ },
+ {
+  "id": "1l7o5vf",
+  "en": "my compass",
+  "max": 170,
+  "ctx": "gen.js:34"
+ },
+ {
+  "id": "1iiipiy",
+  "en": "The Music Box",
+  "max": 170,
+  "ctx": "gen.js:35"
+ },
+ {
+  "id": "13yae89",
+  "en": "my music box",
+  "max": 170,
+  "ctx": "gen.js:35"
+ },
+ {
+  "id": "1gq0wgj",
+  "en": "The Candlestick",
+  "max": 170,
+  "ctx": "gen.js:36"
+ },
+ {
+  "id": "sbu6k3",
+  "en": "my silver candlestick",
+  "max": 170,
+  "ctx": "gen.js:36"
+ },
+ {
+  "id": "1z7h9s",
+  "en": "The Umbrella",
+  "max": 170,
+  "ctx": "gen.js:37"
+ },
+ {
+  "id": "1cre228",
+  "en": "my good umbrella",
+  "max": 170,
+  "ctx": "gen.js:37"
+ },
+ {
+  "id": "k8aat3",
+  "en": "The Empty Cage",
+  "max": 170,
+  "ctx": "gen.js:38"
+ },
+ {
+  "id": "8ajawu",
+  "en": "my birdcage",
+  "max": 170,
+  "ctx": "gen.js:38"
+ },
+ {
+  "id": "1y4gfnq",
+  "en": "The Ship in a Bottle",
+  "max": 170,
+  "ctx": "gen.js:39"
+ },
+ {
+  "id": "i8gnmz",
+  "en": "my ship in a bottle",
+  "max": 170,
+  "ctx": "gen.js:39"
+ },
+ {
+  "id": "1d9llxs",
+  "en": "The Stamp Album",
+  "max": 170,
+  "ctx": "gen.js:40"
+ },
+ {
+  "id": "47sc9b",
+  "en": "my stamp album",
+  "max": 170,
+  "ctx": "gen.js:40"
+ },
+ {
+  "id": "ujef1d",
+  "en": "The Lucky Rod",
+  "max": 170,
+  "ctx": "gen.js:41"
+ },
+ {
+  "id": "aab4pg",
+  "en": "my lucky fishing rod",
+  "max": 170,
+  "ctx": "gen.js:41"
+ },
+ {
+  "id": "1llqbxc",
+  "en": "The Crooked Scales",
+  "max": 170,
+  "ctx": "gen.js:47"
+ },
+ {
+  "id": "1qd7xzl",
+  "en": "my brass scales",
+  "max": 170,
+  "ctx": "gen.js:47"
+ },
+ {
+  "id": "16wvecn",
+  "en": "The Runaway Puppet",
+  "max": 170,
+  "ctx": "gen.js:48"
+ },
+ {
+  "id": "1s2chqt",
+  "en": "my best marionette",
+  "max": 170,
+  "ctx": "gen.js:48"
+ },
+ {
+  "id": "ex0jfi",
+  "en": "The Honey Jar",
+  "max": 170,
+  "ctx": "gen.js:49"
+ },
+ {
+  "id": "jnh9n1",
+  "en": "my jar of heather honey",
+  "max": 170,
+  "ctx": "gen.js:49"
+ },
+ {
+  "id": "1kicpeu",
+  "en": "The Clouded Crystal",
+  "max": 170,
+  "ctx": "gen.js:50"
+ },
+ {
+  "id": "1odcc42",
+  "en": "my crystal ball",
+  "max": 170,
+  "ctx": "gen.js:50"
+ },
+ {
+  "id": "zqnxeg",
+  "en": "The Rolled Rug",
+  "max": 170,
+  "ctx": "gen.js:51"
+ },
+ {
+  "id": "1y0zl89",
+  "en": "my best rug",
+  "max": 170,
+  "ctx": "gen.js:51"
+ },
+ {
+  "id": "19mq8wz",
+  "en": "The Spice Box",
+  "max": 170,
+  "ctx": "gen.js:52"
+ },
+ {
+  "id": "2uwzf8",
+  "en": "my spice box",
+  "max": 170,
+  "ctx": "gen.js:52"
+ },
+ {
+  "id": "xekize",
+  "en": "The Cash Box",
+  "max": 170,
+  "ctx": "gen.js:53"
+ },
+ {
+  "id": "1bkcrpb",
+  "en": "my cash box",
+  "max": 170,
+  "ctx": "gen.js:53"
+ },
+ {
+  "id": "rf8r8b",
+  "en": "at the night market",
+  "max": 170,
+  "ctx": "gen.js:55"
+ },
+ {
+  "id": "1y0ny2t",
+  "en": "in the puppet wagon",
+  "max": 170,
+  "ctx": "gen.js:55"
+ },
+ {
+  "id": "1oe4ant",
+  "en": "in the fortune tent",
+  "max": 170,
+  "ctx": "gen.js:55"
+ },
+ {
+  "id": "rzodby",
+  "en": "in the Inkhorn taproom",
+  "max": 170,
+  "ctx": "gen.js:57"
+ },
+ {
+  "id": "1fmk01d",
+  "en": "in the clock shop",
+  "max": 170,
+  "ctx": "gen.js:57"
+ },
+ {
+  "id": "ql5r5j",
+  "en": "in the bakery",
+  "max": 170,
+  "ctx": "gen.js:57"
+ },
+ {
+  "id": "s44cxa",
+  "en": "in the library",
+  "max": 170,
+  "ctx": "gen.js:58"
+ },
+ {
+  "id": "136d3oy",
+  "en": "in the town hall",
+  "max": 170,
+  "ctx": "gen.js:58"
+ },
+ {
+  "id": "6fehw4",
+  "en": "up in the lighthouse",
+  "max": 170,
+  "ctx": "gen.js:58"
+ },
+ {
+  "id": "qtux1y",
+  "en": "in the harbor warehouse",
+  "max": 170,
+  "ctx": "gen.js:59"
+ },
+ {
+  "id": "19r4kn0",
+  "en": "in Lantern Lane",
+  "max": 170,
+  "ctx": "gen.js:59"
+ },
+ {
+  "id": "jv3qbm",
+  "en": "on the square",
+  "max": 170,
+  "ctx": "gen.js:59"
+ },
+ {
+  "id": "18qlh54",
+  "en": "by the greenhouse",
+  "max": 170,
+  "ctx": "gen.js:60"
+ },
+ {
+  "id": "41vmq1",
+  "en": "on the quay",
+  "max": 170,
+  "ctx": "gen.js:60"
+ }
+]

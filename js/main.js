@@ -3,7 +3,7 @@ import { cv, ctx, V, resize, loadAssets, PAL, rect, img } from './gfx.js';
 import { text } from './font.js';
 import { initInput, begin, end } from './ui.js';
 import { G, drawTalk, drawToast, say1, talking } from './app.js';
-import { L, LANG } from './i18n.js';
+import { L, LANG, loadLang } from './i18n.js';
 import { S, isNew, persist, markDay, rank, streakNow, weeklyLupps, today, owns, startOffer, offerLeft } from './state.js';
 import { allCases } from './files.js';
 import { checkCollections, checkAch, fairStart, fairSolved, fair, loadLive, starterSession, hasBought, COATS, FAIR } from './meta.js';
@@ -65,6 +65,7 @@ const firstTouch = () => { unlock(); if (ready) music(G.screen === 'case' ? 'utr
 window.addEventListener('pointerdown', firstTouch);
 
 async function boot() {
+  await loadLang();   // språkets tabell (inte en/sv) innan något ritas
   const mods = await Promise.all(['l1', 'lantern', 'harbor', 'market'].map((f) => import(`./cases/${f}.js`).catch(() => ({}))));
   for (const m of mods) addCases(Object.values(m).flatMap((v) => (Array.isArray(v) ? v : [v])));
   await loadAssets((p) => { loadP = p; });

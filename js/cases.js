@@ -4,6 +4,7 @@
 // Ett giltigt fall har EXAKT en misstänkt som ingen ledtråd motsäger – den skyldige – och minst två ledtrådar
 // som pekar på den skyldige. validate() kontrollerar det, både för handgjorda och genererade fall.
 import { CAST, TRAIT_VAL } from './data.js';
+import { nm } from './i18n.js';
 
 export const FIXTURES = ['window', 'door', 'fireplace', 'counter', 'shelf', 'clock', 'desk', 'crate', 'barrel', 'lamp', 'oven', 'stairs', 'ladder', 'curtain', 'portrait', 'globe', 'lens', 'telescope', 'rope', 'sack', 'table'];
 export const SCENES = ['inn', 'clockshop', 'bakery', 'library', 'townhall', 'lighthouse', 'warehouse', 'street', 'square', 'garden', 'quay', 'market', 'puppet', 'teller'];
@@ -19,20 +20,23 @@ export function fits(cs, clueId, who) {
 const first = (n) => String(n).split(' ')[0];
 export const firstName = (who) => first(Array.isArray(CAST[who].name) ? CAST[who].name[0] : CAST[who].name);
 // varför en ledtråd motsäger en misstänkt
+// motsägelsen för ett kännetecken (t = boots/hand/…, val = figurens värde, n = förnamn)
+export function WHYNOT(t, val, n) {
+  const v = TRAIT_VAL[val];
+  return ({
+    boots: [`${n}'s boots are ${v[0]}. These prints don't match.`, `${n} har ${v[1]} stövlar. Avtrycken stämmer inte.`],
+    hand: [`${n} is ${v[0]}. This was done with the other hand.`, `${n} är ${v[1]}. Det här gjordes med andra handen.`],
+    height: [`${n} is ${v[0]}. That doesn't fit what happened here.`, `${n} är ${v[1]}. Det passar inte med det som hände här.`],
+    hair: [`${n}'s hair is ${v[0]}. This hair is another colour.`, `${n} har ${v[1]} hår. Det här hårstrået har en annan färg.`],
+    habit: [`${n} ${v[0] === 'peppermints' ? 'is always sucking peppermints' : v[0]}. This points to someone else.`, `${n} ${v[1] === 'pepparmint' ? 'suger alltid på pepparmint' : v[1]}. Det här pekar på någon annan.`],
+    sub: [`${n} carries traces of ${v[0]}, not this.`, `${n} bär spår av ${v[1]}, inte det här.`],
+  })[t];
+}
 export function whyNot(cs, clueId, who) {
   const cl = cs.clues[clueId];
   if (cl.no?.[who]) return cl.no[who];
   if (cl.trait) {
-    const v = TRAIT_VAL[CAST[who][cl.trait]], n = firstName(who);
-    const T = {
-      boots: [`${n}'s boots are ${v[0]}. These prints don't match.`, `${n} har ${v[1]} stövlar. Avtrycken stämmer inte.`],
-      hand: [`${n} is ${v[0]}. This was done with the other hand.`, `${n} är ${v[1]}. Det här gjordes med andra handen.`],
-      height: [`${n} is ${v[0]}. That doesn't fit what happened here.`, `${n} är ${v[1]}. Det passar inte med det som hände här.`],
-      hair: [`${n}'s hair is ${v[0]}. This hair is another colour.`, `${n} har ${v[1]} hår. Det här hårstrået har en annan färg.`],
-      habit: [`${n} ${v[0] === 'peppermints' ? 'is always sucking peppermints' : v[0]}. This points to someone else.`, `${n} ${v[1] === 'pepparmint' ? 'suger alltid på pepparmint' : v[1]}. Det här pekar på någon annan.`],
-      sub: [`${n} carries traces of ${v[0]}, not this.`, `${n} bär spår av ${v[1]}, inte det här.`],
-    };
-    return T[cl.trait];
+    return nm((n) => WHYNOT(cl.trait, CAST[who][cl.trait], n), firstName(who));
   }
   return ['That does not fit.', 'Det stämmer inte.'];
 }

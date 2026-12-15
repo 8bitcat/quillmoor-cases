@@ -1,0 +1,836 @@
+[
+ {
+  "id": "uzpma1",
+  "en": "Those dainty things? I take the biggest boots the cobbler stocks, love. They've got a stall of their own.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "3pu8ol",
+  "en": "Funny thing: the fiddle stopped for a minute, just after one. First bit of quiet I'd had all day! Then it started up again, with coins a-clinking.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Nell Thistle (fruit seller) reacts to a clue"
+ },
+ {
+  "id": "1vaakwj",
+  "en": "Oh, the poor hat! But I sold my last bun at a quarter to one and skipped off home to bake. By one I was up to my elbows in dough. Ask the dough!",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": first statement of suspect Dolly Crumb (baker)"
+ },
+ {
+  "id": "v1bpr4",
+  "en": "Ooh, I wouldn't know, dearie! Bun?",
+  "max": 120,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Dolly Crumb (baker) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1ckne96",
+  "en": "That's my card! Sold out and home before one. The baker's boy saw me come in, flour up to my eyebrows.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "bwwozj",
+  "en": "Up THERE? I need a stool for my own top shelf, dearie! I'd have to stand on Mr Plume himself.",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "11prh5d",
+  "en": "Well, they're my size, I'll give you that. But mine would be flour all over, wouldn't they?",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": Dolly Crumb (baker) reacts to a clue"
+ },
+ {
+  "id": "cc1pag",
+  "en": "The Hat That Earned Its Keep",
+  "max": 170,
+  "ctx": "case l3 \"A Hat Full of Trouble\": other text.trophyName"
+ },
+ {
+  "id": "erjl9b",
+  "en": "One Pie Short",
+  "max": 30,
+  "ctx": "case l4 \"One Pie Short\": case title"
+ },
+ {
+  "id": "8avf6j",
+  "en": "Porter, dearie! My blackberry pie! The big one, for the mayor's supper! It was cooling on the top shelf, and now there's nothing left up there but the smell!",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": intro dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "159n79n",
+  "en": "I put it up at half past five and popped out the back to feed the sourdough. At six: shelf, yes. Pie, no.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": intro dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "13e071u",
+  "en": "Who has been in the shop this evening?",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "15elw7z",
+  "en": "Gus, to light the lamp outside. Constable Rook, keeping an eye on things from my bench. And Miss Finch came for her seed bun, like every day at... oh, some time or other.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": intro dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "1nuzo79",
+  "en": "Nobody touches a crumb until I have had a look.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "ffpegy",
+  "en": "All right, all right! Bertil bet me I couldn't eat a whole pie between the first lamp and the last. I meant to BUY one! But you were out back, and it was RIGHT THERE...",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": confess dialogue, spoken by Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "pb69e6",
+  "en": "A WHOLE pie? In half an hour? ...Did you like it? ...Truly? Oh! Well. Then you'll bake the mayor a new one with me tonight. Apron's on the hook, dearie.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": confess dialogue, spoken by Dolly Crumb (baker)"
+ },
+ {
+  "id": "lp43jo",
+  "en": "Under the pie tin lay a strip of newspaper margin, blotted as ever: \"The pen is only half of it. Old Quill wrote something with it that could save the Inkhorn.\"",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "7jduoj",
+  "en": "The top shelf",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "12nam7x",
+  "en": "The pie cooled up here, well above my head. Dolly's steps hang on their nail by the oven, and she says they squeak like a choir of mice. Nobody used them.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "793zyj",
+  "en": "Prints in the flour",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1nzhr4l",
+  "en": "Great big prints in the spilled flour, from the door to the shelf and out again. The steps are shorter on the way out. Somebody was carrying a pie very carefully.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "733mf5",
+  "en": "The bench outside",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1h8ggqf",
+  "en": "Through the glass: Dolly's bench, with a brass uniform button on the cushion. Dolly heard snoring through the wall from half past five to six, \"like a saw in a wet log\".",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1dt0bvq",
+  "en": "Forgotten bun bag",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1rdj086",
+  "en": "One seed bun in a bag, and a bookmark: \"Evening reading room opens 5.30 SHARP. S. Finch, Librarian.\" Dolly's till says the bun was sold at twenty past five.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1fc86nt",
+  "en": "Crumpled note",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1ig7cge",
+  "en": "Under the counter, smelling of herring: \"A whole pie, start to finish, before your last lamp is lit. Loser stands the winner supper for a week. B.S.\"",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "7vzvcq",
+  "en": "The oven",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "9qw6fj",
+  "en": "Still glowing. On top of it, in the warmest spot in all Quillmoor, Blot is pretending to be a loaf. It is a convincing loaf.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "8r5wzm",
+  "en": "Spent match",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1qhsntv",
+  "en": "A long match on the floor, burnt to the end. A lamplighter's match? Dolly says she lights the oven with the very same sort. So do half the kitchens in town.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "wq94gg",
+  "en": "Tomorrow's Gazette",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "g4jcxc",
+  "en": "Delivered early, as usual. A strip has been torn from the margin of the front page, straight as a ruler. Mice do not tear that neatly.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": what the porter sees when tapping it"
+ },
+ {
+  "id": "e6essd",
+  "en": "The pie came down from the top shelf without the steps. Someone tall.",
+  "max": 110,
+  "ctx": "case l4 \"One Pie Short\": notebook line for the clue"
+ },
+ {
+  "id": "dxm0w1",
+  "en": "The pie thief wears big boots.",
+  "max": 110,
+  "ctx": "case l4 \"One Pie Short\": notebook line for the clue"
+ },
+ {
+  "id": "2l3ebh",
+  "en": "Snoring on the bench",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": clue name (short label on a card)"
+ },
+ {
+  "id": "1f9n7io",
+  "en": "Dolly heard Rook snoring on the bench from half past five to six.",
+  "max": 110,
+  "ctx": "case l4 \"One Pie Short\": notebook line for the clue"
+ },
+ {
+  "id": "10wlhar",
+  "en": "Rook snored on the bench outside the whole half hour. Dolly heard him through the wall.",
+  "max": 120,
+  "ctx": "case l4 \"One Pie Short\": why this clue rules out Rook Hobble (constable)"
+ },
+ {
+  "id": "l1xiyn",
+  "en": "Sable's bun bag",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": clue name (short label on a card)"
+ },
+ {
+  "id": "1lw5t0k",
+  "en": "Sable bought her bun at 5.20 and opens the reading room at 5.30 sharp.",
+  "max": 110,
+  "ctx": "case l4 \"One Pie Short\": notebook line for the clue"
+ },
+ {
+  "id": "1hqyl3r",
+  "en": "Sable left at 5.20 to open the reading room at 5.30. The pie was not on the shelf until then.",
+  "max": 120,
+  "ctx": "case l4 \"One Pie Short\": why this clue rules out Sable Finch (librarian)"
+ },
+ {
+  "id": "17ep82i",
+  "en": "A bet with B.S.",
+  "max": 24,
+  "ctx": "case l4 \"One Pie Short\": clue name (short label on a card)"
+ },
+ {
+  "id": "cis8y9",
+  "en": "Someone bet B.S. they could eat a whole pie before their last lamp was lit.",
+  "max": 110,
+  "ctx": "case l4 \"One Pie Short\": notebook line for the clue"
+ },
+ {
+  "id": "t93ypf",
+  "en": "A pie gone? Tragic! And blackberry, the best sort. Not that I'd know which sort it was. I only lit the lamp and admired the buns. Through the glass.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": first statement of suspect Gus Tallow (lamplighter)"
+ },
+ {
+  "id": "17w131e",
+  "en": "Can't shed any light on that. And light is my trade!",
+  "max": 120,
+  "ctx": "case l4 \"One Pie Short\": Gus Tallow (lamplighter) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "916tce",
+  "en": "Big feet, that's all that proves! Rook's got a pair like barges as well. Go and measure the law, why don't you.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "1gexmi3",
+  "en": "Well, yes, I'm tall. Comes with the job. You try lighting a street lamp from knee height.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "jjrs9y",
+  "en": "Smells of herring? Could be anybody's. Any fisherman called B.S. who bets with lamplighters. ...I'm sweating, aren't I.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Gus Tallow (lamplighter) reacts to a clue"
+ },
+ {
+  "id": "18dfrrr",
+  "en": "I was keeping the bakery under obser... observation. From the bench. With my eyes shut, to hear better. Old constable's trick.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": first statement of suspect Rook Hobble (constable)"
+ },
+ {
+  "id": "j3plw0",
+  "en": "Mm? Write it down. I'll read it tomorrow.",
+  "max": 120,
+  "ctx": "case l4 \"One Pie Short\": Rook Hobble (constable) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1wcjzjv",
+  "en": "Snoring? That was... deep observation. Half past five to six, you say. Fair enough. It is a very good bench.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "171w4nv",
+  "en": "Up there? I can't get my own helmet off its peg without a run-up.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "rcf0tq",
+  "en": "Big boots. Regulation issue. Mine are just the same. But mine were up on the bench. Along with the rest of me.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Rook Hobble (constable) reacts to a clue"
+ },
+ {
+  "id": "1o1cpf6",
+  "en": "I bought one seed bun at twenty past five, as I have every day for eleven years. At half past I opened the reading room. Pies are sticky. Books are not.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": first statement of suspect Sable Finch (librarian)"
+ },
+ {
+  "id": "4jw9pw",
+  "en": "That is not catalogued under anything I know.",
+  "max": 120,
+  "ctx": "case l4 \"One Pie Short\": Sable Finch (librarian) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "t9kehd",
+  "en": "My bun. I wondered where it had got to. Half past five, twelve readers at the door, and I have never once opened late.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "6yrxkd",
+  "en": "I take a narrow little boot. Those were made by something that ought to be moored at a quay.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "ambn1d",
+  "en": "I could reach it, yes. I can reach the top shelf of anything. It is very nearly my profession.",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": Sable Finch (librarian) reacts to a clue"
+ },
+ {
+  "id": "zzk4kg",
+  "en": "The Brass Pie Tin",
+  "max": 170,
+  "ctx": "case l4 \"One Pie Short\": other text.trophyName"
+ },
+ {
+  "id": "r88hoi",
+  "en": "The Portrait Vanishes",
+  "max": 30,
+  "ctx": "case l5 \"The Portrait Vanishes\": case title"
+ },
+ {
+  "id": "vabi3e",
+  "en": "Porter. Bit awkward. The mayor's new portrait is to be unveiled at noon, and it has gone out of its frame. I was guarding it. All night. Mostly.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": intro dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "9yea8g",
+  "en": "I locked the door at nine and sat outside it. Nobody forced the lock. At eight this morning: empty frame. Find it by noon, she says, or I'm guarding the fish market.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": intro dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "1r4jicb",
+  "en": "Who was in this room yesterday evening?",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "niqwfg",
+  "en": "Her Worship herself. Mr Plume, who painted the thing. And Hattie from the Inkhorn, who brought supper up on a tray.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": intro dialogue, spoken by Rook Hobble (constable)"
+ },
+ {
+  "id": "8oix5o",
+  "en": "Then let us look, before the clock strikes twelve.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1eqoz32",
+  "en": "Very well! I hid it. Have you SEEN it? That is not a nose, it is a headland! Ships could shelter behind it! I could not let all Quillmoor stare at it over the sherry.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": confess dialogue, spoken by Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "1y0vif0",
+  "en": "I paint what I see, madam. ...Though I could, perhaps, see it from a kinder angle. Three-quarter view. In fog.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": confess dialogue, spoken by Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "1hti8is",
+  "en": "On the back of the canvas sat another note, the ink dragged sideways by the writer's hand: \"Save it from what? Read the mayor's desk. Then read old Quill's journal.\"",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1y14cs4",
+  "en": "The empty frame",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1okra22",
+  "en": "Every tack has been drawn out and laid in a row on the ledge, smallest to largest. This is the tidiest crime I have ever seen.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "3ctw6j",
+  "en": "Lukewarm teacup",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "otszev",
+  "en": "A cup of the good town hall china behind the desk, half full and still lukewarm at eight. Somebody sat in here in the small hours over a cup of tea.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1d1jpiz",
+  "en": "The lock",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "pio4r8",
+  "en": "Not a scratch on it. Rook says this room has two keys: the mayor's own, and the one she lent Mr Plume so that he could varnish at odd hours.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "ytogvn",
+  "en": "The footstool",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "18p4c4c",
+  "en": "The mayor's footstool, dragged from the desk to stand under the frame. Two small dusty heel marks on the velvet. Somebody could not reach the top tacks without it.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1maowg4",
+  "en": "Crumpled sheet",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "174ah7a",
+  "en": "From the wastepaper basket: \"Nose: far too much of it. Chins: one too many. Hat: splendid. On the whole: NO.\" No signature. Underlined three times.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "jyhcec",
+  "en": "Behind the curtain",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "u3n8lr",
+  "en": "The portrait! Rolled up, not stolen. On the back, in Corvin's hand: \"Varnished 8 p.m. Do NOT touch before midnight.\" The varnish is flawless. Rolled after midnight.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1nnminn",
+  "en": "The mayor's desk",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1c1gjww",
+  "en": "On top of the pile: an offer from the Harbour Company for \"the property known as the Inkhorn\", to be signed at the month's end. I rather wish I had not read that.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "bwy748",
+  "en": "The window",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "lh32u3",
+  "en": "Latched from the inside. In the dust on the outer sill: a row of small inky fingerprints. Somebody not very tall has been watching this room.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1nlg43q",
+  "en": "Whoever was in the room during the night drinks tea.",
+  "max": 110,
+  "ctx": "case l5 \"The Portrait Vanishes\": notebook line for the clue"
+ },
+ {
+  "id": "10f0rqr",
+  "en": "Two keys",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": clue name (short label on a card)"
+ },
+ {
+  "id": "158owsz",
+  "en": "The lock is untouched. Only the mayor and Corvin hold keys to the room.",
+  "max": 110,
+  "ctx": "case l5 \"The Portrait Vanishes\": notebook line for the clue"
+ },
+ {
+  "id": "19tqkci",
+  "en": "Hattie has no key. The door was locked at nine and the lock was never forced.",
+  "max": 120,
+  "ctx": "case l5 \"The Portrait Vanishes\": why this clue rules out Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1uayjev",
+  "en": "Someone needed the footstool to reach the top of the frame. Someone short.",
+  "max": 110,
+  "ctx": "case l5 \"The Portrait Vanishes\": notebook line for the clue"
+ },
+ {
+  "id": "1fmcl9k",
+  "en": "List of complaints",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": clue name (short label on a card)"
+ },
+ {
+  "id": "1nb8f91",
+  "en": "\"Nose: too much. Chins: one too many. Hat: splendid.\" Someone loathes the portrait.",
+  "max": 110,
+  "ctx": "case l5 \"The Portrait Vanishes\": notebook line for the clue"
+ },
+ {
+  "id": "1mel19l",
+  "en": "Corvin calls the portrait his masterpiece. He would never write NO across his own work.",
+  "max": 120,
+  "ctx": "case l5 \"The Portrait Vanishes\": why this clue rules out Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "5d8gbq",
+  "en": "The rolled canvas",
+  "max": 24,
+  "ctx": "case l5 \"The Portrait Vanishes\": clue name (short label on a card)"
+ },
+ {
+  "id": "172xm0q",
+  "en": "Hidden, not stolen. The varnish was dry, so it was rolled up after midnight.",
+  "max": 110,
+  "ctx": "case l5 \"The Portrait Vanishes\": notebook line for the clue"
+ },
+ {
+  "id": "q42std",
+  "en": "After midnight Hattie stood behind her counter at the Inkhorn. You sat by the door yourself.",
+  "max": 120,
+  "ctx": "case l5 \"The Portrait Vanishes\": why this clue rules out Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1rg6vbc",
+  "en": "An outrage! A theft from my own office, on the eve of my own unveiling! I was at home, asleep, as befits a mayor. Find it, porter. There is no need to rush. But find it.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": first statement of suspect Ottoline Pompf (mayor)"
+ },
+ {
+  "id": "1bqeaq3",
+  "en": "I fail to see what that has to do with the dignity of my office.",
+  "max": 120,
+  "ctx": "case l5 \"The Portrait Vanishes\": Ottoline Pompf (mayor) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "ta45kp",
+  "en": "Tea? At night? In my office? I... one cup. One may surely drink tea in one's own town hall. Hypothetically.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "1pbn7r0",
+  "en": "Give me that! I mean: what a rude little note. Though whoever wrote it has an excellent eye. Particularly as regards the hat.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "1jnvyqh",
+  "en": "The footstool is for the upper drawers. A mayor is never short, porter. A mayor is concentrated.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "1qvna63",
+  "en": "Naturally I hold a key. It is my office. So does Mr Plume. Ask HIM about noses. Keys. I said keys.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Ottoline Pompf (mayor) reacts to a clue"
+ },
+ {
+  "id": "1fnrwv2",
+  "en": "My masterpiece! Six weeks of work! I captured her exactly, porter. Every feature. One does not flatter. One records. I left at eight, the varnish wet and my soul content.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": first statement of suspect Corvin Plume (gentleman of leisure)"
+ },
+ {
+  "id": "yp15jp",
+  "en": "I am an artist. I do not do clues before luncheon.",
+  "max": 120,
+  "ctx": "case l5 \"The Portrait Vanishes\": Corvin Plume (gentleman of leisure) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "1hhdah0",
+  "en": "I have a key, yes. For the varnishing. But steal my finest work the night before all Quillmoor applauds it? I would sooner wear brown.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "1v1rcvb",
+  "en": "\"Too much nose\"? TOO MUCH? That nose is accurate to the millimetre. I measured it. Twice. Who wrote this? I demand a duel. A small one.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "qg1k4b",
+  "en": "Tea? Never. It stains the teeth. Peppermints, porter. Always peppermints.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "tm4eni",
+  "en": "A footstool? I reach the top of any frame in my stockinged feet. Not that I would ever be seen in my stockinged feet.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Corvin Plume (gentleman of leisure) reacts to a clue"
+ },
+ {
+  "id": "wxkijs",
+  "en": "I carried the tray up at half past eight, fetched it again at nine when Rook locked up, and was behind my own counter by a quarter past. You held the door for me.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": first statement of suspect Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "qf8ta7",
+  "en": "No idea. And I have an inn to run.",
+  "max": 120,
+  "ctx": "case l5 \"The Portrait Vanishes\": Hattie Quill (innkeeper) when shown a clue that means nothing to them"
+ },
+ {
+  "id": "swqu40",
+  "en": "A key to the mayor's office? I can barely keep track of my own eleven. No. In with the tray, out with the tray.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "kenwht",
+  "en": "After midnight? I was pulling pints until two, and well you know it. You sat by my door the whole night long, porter.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "ff04xp",
+  "en": "I do like my tea. But my pot went back down on the tray. That cup is the town hall's good china. Look at the gold rim.",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": Hattie Quill (innkeeper) reacts to a clue"
+ },
+ {
+  "id": "1n83uie",
+  "en": "The Chamber Key, Framed",
+  "max": 170,
+  "ctx": "case l5 \"The Portrait Vanishes\": other text.trophyName"
+ },
+ {
+  "id": "1ec6at7",
+  "en": "The Borrowed Journal",
+  "max": 30,
+  "ctx": "case l6 \"The Borrowed Journal\": case title"
+ },
+ {
+  "id": "17ak2qf",
+  "en": "Porter. A book has left my library without being stamped. That has not happened in eleven years. I am displeased. You may not hear it, but I am being very loud.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": intro dialogue, spoken by Sable Finch (librarian)"
+ },
+ {
+  "id": "1t2zpk7",
+  "en": "Old Quill's journal: the founder of your inn. I am to read from it on Founders' Night this Friday. It stood on its shelf at six. At seven there was a gap.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": intro dialogue, spoken by Sable Finch (librarian)"
+ },
+ {
+  "id": "1k06vh6",
+  "en": "Who has been near that shelf today?",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "fwa8hi",
+  "en": "Hattie Quill, \"just browsing\", which she has never done. Fenna Moss, pressing flowers in my botany books again. And Juno Pike, who reads everything and borrows nothing.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": intro dialogue, spoken by Sable Finch (librarian)"
+ },
+ {
+  "id": "1lsloyy",
+  "en": "Then nothing is overdue yet. Let me look around.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": intro dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "1vegwan",
+  "en": "I took it. Have you READ it? Forty pages of love poems. To a seagull. Called Margaret. And Sable means to read it aloud on Founders' Night, with my name over the door!",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": confess dialogue, spoken by Hattie Quill (innkeeper)"
+ },
+ {
+  "id": "1evygtu",
+  "en": "I had chosen the chapter on roof repairs. Though now that you mention Margaret... No. Very well. Roof repairs. Bring it back, Hattie, and I shall stamp it myself.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": confess dialogue, spoken by Sable Finch (librarian)"
+ },
+ {
+  "id": "7yiw3",
+  "en": "A strip of newspaper margin marked page forty-one: \"He wrote that a gift may never be sold, and hid deed and pen where the ink keeps warm. You pass it every night.\"",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": confess dialogue, spoken by You (night porter)"
+ },
+ {
+  "id": "pwavd6",
+  "en": "The gap on shelf Q",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "27spd7",
+  "en": "Where the journal stood there is a ring left by a teacup, still damp. Sable allows no drinks beyond the desk. Somebody broke two rules at once.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1uxl4r0",
+  "en": "Blank lending slip",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "1ua3j3s",
+  "en": "Dropped under the shelf, with an inky thumbprint in one corner. Somebody thought about signing the book out properly. And then thought better of it.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "14hcdcl",
+  "en": "Sable's query ledger",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "33cnz2",
+  "en": "Sable writes down every question she is asked. \"Quill, journal of: where shelved?\" Asked this week by H. Quill and by J. Pike. It stands hidden behind the atlases.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "qonwmk",
+  "en": "The library steps",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "9zwm2f",
+  "en": "Through the leaded glass: the steps where Juno sells the late edition from six to seven. Sable counted forty shouts of \"LATE EDITION!\" this evening. She always counts.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "n0vwhm",
+  "en": "Pressed pansy",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "rb4fvc",
+  "en": "A pansy, flat as paper, on the floor right by shelf Q. Only one person in Quillmoor presses flowers in library books. Sable knows. Sable is biding her time.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "1nedmu9",
+  "en": "The library ladder",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "115awsx",
+  "en": "Chained at the bottom rung, and not needed anyway. Shelf Q is at knee height. Old Quill is filed between \"Quicksand\" and \"Quince\".",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "3ns8w9",
+  "en": "The globe",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "sk3h5k",
+  "en": "Somebody has stuck a tiny paper flag into Quillmoor. On the flag, in ink, a very small feather. Sable says it has been there for a month and she rather likes it.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "s1nrk3",
+  "en": "The green lamp",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": name of a thing in the scene (short label)"
+ },
+ {
+  "id": "13s1ord",
+  "en": "Under the reading lamp Blot is asleep on \"A History of Fish\". Sable permits it, because Blot does not dog-ear the pages.",
+  "max": 170,
+  "ctx": "case l6 \"The Borrowed Journal\": what the porter sees when tapping it"
+ },
+ {
+  "id": "cvn8an",
+  "en": "Teacup ring",
+  "max": 24,
+  "ctx": "case l6 \"The Borrowed Journal\": clue name (short label on a card)"
+ }
+]
