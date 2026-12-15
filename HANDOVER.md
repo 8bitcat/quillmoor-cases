@@ -1,8 +1,8 @@
 # Överlämning – Quillmoor Cases (15 dec 2026, expansionen 1.1 «Marknaden»)
 
 ## Läget nu
-- **App Store:** 1.0 (bygge 2) är ute. **1.1 finns i App Store Connect** (`PREPARE_FOR_SUBMISSION`, släpps efter godkännande) med texter, «Nyheter i versionen» (en + sv), granskningsanteckningar och Game Center påslaget.
-- **Bygget 1.1** körs hemma via byggkön (`_lock/BYGGKO.md`, rad 102, logg `shots/bygg-1.1.log`). Se «Väntar» för vad som återstår efter bygget.
+- **App Store:** 1.0 (bygge 2) är ute. **1.1 (bygge 3) är inskickad till App Review 15 dec kl. 18:05**, inskick `c70e9faf-dc5c-43fc-b506-412c4b14107b`, `WAITING_FOR_REVIEW`, släpps automatiskt efter godkännande. I samma inskick: de fyra nya köpen, 3 topplistor och 14 prestationer.
+- **TestFlight:** bygge 3 är `IN_BETA_TESTING`, Carl står som `INSTALLED`.
 - **Spelversion i repot:** 1.1.0. **Inget är pushat** till GitHub: webben och självuppdateringen ligger kvar på 1.0.1 tills Apple har godkänt 1.1 (repot är publikt, en push publicerar spelet).
 - Apple ID 6846835917, bundle-id `io.eightbitcat.quillmoor`.
 
@@ -17,7 +17,7 @@
 - **Appen:** Game Center-plugin (`app/plugins/quillmoor-gamecenter`), delningstillägget, rättigheten `com.apple.developer.game-center`.
 
 ## Väntar
-- **Bygget → TestFlight → inskick.** När bygget är VALID: `node app/tools/asc-app.mjs bygge`, `node app/tools/asc-testflight.mjs --bundle io.eightbitcat.quillmoor` (bygget `IN_BETA_TESTING`, Carl `ACCEPTED`/`INSTALLED`), `node app/tools/asc-gamecenter.mjs inskick --version 1.1`, `node app/tools/asc-app.mjs skicka` (tar de fyra nya köpen i samma inskick).
+- **Apples granskning av 1.1.** Dra inte tillbaka inskicket. Läget: `node app/tools/asc-app.mjs inskick`.
 - **När Apple har godkänt 1.1 och den är ute:**
   1. `git push` och `node tools/slapp.mjs 1.1.0 "Marknaden är öppen"` (webben, `live.json`, självuppdateringen).
   2. `node tools/nyhet-push.mjs start` (pushen «Nytt kvarter öppet!» till dem som slutat spela).
@@ -35,9 +35,11 @@
 ## Kända svagheter
 - m5–m8 har samma logiska skelett (en uteslutning per oskyldig). Detaljer i slutet av `docs/FALL-MARKET.md`.
 - Tilda är den minst särpräglade av de nya figurerna, och turkos/midnattsblå rock ligger nära grön/marinblå i liten storlek.
+- ASC-nyckeln delas av alla sessioner och timkvoten tar slut (429). `asc-app.mjs` väntar nu 60 s per anrop och följer tornets paus `_lock/asc-paus.json`.
 - `wrangler` är mycket långsamt på den här datorn (10 min för en driftsättning). `bash tools/server-deploy.sh` går igenom, men vänta.
 
 ## Bevis
 - Commits (lokalt, inte pushade): `0c72888` grafik, `5f16812` server, `b3f7df3` app och butik, `315cdbb` spelet 1.1, `9a50407` integritetssidan, `8e728bc` Game Center-rättigheten.
+- Bygget: `shots/bygg-1.1.log` (inskickskoll 0 fel, 1 varning om iPad-bilder, som finns sedan 1.0).
 - Prov: `node tools/fallkoll.mjs --dagar 365` (26 fall + 365 dagsfall, 0 fel), `node tools/play-test.mjs` (31 fall utan fel), `node tools/prov-11.mjs en|sv`, `node tools/guide-prov.mjs` (godkänt), `node tools/dela-prov.mjs` (allt OK), `node tools/utan-nat.mjs` (1,5 s, fall öppet), `node server/test.mjs` (godkänt).
 - Bilder (ignoreras av git): `shots/11-*.png`, `shots/mk-*.png`, `shots/guide-*.png`, `shots/a3-ark.png`, `shots/gc-ark.png`, `shots/event-ark.png`.
