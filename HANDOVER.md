@@ -33,6 +33,7 @@
 - Inga som stoppar. Besluten och de rekommenderade valen står i `BESLUT.md`, avsnittet «15 dec, expansionen 1.1».
 
 ## Kända svagheter
+- Ett tomt inskicksutkast `8c0f7442` ligger kvar i App Store Connect (skapat 15 dec 18:07 när två sessioner körde `asc-app.mjs skicka` samtidigt). Det går inte att avbryta («not in cancellable state») och gör ingen skada; `skicka` återanvänder det nästa gång.
 - m5–m8 har samma logiska skelett (en uteslutning per oskyldig). Detaljer i slutet av `docs/FALL-MARKET.md`.
 - Tilda är den minst särpräglade av de nya figurerna, och turkos/midnattsblå rock ligger nära grön/marinblå i liten storlek.
 - ASC-nyckeln delas av alla sessioner och timkvoten tar slut (429). `asc-app.mjs` väntar nu 60 s per anrop och följer tornets paus `_lock/asc-paus.json`.
