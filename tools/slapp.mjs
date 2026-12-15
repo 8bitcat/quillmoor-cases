@@ -20,5 +20,8 @@ const git = (...a) => execFileSync('git', a, { cwd: ROOT, stdio: 'inherit' });
 git('add', '-A');
 git('commit', '-q', '-m', `chore(release): ${V}${title ? ' – ' + title : ''}\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`);
 git('tag', `v${V}`);
-git('push', '-q'); git('push', '-q', 'origin', `v${V}`);
+// push med 8bitcat-kontots gh-token utan att byta aktivt gh-konto (andra sessioner använder carlpalsson); token skrivs aldrig ut
+const T = execFileSync('gh', ['auth', 'token', '-u', '8bitcat'], { encoding: 'utf8' }).trim();
+const push = (...a) => execFileSync('git', ['-c', 'credential.helper=', '-c', 'credential.helper=!f() { echo username=x-access-token; echo password=$QM_T; }; f', 'push', '-q', 'origin', ...a], { cwd: ROOT, stdio: 'inherit', env: { ...process.env, QM_T: T } });
+push('main'); push(`v${V}`);
 console.log(`✓ ${V} släppt: webben om ~1 min, appen vid nästa start (+ en omstart)`);

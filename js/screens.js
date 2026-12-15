@@ -13,7 +13,7 @@ import { dailyCase, dayNumber } from './gen.js';
 import { buy, restore, priceText, canBuy } from './shop.js';
 import { notisOn, setNotis, askOnce, declineAsk } from './notify.js';
 import { vanner } from './vanner.js';
-import { APP_STORE_ID, VERSION, WEB } from './config.js';
+import { APP_STORE_ID, BUNDLE_ID, STATS_APP, VERSION, WEB } from './config.js';
 import { firstName } from './cases.js';
 
 // ---------- fallen ----------
@@ -400,7 +400,7 @@ M.settings = (c) => {
   toggle(c, r.x + 2, y, r.w - 4, L(['Reminders', 'Påminnelser']), notisOn(), () => setNotis(!notisOn()), notisOn() ? 'bell' : 'bell_off'); y += 23;
   toggle(c, r.x + 2, y, r.w - 4, L(['Svenska', 'Svenska']), LANG === 'sv', () => setLang(LANG === 'sv' ? 'en' : 'sv'), 'language'); y += 27;
   const b = (label, ic, fn, kind = 'parch') => { button(c, r.x, y, r.w, 22, label, fn, { kind, icon: ic }); y += 25; };
-  b(L(['More games from 8bitcat', 'Fler spel från 8bitcat']), 'more', () => { G.modal = 'more'; G.st8('fler_spel'); }, 'teal');
+  b(L(['More games from 8bitcat', 'Fler spel från 8bitcat']), 'more', () => { moreLoad(); G.modal = 'more'; G.st8('fler_spel'); }, 'teal');
   b(L(['Restore purchases', 'Återställ köp']), 'restore', async () => { const n = await restore(); say1(n === 'web' ? L(['Purchases are made in the iPhone app.', 'Köp görs i iPhone-appen.']) : n === 'error' ? L(['Could not reach the App Store.', 'Kunde inte nå App Store.']) : n > 0 ? L(['Purchases restored.', 'Köpen är återställda.']) : L(['Nothing to restore.', 'Inget att återställa.'])); });
   b(L(['Rate the game', 'Betygsätt spelet']), 'rate', () => openUrl(`https://apps.apple.com/app/id${APP_STORE_ID}?action=write-review`));
   b(L(['Reset my code', 'Nollställ min kod']), 'friends', async () => {
@@ -414,23 +414,46 @@ M.settings = (c) => {
   text(c, '8bitcat', r.x + r.w / 2, r.y + r.h - 23, { align: 'c', color: PAL.parch3 });
 };
 
+// «Fler spel»: listan kommer från appar.8bitcat.io/flerspel (flerspel8.hamta: våra spel som är ute i App Store, utan
+// det här spelet, sparad 12 h). Utan nät visas den inbyggda reservlistan (data.js MORE) med spelets egna ikoner.
+const moreReserv = () => MORE.filter((g) => g.id !== APP_STORE_ID).map((g) => ({ id: g.id, bundle: g.b, namn: g[LANG] || g.en || g.sv, ikon: `img/more/${g.id}.jpg`, url: `https://apps.apple.com/app/id${g.id}?pt=129555837&ct=${STATS_APP}-flerspel&mt=8` }));
+let moreList = null, moreBusy = false;
+function moreLoad() {
+  if (moreBusy || !window.flerspel8) return;
+  moreBusy = true;
+  window.flerspel8.hamta({ app: STATS_APP, bundle: BUNDLE_ID, reserv: moreReserv() })
+    .then((l) => { moreList = Array.isArray(l) && l.length ? l.filter((g) => g && g.id && /^https:\/\/apps\.apple\.com\//.test(g.url || '') && /^https:/.test(g.ikon || '') && g.bundle !== BUNDLE_ID && String(g.id) !== APP_STORE_ID) : null; })
+    .catch(() => { moreList = null; }).finally(() => { moreBusy = false; });
+}
+export const _more = { list: () => (moreList?.length ? moreList : moreReserv()), live: () => !!moreList?.length, load: moreLoad, busy: () => moreBusy };
 const moreIcons = {};
-function moreIcon(id) { if (!(id in moreIcons)) { const i = new Image(); moreIcons[id] = null; i.onload = () => { moreIcons[id] = i; }; i.src = `img/more/${id}.jpg`; } return moreIcons[id]; }
+function moreIcon(g) {
+  if (!(g.id in moreIcons)) {
+    moreIcons[g.id] = null;
+    const lokal = `img/more/${g.id}.jpg`, fjarr = /^https:\/\//.test(g.ikon || '') ? g.ikon.replace(/\/\d+x\d+bb\./, '/120x120bb.') : null;
+    const i = new Image();
+    i.onload = () => { moreIcons[g.id] = i; };
+    i.onerror = () => { if (fjarr && !i.src.endsWith(lokal)) { i.removeAttribute('crossorigin'); i.src = lokal; } };
+    if (fjarr) i.crossOrigin = 'anonymous';
+    i.src = fjarr || lokal;
+  }
+  return moreIcons[g.id];
+}
 M.more = (c) => {
   const r = modal(c, 236, 330, L(['More games', 'Fler spel']), G.close);
-  const list = MORE.filter((g) => g.id !== APP_STORE_ID && (!g.bara || g.bara === LANG));
-  const y0 = r.y + para(c, L(['Other games and apps from 8bitcat. A tap opens the App Store.', 'Andra spel och appar från 8bitcat. Ett tryck öppnar App Store.']), r.x + 2, r.y, r.w - 4, { color: PAL.parch4 }) * LINE + 3;
+  const list = moreList?.length ? moreList : moreReserv();
+  const y0 = r.y + para(c, L(['Other games from 8bitcat. A tap opens the App Store.', 'Andra spel från 8bitcat. Ett tryck öppnar App Store.']), r.x + 2, r.y, r.w - 4, { color: PAL.parch4 }) * LINE + 3;
   const rowH = 38, off = scroll(c, 'more', r.x, y0, r.w, r.y + r.h - y0, list.length * rowH);
   list.forEach((g, i) => {
     const yy = y0 + i * rowH - off;
     if (yy < y0 - rowH || yy > r.y + r.h) return;
     panel(c, r.x, yy, r.w - 4, rowH - 3, 'parch');
-    const im = moreIcon(g.id);
+    const im = moreIcon(g);
     rect(c, r.x + 3, yy + 2, 30, 30, PAL.night0);
     if (im) { c.save(); c.imageSmoothingEnabled = true; c.drawImage(im, r.x + 4, yy + 3, 28, 28); c.restore(); }
-    para(c, g[LANG] || g.en || g.sv, r.x + 38, yy + 6, r.w - 64, { color: PAL.night1 });
+    para(c, g.namn, r.x + 38, yy + 6, r.w - 64, { color: PAL.night1 });
     icon(c, 'play', r.x + r.w - 24, yy + 9);
-    hit(r.x, yy, r.w - 4, rowH - 3, () => { G.st8('fler_spel_tryck'); openUrl(`https://apps.apple.com/app/id${g.id}?pt=129555837&ct=quillmoor-flerspel&mt=8`); });
+    hit(r.x, yy, r.w - 4, rowH - 3, () => { G.st8('fler_spel_tryck'); openUrl(g.url); });
   });
   endScroll(c);
 };

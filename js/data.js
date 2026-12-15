@@ -57,19 +57,16 @@ export const DISTRICTS = {
 export const NICK_A = ['Foggy', 'Brass', 'Inky', 'Quiet', 'Lantern', 'Salty', 'Copper', 'Velvet', 'Midnight', 'Clever', 'Misty', 'Golden', 'Pepper', 'Harbor', 'Candle', 'Marble'];
 export const NICK_B = ['Owl', 'Sleuth', 'Magpie', 'Fox', 'Raven', 'Otter', 'Badger', 'Moth', 'Heron', 'Tabby', 'Gull', 'Hound', 'Wren', 'Lynx', 'Beetle', 'Sparrow'];
 
-// «Fler spel från 8bitcat»: allt som är ute i App Store (2026-12-13). Ikonerna ligger i img/more/<id>.jpg.
+// «Fler spel från 8bitcat»: RESERVLISTAN utan nät. Rutan läser annars listan från appar.8bitcat.io/flerspel
+// (js/flerspel8.js: App Store direkt, bara spel som är ute, uppdateras av sig själv). Ikonerna: img/more/<id>.jpg.
 export const MORE = [
-  { id: '6818844405', sv: 'Pixelcity: Familj & husdjur', en: 'Pixelcity: Life Sim' },
-  { id: '6844266864', sv: 'Add & Conquer', en: 'Add & Conquer' },
-  { id: '6845627013', sv: 'Kurvkungen', en: 'Kurvkungen' },
-  { id: '6845551031', sv: 'Survive the Sea', en: 'Survive the Sea' },
-  { id: '6843474604', sv: 'Moon Dust Inc', en: 'Moon Dust Inc' },
-  { id: '6843512242', sv: 'Last Fire: Survive the Night', en: 'Last Fire: Survive the Night' },
-  { id: '6839119728', sv: 'Mobilfabriken: Tycoon', en: 'Smartphone Empire: Tycoon' },
-  { id: '6840295031', sv: 'Imperium: Lagar & Nationer', en: 'Imperium: Laws & Nations' },
-  { id: '6843678986', sv: '2011 Jupiter Incident Lite', en: '2011 Jupiter Incident Lite' },
-  { id: '6841989640', sv: 'Momiji: Lär dig japanska', en: 'Momiji: Learn Japanese' },
-  { id: '6840662887', sv: 'Strength Stretching', en: 'Strength Stretching' },
-  { id: '6821125548', sv: 'Pixelskolan: Matte & läxor', bara: 'sv' },
-  { id: '6842198520', sv: 'Elprisprognos: Elpris idag', bara: 'sv' },
+  { id: '6818844405', b: 'io.eightbitcat.pixelcity', sv: 'Pixelcity: Familj & husdjur', en: 'Pixelcity: Life Sim' },
+  { id: '6844266864', b: 'io.eightbitcat.sifferkriget', sv: 'Add & Conquer', en: 'Add & Conquer' },
+  { id: '6845627013', b: 'io.eightbitcat.kurvkungen', sv: 'Kurvkungen', en: 'Kurvkungen' },
+  { id: '6845551031', b: 'io.eightbitcat.flodstaden', sv: 'Survive the Sea', en: 'Survive the Sea' },
+  { id: '6843474604', b: 'io.eightbitcat.moondust', sv: 'Moon Dust Inc', en: 'Moon Dust Inc' },
+  { id: '6843512242', b: 'io.eightbitcat.eldvakt', sv: 'Last Fire: Survive the Night', en: 'Last Fire: Survive the Night' },
+  { id: '6839119728', b: 'io.eightbitcat.mobilfabriken', sv: 'Mobilfabriken: Tycoon', en: 'Smartphone Empire: Tycoon' },
+  { id: '6840295031', b: 'io.eightbitcat.imperium', sv: 'Imperium: Lagar & Nationer', en: 'Imperium: Laws & Nations' },
+  { id: '6843678986', b: 'io.eightbitcat.jupiterincident.lite', sv: '2011 Jupiter Incident Lite', en: '2011 Jupiter Incident Lite' },
 ];

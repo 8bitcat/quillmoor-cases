@@ -31,3 +31,8 @@
 - **Inskickat utan AI-ljudet:** 1.0 bygge 2 skickades till App Review 14 dec (inskick a28e486b, med köpen harbor, license och lupps8, släpps efter godkännande). Carl 14 dec via Kontrolltornets appvakt: «jag vill inte att vi stannar på saker». Spelet fungerar med de inbyggda tonerna. AI-ljudet (job-000009 i grafikkortskön) släpps som självuppdatering efter godkännandet. Det ersätter raden om att inskicket väntar på ljudet.
 - Bygge 2 (13 dec 21:40) har dialogfixen: svaret skrivs under «Svar» först när samtalet är borttryckt.
 - **AI-ljudet är inne i repot (14 dec 13:10):** 3 låtar och 30 ljud, valda på mått med `qm_valj.py auto` (ingen har lyssnat), kontroll utan varningar, speltest 23 fall utan fel. Rekommenderat val: det släpps som självuppdatering 1.0.1 (`node tools/slapp.mjs 1.0.1 "…"`) först när Apple har godkänt 1.0. Inget pushas innan dess, eftersom en push publicerar spelet på webben och granskarens app ska vara den inskickade.
+
+## 15 dec
+- **Dela + Fler spel (Carl via Kontrolltornet):** allt som delas («Bjud in en vän», resultatet) bär nu App Store-länken https://apps.apple.com/app/id6846835917, och kompiskoden står i texten. Länken quillmoor.8bitcat.io/v/<kod> delas inte längre (servern och djuplänken finns kvar för gamla länkar). Delningen går via `js/flerspel8.js` (oförändrad kopia).
+- **Fler spel** läser listan från appar.8bitcat.io/flerspel. Den inbyggda listan är bara reserv utan nät, och de fyra appar som inte är spel är borttagna ur den. Prov: `node tools/dela-prov.mjs`.
+- **Släpps som självuppdatering 1.0.1**, inget nytt bygge: appen har inget delningstillägg (webbvyns delningsruta används), så inget i app/ ändras. 1.0 är godkänd och ute sedan 14 dec, så AI-ljudet följer med i samma släpp, som planerat.

@@ -7,9 +7,12 @@ import { drawSeal } from './play.js';
 import { streakNow } from './state.js';
 import { APP_STORE_ID } from './config.js';
 
-export function shareText(cs, r) {
+// Allt som delas bär appens riktiga App Store-länk (aldrig en webbsida). lank=false ger bara texten (flerspel8.dela
+// lägger själv till länken).
+export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
+export function shareText(cs, r, lank = true) {
   const st = '★'.repeat(r.stars || 0) + '☆'.repeat(3 - (r.stars || 0));
-  return L(['Quillmoor Cases – daily case {0}\n{1}\nSolved with {2} clues, {3} hints.\nCan you beat that?', 'Quillmoor Cases – dagens fall {0}\n{1}\nLöst med {2} ledtrådar, {3} tips.\nKlarar du det?'], cs.n, st, r.clues ?? 0, r.hints ?? 0) + `\nhttps://apps.apple.com/app/id${APP_STORE_ID}`;
+  return L(['Quillmoor Cases – daily case {0}\n{1}\nSolved with {2} clues, {3} hints.\nCan you beat that?', 'Quillmoor Cases – dagens fall {0}\n{1}\nLöst med {2} ledtrådar, {3} tips.\nKlarar du det?'], cs.n, st, r.clues ?? 0, r.hints ?? 0) + (lank ? `\n${APP_STORE_URL}` : '');
 }
 export function shareCanvas(cs, r) {
   const W = 216, H = 216, k = document.createElement('canvas'); k.width = W; k.height = H;
@@ -45,13 +48,18 @@ export async function shareResult(cs, r) {
     const blob = await new Promise((res) => cv.toBlob(res, 'image/png'));
     const file = new File([blob], 'quillmoor-case.png', { type: 'image/png' });
     if (navigator.canShare?.({ files: [file] })) { await navigator.share({ text: msg, files: [file] }); return true; }
-    if (navigator.share) { await navigator.share({ text: msg }); return true; }
+    if (window.flerspel8 && (navigator.share || navigator.clipboard)) { const u = await window.flerspel8.dela({ id: APP_STORE_ID, text: shareText(cs, r, false), titel: 'Quillmoor Cases' }); return u === 'kopierad' ? 'kopierad' : u === 'delad'; }
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'quillmoor-case.png'; a.click();
     return true;
   } catch { return false; }
 }
-export async function shareInvite(link, code) {
-  const msg = L(['Solve today\'s case with me in Quillmoor Cases! My detective code: {0}', 'Lös dagens fall med mig i Quillmoor Cases! Min detektivkod: {0}'], code);
-  const P = window.Capacitor?.isNativePlatform?.() ? window.Capacitor.Plugins : null;
-  try { if (P?.Share) await P.Share.share({ text: msg, url: link }); else if (navigator.share) await navigator.share({ text: msg, url: link }); else await navigator.clipboard?.writeText(msg + ' ' + link); return true; } catch { return false; }
+// «Bjud in en vän»: koden står i texten och länken går till App Store (flerspel8.dela: Capacitor Share → navigator.share
+// → kopiera). Svarar 'delad' | 'kopierad' | 'avbruten'.
+export function inviteText(code) {
+  return L(['Solve today\'s case with me in Quillmoor Cases! Add me as a friend – my code: {0}', 'Lös dagens fall med mig i Quillmoor Cases! Lägg till mig som kompis – min kod: {0}'], code);
+}
+export async function shareInvite(code) {
+  const text = inviteText(code);
+  if (window.flerspel8) return window.flerspel8.dela({ id: APP_STORE_ID, text, titel: 'Quillmoor Cases' });
+  try { if (navigator.share) { await navigator.share({ text, url: APP_STORE_URL }); return 'delad'; } await navigator.clipboard.writeText(text + ' ' + APP_STORE_URL); return 'kopierad'; } catch { return 'avbruten'; }
 }

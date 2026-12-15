@@ -15,7 +15,6 @@
 //   vanner.cachad()                  samma lista direkt ur localStorage, utan nätanrop (eller null)
 //   await vanner.rapportera({ dag, stjarnor, tips, ledtradar, streak, rang }) → { ok }
 //                                    (utan nät sparas resultatet och skickas vid nästa reg())
-//   vanner.delaLank()                https://quillmoor.8bitcat.io/v/<kod>, eller null utan kod
 //   vanner.kodUrLank(text)           sex siffror ur «quillmoor://v/123456», en https-länk eller inskriven text, annars null
 export const SERVER = 'https://quillmoor.8bitcat.io';
 const P = 'quillmoor.', TID = 4000;
@@ -154,7 +153,6 @@ export const vanner = {
     } catch { return { ok: false, fel: 'nat' }; }
   },
 
-  delaLank() { const k = this.kod(); return k ? `${SERVER}/v/${k}` : null; },
   kodUrLank(text) {
     const s = String(text ?? ''), m = s.match(/\/v\/(\d{6})(?!\d)/) || s.trim().match(/^(\d{3})[\s-]?(\d{3})$/);
     return m ? (m[2] ? m[1] + m[2] : m[1]) : null;

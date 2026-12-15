@@ -7,7 +7,7 @@ import { L, LANG } from './i18n.js';
 import { S, isNew, persist, markDay, rank, streakNow, weeklyLupps, today, owns } from './state.js';
 import { RANKS } from './data.js';
 import { drawCase, startCase, currentCase } from './play.js';
-import { drawHome, drawMap, drawOffice, drawModal, addCases, CASES, resumeOrDaily, productName, openCase } from './screens.js';
+import { drawHome, drawMap, drawOffice, drawModal, addCases, CASES, resumeOrDaily, productName, openCase, _more } from './screens.js';
 import { fits } from './cases.js';
 import { dailyCase } from './gen.js';
 import { unlock, music, ambience, play } from './sound.js';
@@ -25,8 +25,8 @@ const visaInfo = () => appinfo().then((i) => { G.appinfo = [i.app && `app ${i.ap
 visaInfo(); vidAppinfo(visaInfo);
 
 G.img = img;
-G.share = (cs, r) => shareResult(cs, r);
-G.invite = () => { const k = vanner.kod(); if (!k) { say1(L(['No connection to the server right now.', 'Ingen kontakt med servern just nu.']), 'bad'); return; } shareInvite(vanner.delaLank(), k); G.st8('bjud_in'); };
+G.share = (cs, r) => shareResult(cs, r).then((u) => { if (u === 'kopierad') say1(L(['Copied – paste it to a friend.', 'Kopierat – klistra in till en kompis.']), 'good'); return u; });
+G.invite = () => { const k = vanner.kod(); if (!k) { say1(L(['No connection to the server right now.', 'Ingen kontakt med servern just nu.']), 'bad'); return; } G.st8('bjud_in'); shareInvite(k).then((u) => { if (u === 'kopierad') say1(L(['Copied – paste it to a friend.', 'Kopierat – klistra in till en kompis.']), 'good'); }); };
 
 // när ett fall är löst: dagens resultat till kompisservern
 G.onSolved = (cs, r) => {
@@ -93,4 +93,4 @@ function frame(now) {
 }
 requestAnimationFrame(frame);
 // för proven (tools/*.mjs)
-window.__qm = { G, S, V, CASES, currentCase, persist, resumeOrDaily, openCase, talking, fits, dailyCase, get ready() { return ready; } };
+window.__qm = { more: _more, G, S, V, CASES, currentCase, persist, resumeOrDaily, openCase, talking, fits, dailyCase, get ready() { return ready; } };
