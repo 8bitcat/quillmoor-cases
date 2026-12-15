@@ -9,8 +9,10 @@ import { CAST, TRAITS, TRAIT_NAME, TRAIT_VAL } from './data.js';
 import { fits, whyNot, firstName, SPOTS } from './cases.js';
 import { S, persist, knows, learn, addRP, bumpStreak, today, markDay, streakNow } from './state.js';
 import { play, music, ambience } from './sound.js';
+import { findCurio, curioCount } from './meta.js';
+import { block } from './ui.js';
 
-const AMB = { inn: 'amb_inne', clockshop: 'amb_inne', bakery: 'amb_inne', library: 'amb_inne', townhall: 'amb_inne', lighthouse: 'amb_hamn', warehouse: 'amb_hamn', quay: 'amb_hamn', street: 'amb_natt', square: 'amb_natt', garden: 'amb_natt' };
+const AMB = { inn: 'amb_inne', clockshop: 'amb_inne', bakery: 'amb_inne', library: 'amb_inne', townhall: 'amb_inne', lighthouse: 'amb_hamn', warehouse: 'amb_hamn', quay: 'amb_hamn', street: 'amb_natt', square: 'amb_natt', garden: 'amb_natt', market: 'amb_natt', puppet: 'amb_inne', teller: 'amb_inne' };
 let cs = null, tab = 'scene', sel = 0, pick = null, info = null, acc = { who: null, clues: [] }, fx = [], boardT = 0, offered = false, result = null, lastThread = null;
 export const currentCase = () => cs;
 const cur = () => S.cur;
@@ -23,6 +25,9 @@ export function startCase(c, replay = false) {
   persist();
   tab = 'scene'; sel = 0; pick = null; acc = { who: null, clues: [] }; fx = []; boardT = 0; offered = false; result = null; lastThread = null;
   info = null;
+  // guiden: första fallet, första gången (eller när man ber om den i inställningarna). Proven kör utan, om de inte ber om den.
+  guide = c.id === 'l1' && !S.seen.guide && (!window.__prov || window.__guide) ? { i: 0 } : null;
+  if (guide) G.st8('guide_start');
   G.go('case');
   music('utredning'); ambience(AMB[c.scene] || 'amb_natt');
   if (cur().phase === 'intro') { play('knack'); talk(c.intro, () => { cur().phase = 'play'; persist(); G.st8(S.seen.firstCase ? 'fall_start' : 'forsta_fall_start'); info = { title: L(['Look around', 'Se dig omkring']), body: L(['Tap things in the scene. Clues glimmer in gold.', 'Tryck på saker i scenen. Ledtrådar glimmar i guld.']) }; }); }
@@ -72,7 +77,12 @@ function examine(o, p) {
     fx.push({ kind: 'burst', x: p.cx, y: p.cy, t: G.t });
     G.st8(st.found.length === 1 && !S.seen.firstClue ? 'forsta_ledtrad' : null);
     S.seen.firstClue = 1;
-    if (st.found.length === clueIds().length) setTimeout(() => say1(L(['All clues found. Time to question the suspects.', 'Alla ledtrådar hittade. Dags att förhöra de misstänkta.'])), 900);
+    if (st.found.length === clueIds().length && !guide) setTimeout(() => say1(L(['All clues found. Time to question the suspects.', 'Alla ledtrådar hittade. Dags att förhöra de misstänkta.'])), 900);
+  } else if (o.curio && findCurio(o.curio)) {
+    // 1.1: en kuriosa till samlingen (ingen ledtråd, bara en liten skatt)
+    info.clue = true; play('trofe');
+    fx.push({ kind: 'burst', x: p.cx, y: p.cy, t: G.t });
+    say1(L(['Curio for your collection! {0}/8', 'Kuriosa till samlingen! {0}/8'], curioCount()), 'good');
   } else play('tick');
   persist();
 }
@@ -92,6 +102,7 @@ function drawSceneTab(c, x, y, w, h) {
     if (fresh) { glow(c, p.cx, p.cy, 11 + Math.sin(G.t * 3 + p.cx) * 2, '#f2b134', 0.9); glint(c, p.cx + 6, p.cy - 6, G.t + p.cx * 0.07); glint(c, p.cx - 7, p.cy + 4, G.t * 0.8 + p.cy * 0.05 + 0.4); } else if (unseen && Math.floor(G.t * 1.5 + p.cx * 0.1) % 4 === 0) rect(c, p.cx, p.cy - 2, 1, 1, PAL.gold0);
     if (st.hintAt === o.at && fresh) { const r = 14 + Math.sin(G.t * 6) * 3; c.strokeStyle = PAL.gold1; c.lineWidth = 1; c.strokeRect(Math.round(p.cx - r) + 0.5, Math.round(p.cy - r) + 0.5, Math.round(r * 2), Math.round(r * 2)); }
     hit(p.x - 3, p.y - 3, p.w + 6, p.h + 6, () => examine(o, p), { quiet: true });
+    if (fresh && (!GR.find || (o.spr && SPOTS.includes(o.at) && !GR.find.spot))) GR.find = { x: p.x - 3, y: p.y - 3, w: p.w + 6, h: p.h + 6, fn: () => examine(o, p), spot: !!(o.spr && SPOTS.includes(o.at)) };
   }
   for (const f of fx) { const a = G.t - f.t; if (a < 0.6) for (let i = 0; i < 8; i++) { const an = i * Math.PI / 4, d = a * 40; rect(c, f.x + Math.cos(an) * d, f.y + Math.sin(an) * d, 2, 2, i % 2 ? PAL.gold0 : PAL.gold2); } }
   fx = fx.filter((f) => G.t - f.t < 0.6);
@@ -135,7 +146,7 @@ let asking = null; // 'vem:ledtråd' medan frågan ställs
 function showClue(s, id) {
   const st = cur(), list = (st.shown[s.who] ||= []);
   if (list.includes(id)) { react(s, id); return; }
-  if (list.length >= 2) { say1(L(['{0} will not answer more questions tonight.', '{0} svarar inte på fler frågor i kväll.'], firstName(s.who)), 'bad'); play('fel'); return; }
+  if (list.length >= (cs.hard ? 1 : 2)) { say1(L(['{0} will not answer more questions tonight.', '{0} svarar inte på fler frågor i kväll.'], firstName(s.who)), 'bad'); play('fel'); return; }
   list.push(id); persist(); react(s, id);
 }
 function react(s, id) {
@@ -189,14 +200,15 @@ function drawSuspectsTab(c, x, y, w, h) {
   });
   ty += 3 * LINE + 4;
   rect(c, ix, ty, iw, 1, PAL.parch2); ty += 5;
-  const left = 2 - (st.shown[s.who]?.length || 0);
+  const maxShow = cs.hard ? 1 : 2, left = maxShow - (st.shown[s.who]?.length || 0);
   text(c, L(['Show a clue', 'Visa en ledtråd']), ix, ty, { color: PAL.red3 });
-  for (let i = 0; i < 2; i++) { rect(c, ix + iw - 8 - i * 9, ty + 1, 6, 6, PAL.night0); rect(c, ix + iw - 7 - i * 9, ty + 2, 4, 4, i < left ? PAL.gold2 : PAL.parch2); }
+  for (let i = 0; i < maxShow; i++) { rect(c, ix + iw - 8 - i * 9, ty + 1, 6, 6, PAL.night0); rect(c, ix + iw - 7 - i * 9, ty + 2, 4, 4, i < left ? PAL.gold2 : PAL.parch2); }
   ty += 12;
   if (!st.found.length) para(c, L(['Find a clue in the scene first.', 'Hitta en ledtråd i scenen först.']), ix, ty + 4, iw, { color: PAL.parch4 });
   st.found.forEach((id, i) => {
     const sx = ix + i * 30, shown = st.shown[s.who]?.includes(id);
     const down = hit(sx, ty, 28, 28, () => showClue(s, id));
+    if (i === 0) GR.show = { x: sx, y: ty, w: 28, h: 28, fn: () => showClue(s, id), who: s.who };
     rect(c, sx, ty + (down ? 1 : 0), 28, 28, PAL.night0); rect(c, sx + 1, ty + 1 + (down ? 1 : 0), 26, 26, shown ? PAL.parch2 : PAL.white);
     item(c, cs.clues[id].spr, sx + 2, ty + 2 + (down ? 1 : 0));
     if (shown) icon(c, 'check', sx + 14, ty + 14);
@@ -218,7 +230,7 @@ function drawSuspectsTab(c, x, y, w, h) {
       ty += rows + 4;
     }
   } else if (!said.length && st.found.length && ty + 30 < y + bh) {
-    para(c, L(['Each suspect answers two clues. Their answers reveal traits for your notebook.', 'Varje misstänkt svarar på två ledtrådar. Svaren avslöjar kännetecken till din anteckningsbok.']), ix, ty, iw, { color: PAL.parch3 });
+    para(c, cs.hard ? L(['At the Market each suspect answers only one clue. Choose with care.', 'På Marknaden svarar varje misstänkt bara på en ledtråd. Välj med omsorg.']) : L(['Each suspect answers two clues. Their answers reveal traits for your notebook.', 'Varje misstänkt svarar på två ledtrådar. Svaren avslöjar kännetecken till din anteckningsbok.']), ix, ty, iw, { color: PAL.parch3 });
   }
 }
 
@@ -244,6 +256,7 @@ function link(id, s) {
 }
 function drawBoardTab(c, x, y, w, h, dt) {
   const st = cur();
+  const GP = guide ? guidePair() : null;
   boardT += dt;
   fillPat(c, 'cork', x, y, w, h);
   rect(c, x, y, w, 3, PAL.wood4); rect(c, x, y + h - 3, w, 3, PAL.wood4); rect(c, x, y, 3, h, PAL.wood4); rect(c, x + w - 3, y, 3, h, PAL.wood4);
@@ -259,6 +272,7 @@ function drawBoardTab(c, x, y, w, h, dt) {
     rect(c, px + 21, py - 3, 4, 4, PAL.red3); rect(c, px + 22, py - 3, 2, 2, PAL.red1);
     if (out) { pxLine(c, px + 2, py + 5, px + 44, py + 47, PAL.red2); pxLine(c, px + 3, py + 5, px + 45, py + 47, PAL.red2); pxLine(c, px + 44, py + 5, px + 2, py + 47, PAL.red2); pxLine(c, px + 45, py + 5, px + 3, py + 47, PAL.red2); }
     anchors[s.who] = { x: px + 23, y: py + 64 };
+    if (GP && GP.who === s.who) GR.pin = { x: px - 4, y: py - 1, w: 54, h: 66, fn: () => { if (pick) link(pick.id, s); }, who: s.who };
     hit(px - 4, py - 1, 54, 66, () => { if (pick) link(pick.id, s); else { info = { title: firstName(s.who), body: L(['Choose a clue below first, then a suspect.', 'Välj först en ledtråd här nedanför, sedan en misstänkt.']) }; } }, { quiet: true });
   });
   // ledtrådskorten
@@ -282,6 +296,7 @@ function drawBoardTab(c, x, y, w, h, dt) {
     rect(c, p.x - 14, yy, 28, 30, on ? PAL.gold1 : PAL.parch0); rect(c, p.x - 13, yy + 1, 26, 28, on ? PAL.white : PAL.parch0);
     item(c, cs.clues[id].spr, p.x - 12, yy + 4);
     rect(c, p.x - 2, yy - 2, 4, 4, PAL.teal3); rect(c, p.x - 1, yy - 2, 2, 2, PAL.teal0);
+    if (GP && GP.id === id) GR.pick = { x: p.x - 14, y: yy, w: 28, h: 32, fn: () => { pick = { id }; play('sida'); info = { title: L(cs.clues[id].name), body: L(cs.clues[id].note) + ' ' + L(['Who does it point to?', 'Vem pekar det på?']) }; } };
     hit(p.x - 14, yy, 28, 32, () => { pick = on ? null : { id }; play('sida'); if (!on) info = { title: L(cs.clues[id].name), body: L(cs.clues[id].note) + ' ' + L(['Who does it point to?', 'Vem pekar det på?']) }; }, { quiet: true });
   });
   if (!ids.length) para(c, L(['The board is empty. Find clues in the scene first.', 'Tavlan är tom. Hitta ledtrådar i scenen först.']), x + 12, cy, w - 24, { color: PAL.night0, align: 'c' });
@@ -491,7 +506,62 @@ export function drawCase(c, dt) {
     text(c, L(name), tx + (tw >> 1), ty + 19, { align: 'c', color: on ? PAL.gold1 : PAL.fog1 });
     const dot = (id === 'suspects' && st.found.length > 0 && !Object.keys(st.shown).length) || (id === 'board' && st.found.length >= 2 && !Object.keys(st.links).length) || (id === 'accuse' && Object.values(st.links).some((l) => Object.values(l).includes(1)) && Object.values(st.links).some((l) => Object.values(l).includes(0)));
     if (dot && !on) { rect(c, tx + (tw >> 1) + 6, ty + 3, 5, 5, PAL.night0); rect(c, tx + (tw >> 1) + 7, ty + 4, 3, 3, PAL.red1); }
-    hit(tx, ty, tw, tabH + V.bot, () => { if (tab !== id) { tab = id; info = null; pick = null; boardT = 0; play('sida'); } }, { quiet: true });
+    const go = () => { if (tab !== id) { tab = id; info = null; pick = null; boardT = 0; play('sida'); } };
+    GR['tab_' + id] = { x: tx, y: ty, w: tw, h: tabH, fn: go };
+    hit(tx, ty, tw, tabH + V.bot, go, { quiet: true });
   });
+  if (guide) drawGuide(c);
+  for (const k in GR) delete GR[k];
 }
-export const _play = { get tab() { return tab; }, set tab(v) { tab = v; }, get result() { return result; }, finish };
+// ---------- guiden: sex steg i första fallet. Spelaren trycker på det som pekas ut för att komma vidare ----------
+let guide = null;
+const GR = {};   // ytorna som guiden kan peka på, anmälda av flikarna varje bildruta
+export const guideOn = () => !!guide;
+export function endGuide(skipped) { if (!guide) return; guide = null; S.seen.guide = 1; persist(); G.st8(skipped ? 'guide_hoppad' : 'guide_klar'); }
+// ett par (ledtråd, misstänkt) som ger en röd tråd, så att guiden kan visa en motsägelse
+function guidePair() {
+  const st = cur();
+  for (const want of [0, 1]) for (const id of st.found) for (const s of cs.suspects) if (fits(cs, id, s.who) === want) return { id, who: s.who };
+  return null;
+}
+const GSTEPS = [
+  { k: 'find', at: 'find', done: (st) => st.found.length > 0, txt: () => ['Tap the thing that glimmers in gold.', 'Tryck på det som glimmar i guld.'] },
+  { k: 'suspects', at: 'tab_suspects', done: () => tab !== 'scene', txt: () => ['A clue! Now tap Suspects.', 'En ledtråd! Tryck nu på Förhör.'] },
+  { k: 'show', at: 'show', done: (st) => Object.keys(st.shown).length > 0, txt: () => ['Tap the clue to show it to {0}.', 'Tryck på ledtråden för att visa den för {0}.'], arg: () => firstName(GR.show?.who || cs.suspects[sel].who) },
+  { k: 'board', at: 'tab_board', done: () => tab === 'board' || tab === 'accuse', txt: () => ['Answers go in your notebook. Now tap Board.', 'Svaren hamnar i anteckningsboken. Tryck nu på Tavlan.'] },
+  { k: 'pick', at: 'pick', done: (st) => !!pick || Object.keys(st.links).length > 0, txt: () => ['Tap the clue card.', 'Tryck på ledtrådskortet.'] },
+  { k: 'pin', at: 'pin', done: (st) => Object.keys(st.links).length > 0, txt: () => ['Now tap {0} to pin a thread.', 'Tryck nu på {0} för att fästa en tråd.'], arg: () => firstName(GR.pin?.who || cs.suspects[0].who) },
+  { k: 'accuse', at: 'tab_accuse', done: () => tab === 'accuse', txt: () => ['Gold thread fits, red thread rules out. When one suspect is left, tap Accuse.', 'Guldtråd passar, röd tråd utesluter. När en misstänkt återstår trycker du på Anklaga.'] },
+  { k: 'end', at: null, done: () => false, txt: () => ['Find the other clues in the scene, rule out two suspects, then accuse with two clues that fit. Good luck, porter!', 'Hitta de andra ledtrådarna i scenen, uteslut två misstänkta och anklaga sedan med två ledtrådar som passar. Lycka till, portier!'] },
+];
+function drawGuide(c) {
+  if (talking() || G.modal) return;
+  const st = cur();
+  while (guide.i < GSTEPS.length - 1 && GSTEPS[guide.i].done(st)) { guide.i++; G.st8('guide_' + guide.i); }
+  const g = GSTEPS[guide.i], r = g.at ? GR[g.at] : null, dim = 'rgba(12,11,24,0.66)';
+  guide.r = r ? { x: r.x, y: r.y, w: r.w, h: r.h } : null; guide.k = g.k;
+  if (g.at && !r) return;   // ytan finns inte i den här bildrutan (t.ex. mitt i ett flikbyte)
+  const lines = wrap(L(g.txt(), g.arg ? g.arg() : ''), V.cw - 44), ph = lines.length * LINE + 30, pw = V.cw - 24, px = V.cx + 12;
+  let py;
+  if (r) {
+    // allt utom det utpekade tonas ned och tar inte emot tryck
+    rect(c, 0, 0, V.W, r.y, dim); rect(c, 0, r.y + r.h, V.W, V.H - r.y - r.h, dim); rect(c, 0, r.y, r.x, r.h, dim); rect(c, r.x + r.w, r.y, V.W - r.x - r.w, r.h, dim);
+    block(); hit(0, 0, V.W, V.H, null, { quiet: true });
+    hit(r.x, r.y, r.w, r.h, r.fn);
+    const pu = 1 + Math.round(Math.abs(Math.sin(G.t * 4)) * 2);
+    c.strokeStyle = PAL.gold1; c.lineWidth = 1; c.strokeRect(Math.round(r.x - pu) + 0.5, Math.round(r.y - pu) + 0.5, Math.round(r.w + pu * 2) - 1, Math.round(r.h + pu * 2) - 1);
+    glow(c, r.x + r.w / 2, r.y + r.h / 2, Math.max(r.w, r.h) * 0.8, '#f2b134', 0.9);
+    const below = r.y + r.h / 2 < V.H / 2, bob = Math.round(Math.sin(G.t * 6) * 2), ax = Math.round(r.x + r.w / 2);
+    py = below ? Math.min(V.H - V.bot - ph - 6, r.y + r.h + 20) : Math.max(V.top + 28, r.y - ph - 20);
+    // pilen mot ytan
+    for (let i = 0; i < 5; i++) rect(c, ax - i, (below ? r.y + r.h + 4 + i : r.y - 5 - i) + bob, i * 2 + 1, 1, PAL.gold1);
+  } else {
+    rect(c, 0, 0, V.W, V.H, dim); block(); hit(0, 0, V.W, V.H, null, { quiet: true });
+    py = Math.round(V.H / 2 - ph / 2);
+  }
+  panel(c, px, py, pw, ph + (r ? 0 : 26), 'parch');
+  text(c, L(['Guide {0}/{1}', 'Guide {0}/{1}'], Math.min(guide.i + 1, 7), 7), px + 8, py + 6, { color: PAL.red3 });
+  lines.forEach((ln, i) => text(c, ln, px + 8, py + 19 + i * LINE, { color: PAL.night1 }));
+  if (r) { const sk = L(['Skip', 'Hoppa över']), sw = textW(sk) + 12; button(c, px + pw - sw - 4, py + 3, sw, 14, sk, () => endGuide(true), { kind: 'dark' }); } else button(c, px + 30, py + ph - 4, pw - 60, 22, L(['Got it', 'Jag förstår']), () => endGuide(false), { kind: 'gold' });
+}
+export const _play = { get tab() { return tab; }, set tab(v) { tab = v; }, get result() { return result; }, get guide() { return guide ? { i: guide.i, k: guide.k, r: guide.r } : null; }, finish };

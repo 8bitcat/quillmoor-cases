@@ -65,7 +65,7 @@ export const img = (src) => (src && imgs.get(src)) || null;
 async function json(src) { try { const r = await fetch(src, { cache: 'no-cache' }); return r.ok ? await r.json() : null; } catch { return null; } }
 
 export async function loadAssets(onProgress) {
-  const ms = await Promise.all(['a1', 'a2', 'b', 'c1', 'c2'].map((k) => json(`assets/manifest-${k}.json`)));
+  const ms = await Promise.all(['a1', 'a2', 'b', 'c1', 'c2', 'a3', 'b2', 'c3'].map((k) => json(`assets/manifest-${k}.json`)));
   const files = new Set();
   const fileOf = (v) => (typeof v === 'string' ? v : v?.file);
   for (const m of ms) {
@@ -153,9 +153,12 @@ export function item(c, name, x, y) {
   rect(c, x + 3, y + 5, s - 6, s - 7, PAL.night0); rect(c, x + 4, y + 6, s - 8, s - 9, HUES[hashStr(name) % HUES.length]);
   text(c, name.slice(0, 3), x + s / 2, y + s / 2 - 2, { align: 'c', color: PAL.night0 });
 }
+// utbytta figurer (1.1: portierns rock): skin.you = 'you_wine' → den bilden används om den finns
+export const skin = {};
+const skinOf = (g, who) => (skin[who] && g[skin[who]] ? skin[who] : who);
 // porträtt 48×48; expr: neutral|blink|talk|nervous|shock|happy
 export function portrait(c, who, expr, x, y, flip = false) {
-  const p = A.portraits[who], im = p && img(p.file);
+  const p = A.portraits[skinOf(A.portraits, who)], im = p && img(p.file);
   if (im) { const i = Math.max(0, (p.frames || []).indexOf(expr)); frame(c, im, p.fw || 48, p.fh || 48, i, x, y, flip); return; }
   const col = HUES[hashStr(who) % HUES.length];
   rect(c, x + 8, y + 26, 32, 22, col); rect(c, x + 14, y + 6, 20, 22, '#dba77c');
@@ -165,7 +168,7 @@ export function portrait(c, who, expr, x, y, flip = false) {
   text(c, who.slice(0, 3), x + 24, y + 34, { align: 'c', color: PAL.night0 });
 }
 export function mini(c, who, t, x, y) {
-  const p = A.minis[who], im = p && img(p.file);
+  const p = A.minis[skinOf(A.minis, who)], im = p && img(p.file);
   if (im) { frame(c, im, p.fw, p.fh, Math.floor(t * 2), x - (p.fw >> 1), y - p.fh); return; }
   const col = HUES[hashStr(who) % HUES.length], b = Math.floor(t * 2) % 2;
   rect(c, x - 5, y - 16 - b, 10, 16, col); rect(c, x - 4, y - 25 - b, 8, 9, '#dba77c');
@@ -232,7 +235,7 @@ export function scene(c, id, x, y, w, t) {
   c.save(); c.beginPath(); c.rect(Math.round(x), Math.round(y), Math.round(w), sh); c.clip();
   if (im) c.drawImage(im, ox, Math.round(y));
   else {
-    const out = ['street', 'square', 'garden', 'quay', 'title', 'map'].includes(id);
+    const out = ['street', 'square', 'garden', 'quay', 'title', 'map', 'market'].includes(id);
     rect(c, ox, y, sw, sh, out ? PAL.night2 : PAL.wood3); rect(c, ox, y + sh * 0.7, sw, sh * 0.3, out ? PAL.fog0 : PAL.wood2);
     rect(c, ox + 40, y + 20, 36, 30, out ? PAL.gold3 : PAL.night1);
     text(c, id, ox + sw / 2, y + 8, { align: 'c', color: PAL.fog2 });

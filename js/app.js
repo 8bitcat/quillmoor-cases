@@ -9,10 +9,10 @@ import { play, blip } from './sound.js';
 
 export const G = {
   t: 0, screen: 'home', data: null, modal: null, mdata: null, queue: [],
-  go(screen, data = null) { G.screen = screen; G.data = data; G.modal = null; G.onScreen?.(screen); },
+  go(screen, data = null) { G.screen = screen; G.data = data; G.modal = null; G.shopSeen = null; G.onScreen?.(screen); },
   // rutor som ska visas efter varandra (rang upp, belöning, erbjudande): nästa visas när den förra stängs
   show(modal, data = null) { if (G.modal) G.queue.push([modal, data]); else { G.modal = modal; G.mdata = data; play('oppna'); } },
-  close() { G.modal = null; G.mdata = null; const n = G.queue.shift(); if (n) { G.modal = n[0]; G.mdata = n[1]; play('oppna'); } else play('stang', 0.6); },
+  close() { G.modal = null; G.mdata = null; G.shopSeen = null; const n = G.queue.shift(); if (n) { G.modal = n[0]; G.mdata = n[1]; play('oppna'); } else play('stang', 0.6); },
   st8(h) { try { window.stats8?.h(h); } catch { /* ingen statistik */ } },
 };
 

@@ -18,6 +18,11 @@ export const CAST = {
   marlow: { name: 'Marlow Brine', job: ['ferry captain', 'färjekapten'], boots: 'big', hand: 'left', height: 'tall', hair: 'white', habit: 'pipe', sub: 'tar', voice: 'lag' },
   nell: { name: 'Nell Thistle', job: ['fruit seller', 'frukthandlare'], boots: 'big', hand: 'right', height: 'tall', hair: 'brown', habit: 'mint', sub: 'juice', voice: 'mellan', she: 1 },
   percy: { name: 'Percy Lark', job: ['street musician', 'gatumusikant'], boots: 'small', hand: 'right', height: 'tall', hair: 'red', habit: 'mint', sub: 'rosin', voice: 'hog' },
+  // 1.1 – Marknadens folk
+  tilda: { name: 'Tilda Wick', job: ['chandler', 'ljusstöpare'], boots: 'small', hand: 'right', height: 'tall', hair: 'blonde', habit: 'tea', sub: 'tallow', voice: 'mellan', she: 1, since: '1.1' },
+  oskar: { name: 'Oskar Ferrule', job: ['umbrella maker', 'paraplymakare'], boots: 'big', hand: 'left', height: 'short', hair: 'grey', habit: 'mint', sub: 'glue', voice: 'lag', since: '1.1' },
+  mirabel: { name: 'Mirabel Fig', job: ['fortune teller', 'spåkvinna'], boots: 'small', hand: 'left', height: 'tall', hair: 'auburn', habit: 'pipe', sub: 'spice', voice: 'mellan', she: 1, since: '1.1' },
+  bram: { name: 'Bram Kettle', job: ['puppeteer', 'dockspelare'], boots: 'big', hand: 'right', height: 'short', hair: 'red', habit: 'tea', sub: 'paint', voice: 'lag', since: '1.1' },
   you: { name: ['You', 'Du'], job: ['night porter', 'nattportier'], voice: 'mellan' },
   blot: { name: 'Blot', job: ['the inn cat', 'värdshusets katt'], voice: 'hog' },
 };
@@ -36,6 +41,7 @@ export const TRAIT_VAL = {
   oil: ['clock oil', 'klockolja'], fish: ['fish scales', 'fiskfjäll'], pomade: ['hair pomade', 'hårpomada'], flour: ['flour', 'mjöl'], lampoil: ['lamp oil', 'lampolja'],
   soil: ['garden soil', 'jord'], soot: ['soot', 'sot'], ink: ['ink', 'bläck'], perfume: ['rose perfume', 'rosenparfym'], wax: ['moustache wax', 'mustaschvax'],
   tar: ['tar', 'tjära'], juice: ['fruit juice', 'fruktsaft'], rosin: ['rosin', 'harts'],
+  tallow: ['candle tallow', 'stearin'], glue: ['bone glue', 'benlim'], spice: ['spice dust', 'kryddamm'], paint: ['red paint', 'röd färg'],
 };
 
 export const RANKS = [
@@ -49,7 +55,7 @@ export function rankOf(rp) { let i = 0; RANKS.forEach((r, k) => { if (rp >= r.at
 export const DISTRICTS = {
   lantern: { name: ['Lantern Quarter', 'Lyktkvarteren'], blurb: ['Cobbled lanes around the Inkhorn. Eight cases and the riddle of the ink-stained letters.', 'Kullerstensgränder kring Bläckhornet. Åtta fall och gåtan med de bläckfläckade breven.'], free: true },
   harbor: { name: ['The Harbor', 'Hamnen'], blurb: ['Ten cases among masts and crates, and the secret of the lighthouse log.', 'Tio fall bland master och lådor, och hemligheten i fyrens loggbok.'], product: 'harbor' },
-  market: { name: ['The Market', 'Marknaden'], blurb: ['The fog has not lifted here yet. New cases arrive in a coming update.', 'Dimman har inte lättat här än. Nya fall kommer i en uppdatering.'], soon: true },
+  market: { name: ['The Market', 'Marknaden'], blurb: ['The fog has lifted over the night market. Eight harder cases, and the riddle of the scales that lie.', 'Dimman har lättat över nattmarknaden. Åtta svårare fall, och gåtan med vågarna som ljuger.'], product: 'market', freeN: 1, isNew: '1.1' },
   castle: { name: ['Castle Hill', 'Slottsbacken'], blurb: ['The fog has not lifted here yet. New cases arrive in a coming update.', 'Dimman har inte lättat här än. Nya fall kommer i en uppdatering.'], soon: true },
 };
 

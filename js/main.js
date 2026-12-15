@@ -4,10 +4,13 @@ import { text } from './font.js';
 import { initInput, begin, end } from './ui.js';
 import { G, drawTalk, drawToast, say1, talking } from './app.js';
 import { L, LANG } from './i18n.js';
-import { S, isNew, persist, markDay, rank, streakNow, weeklyLupps, today, owns } from './state.js';
+import { S, isNew, persist, markDay, rank, streakNow, weeklyLupps, today, owns, startOffer, offerLeft } from './state.js';
+import { allCases } from './files.js';
+import { checkCollections, checkAch, fairStart, fairSolved, fair, loadLive, starterSession, hasBought, COATS, FAIR } from './meta.js';
+import { gcLogin } from './gamecenter.js';
 import { RANKS } from './data.js';
 import { drawCase, startCase, currentCase } from './play.js';
-import { drawHome, drawMap, drawOffice, drawModal, addCases, CASES, resumeOrDaily, productName, openCase, _more } from './screens.js';
+import { drawHome, drawMap, drawOffice, drawModal, addCases, CASES, resumeOrDaily, productName, openCase, _more, applyCoat, openGoals } from './screens.js';
 import { fits } from './cases.js';
 import { dailyCase } from './gen.js';
 import { unlock, music, ambience, play } from './sound.js';
@@ -30,6 +33,7 @@ G.invite = () => { const k = vanner.kod(); if (!k) { say1(L(['No connection to t
 
 // när ett fall är löst: dagens resultat till kompisservern
 G.onSolved = (cs, r) => {
+  if (r.first || cs.daily) fairSolved();
   if (cs.daily && cs.daily === today() && r.first) vanner.rapportera({ dag: new Date().toISOString().slice(0, 10), stjarnor: r.stars, tips: r.hints, ledtradar: r.clues, streak: streakNow(), rang: rank() });
 };
 // efter resultatskärmen: det som låstes upp, i tur och ordning
@@ -37,10 +41,17 @@ G.afterResult = (cs, r) => {
   if (r.trophy) { play('trofe'); G.show('reward', { item: r.trophy, title: L(cs.trophyName), body: L(['A new trophy for your office shelf.', 'En ny trofé till hyllan på kontoret.']) }); }
   if (r.rankUp) { play('rang'); G.show('rankup', r.rankUp); G.st8('rang_' + r.rankUp); }
   if (r.streak?.milestone) { play('streak'); G.show('reward', { icon: 'flame', title: L(['{0} days in a row!', '{0} dagar i rad!'], r.streak.milestone), body: L(['The whole town has noticed. Keep the lantern lit.', 'Hela stan har lagt märke till det. Håll lyktan tänd.']) }); }
+  // 1.1: samlingar som blev kompletta, utmärkelser, festens gåva
+  for (const col of checkCollections()) { play('trofe'); applyCoat(); G.show('reward', { icon: 'collection', title: L(col.name), body: L(['Collection complete! A new coat, {0}, and {1} magnifiers.', 'Samlingen är komplett! En ny rock, {0}, och {1} luppar.'], L(COATS[col.coat].name), col.lupps) }); }
+  for (const a of checkAch()) G.show('reward', { icon: 'medal', title: L(a.name), body: L(a.desc) });
+  if (fair()?.ready && !G.queue.some((q) => q[0] === 'goals')) { if (G.modal) G.queue.push(['goals', null]); else openGoals('fair'); }
   if (r.firstWin && canAsk()) G.show('notis');
   // erbjudanden: Hamnen efter Lyktkvarterens sista fall, licensen vid rangen Kommissarie
   if (cs.id === 'l8' && r.first && !owns('harbor')) G.show('shop', { mark: 'harbor', pitch: L(['The Lantern Quarter is at peace. Down in the harbor, pages are missing from the lighthouse log …', 'Lyktkvarteren har fått ro. Nere i hamnen saknas sidor ur fyrens loggbok …']) });
+  else if (cs.id === 'm1' && r.first && !owns('market')) G.show('shop', { mark: 'market', pitch: L(['The first night at the Market is on the house. Seven more cases wait among the stalls …', 'Första natten på Marknaden bjuder vi på. Sju fall till väntar bland stånden …']) });
   else if (r.rankUp === 2 && !owns('license')) G.show('shop', { mark: 'license', pitch: L(['An Inspector deserves a licence.', 'En kommissarie förtjänar en licens.']) });
+  // startpaketet (G2): en gång, efter en framgång, från tredje sessionen, aldrig för den som redan köpt något
+  else if (!r.firstWin && r.first && !hasBought() && !G.queue.some((q) => q[0] === 'shop') && startOffer(starterSession())) G.show('offer');
   // betygsfrågan: bara i ett glatt ögonblick (felfritt fall, trofé eller ny rang), aldrig för en ny spelare
   if (!r.firstWin && r.first && (r.perfect || r.trophy || r.rankUp) && !G.queue.some((q) => q[0] === 'shop') && G.modal !== 'shop') happyMoment(r.rankUp ? 'rang' : r.trophy ? 'trofe' : 'felfritt', S.days.length);
 };
@@ -54,16 +65,21 @@ const firstTouch = () => { unlock(); if (ready) music(G.screen === 'case' ? 'utr
 window.addEventListener('pointerdown', firstTouch);
 
 async function boot() {
-  const mods = await Promise.all(['l1', 'lantern', 'harbor'].map((f) => import(`./cases/${f}.js`).catch(() => ({}))));
+  const mods = await Promise.all(['l1', 'lantern', 'harbor', 'market'].map((f) => import(`./cases/${f}.js`).catch(() => ({}))));
   for (const m of mods) addCases(Object.values(m).flatMap((v) => (Array.isArray(v) ? v : [v])));
   await loadAssets((p) => { loadP = p; });
   ready = true;
   markDay();
+  // 1.1: session, rock, styrning utan bygge, Game Center (tyst), marknadsfesten och «Nytt» för den som uppdaterat
+  S.ses = (S.ses | 0) + 1; applyCoat(); loadLive(); gcLogin().then(() => checkAch()).catch(() => {});
+  const uppdaterad = !isNew && S.ver !== '1.1' && !!S.seen.firstCase;
+  if (S.ver !== '1.1') { S.ver = '1.1'; if (isNew) { S.ny.col = 1; } fairStart(); }
+  persist();
   startShop((k) => { if (k) G.show('reward', { icon: 'check', title: productName(k), body: L(['Thank you! Your purchase is ready.', 'Tack! Ditt köp är klart.']) }); });
-  startNotify(() => { if (G.screen !== 'case' && !talking()) resumeOrDaily(); });
+  startNotify((djup) => { if (G.screen === 'case' || talking()) return; if (djup === 'marknaden' || (!S.ny.market && S.seen.firstCase && !S.cur && S.daily[today()])) G.go('map'); else resumeOrDaily(); });
   ambience('amb_natt');
   // första starten går rakt in i första fallet (ingen inloggning, inga frågor)
-  if (isNew && !S.seen.firstCase && CASES.lantern[0]) { persist(); startCase(CASES.lantern[0]); } else if (weeklyLupps()) G.show('reward', { icon: 'lupp', title: L(['Weekly magnifiers', 'Veckans luppar']), body: L(['3 lupps from your Detective License.', '3 luppar från din Detektivlicens.']) });
+  if (isNew && !S.seen.firstCase && CASES.lantern[0]) { persist(); startCase(CASES.lantern[0]); } else if (uppdaterad && CASES.market.length && !window.__prov) { G.show('news'); G.st8('nytt_visat'); weeklyLupps(); } else if (weeklyLupps()) G.show('reward', { icon: 'lupp', title: L(['Weekly magnifiers', 'Veckans luppar']), body: L(['3 lupps from your Detective License.', '3 luppar från din Detektivlicens.']) });
   // djuplänk quillmoor://v/<kod> lägger till en kompis
   try {
     const App = window.Capacitor?.Plugins?.App;
@@ -93,4 +109,4 @@ function frame(now) {
 }
 requestAnimationFrame(frame);
 // för proven (tools/*.mjs)
-window.__qm = { more: _more, G, S, V, CASES, currentCase, persist, resumeOrDaily, openCase, talking, fits, dailyCase, get ready() { return ready; } };
+window.__qm = { more: _more, G, S, V, CASES, allCases, checkAch, checkCollections, fair, openGoals, applyCoat, currentCase, persist, resumeOrDaily, openCase, talking, fits, dailyCase, get ready() { return ready; } };

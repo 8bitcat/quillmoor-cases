@@ -1,0 +1,4 @@
+{
+  "_om": "Styr spelet utan nytt bygge (js/meta.js loadLive). starter.session: fr\u00e5n vilket bes\u00f6k startpaketet visas ({ \"a\": 3, \"b\": 2 } eller ett tal).",
+  "starter": { "session": { "a": 3, "b": 2 } }
+}

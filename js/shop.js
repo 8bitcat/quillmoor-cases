@@ -11,6 +11,10 @@ const TEST = (() => { try { return new URLSearchParams(location.search).has('tes
 const plug = () => { try { return window.Capacitor?.isNativePlatform?.() ? window.Capacitor.Plugins?.NativePurchases || null : null; } catch { return null; } };
 export const canBuy = () => !!plug() || TEST;
 const prices = {};
+let listed = null;                                       // produkterna som App Store känner till (null = inget svar än)
+// en produkt som App Store inte listar (t.ex. innan den är godkänd) visas inte i butiken
+export const available = (k) => !plug() || !listed || listed.has(k);
+const usdNum = (k) => PRODUCTS[k]?.usd || '';
 const st8 = (h) => { try { window.stats8?.h(h); } catch { /* ingen statistik */ } };
 let kopPagar = false;                                    // ett köp via buy() pågår (statistiken räknar det där)
 export const priceText = (k) => prices[k] || PRODUCTS[k].usd;
@@ -28,18 +32,20 @@ function book(tx) {
   return ok ? k : null;
 }
 
+// G1: köpet till statistiken med produkt, pris (USD-nivån) och speldag
+function kopStat(k) { st8('kop'); st8('kop_' + k); st8('kop_usd_' + usdNum(k).replace(/[^0-9]/g, '')); try { const d = JSON.parse(localStorage.getItem('quillmoor.save') || '{}').days?.length | 0; st8('kop_dag_' + Math.min(d, 30)); } catch { /* ok */ } }
 // → 'ok' | 'cancel' | 'pending' | 'error' | 'web' | 'owned'
 export async function buy(k) {
   const p = PRODUCTS[k];
   if (!p) return 'error';
   if (p.once && kop.own[k]) return 'owned';
   const NP = plug();
-  if (!NP) { if (TEST) { grantProduct(k); st8('kop'); return 'ok'; } return 'web'; }
+  if (!NP) { if (TEST) { grantProduct(k); kopStat(k); return 'ok'; } return 'web'; }
   kopPagar = true;
   try {
     const tx = await NP.purchaseProduct({ productIdentifier: PFX + k, productType: 'inapp', quantity: 1, isConsumable: consumable(k) });
     if (!book(tx) && !tx?.transactionId) grantProduct(k);
-    st8('kop');
+    kopStat(k);
     return 'ok';
   } catch (e) {
     const m = String(e?.message || e || '');
@@ -62,9 +68,9 @@ export async function restore(quiet = false) {
 export function startShop(onBought) {
   const NP = plug();
   if (!NP) return;
-  try { NP.addListener?.('transactionUpdated', (tx) => { const k = book(tx); if (k) { if (!kopPagar) st8('kop'); onBought?.(k); } }); } catch { /* ok */ }
+  try { NP.addListener?.('transactionUpdated', (tx) => { const k = book(tx); if (k) { if (!kopPagar) kopStat(k); onBought?.(k); } }); } catch { /* ok */ }
   NP.getProducts({ productIdentifiers: Object.keys(PRODUCTS).map((k) => PFX + k), productType: 'inapp' })
-    .then((r) => { for (const pr of r?.products || []) { const k = String(pr.identifier || pr.productIdentifier || '').slice(PFX.length); if (PRODUCTS[k] && pr.priceString) { const ps = String(pr.priceString).replace(/[\u00a0\u202f\u2009]/g, ' '); prices[k] = known(ps) ? ps : (pr.price != null && pr.currencyCode ? `${pr.price} ${pr.currencyCode}` : ps.replace(/[^0-9.,' ]/g, '').trim() || PRODUCTS[k].usd); } } onBought?.(null); })
+    .then((r) => { if (r?.products?.length) listed = new Set(r.products.map((pr) => String(pr.identifier || pr.productIdentifier || '').slice(PFX.length))); for (const pr of r?.products || []) { const k = String(pr.identifier || pr.productIdentifier || '').slice(PFX.length); if (PRODUCTS[k] && pr.priceString) { const ps = String(pr.priceString).replace(/[\u00a0\u202f\u2009]/g, ' '); prices[k] = known(ps) ? ps : (pr.price != null && pr.currencyCode ? `${pr.price} ${pr.currencyCode}` : ps.replace(/[^0-9.,' ]/g, '').trim() || PRODUCTS[k].usd); } } onBought?.(null); })
     .catch(() => {});
   setTimeout(() => { restore(true).then((n) => { if (n > 0) onBought?.(null); }).catch(() => {}); }, 3000);
 }

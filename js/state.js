@@ -2,7 +2,9 @@
 import { rankOf, RANKS, VISIBLE, NICK_A, NICK_B } from './data.js';
 
 const KEY = 'quillmoor.save', KOP_KEY = 'quillmoor.kop';
-const fresh = () => ({ v: 1, rp: 0, lupps: 3, solved: {}, daily: {}, streak: { n: 0, last: '', best: 0, freeze: '' }, gift: { i: 0, last: '' }, known: {}, cur: null, days: [], nick: '', seen: {}, licWeek: '', happy: 0, t0: Date.now() });
+const fresh = () => ({ v: 1, rp: 0, lupps: 3, solved: {}, daily: {}, streak: { n: 0, last: '', best: 0, freeze: '' }, gift: { i: 0, last: '' }, known: {}, cur: null, days: [], nick: '', seen: {}, licWeek: '', happy: 0, t0: Date.now(),
+  // 1.1: kuriosa, rockar, prestationer, uppdrag, marknadsfesten, sånt man sett, sessioner, startpaketet
+  curios: {}, coat: 'green', coats: {}, ach: {}, mis: {}, col: {}, ev: null, ny: {}, ses: 0, offer: null, ver: '' });
 function read() { try { return { ...fresh(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return fresh(); } }
 export const S = read();
 export const isNew = !localStorage.getItem(KEY);
@@ -70,20 +72,26 @@ export const PRODUCTS = {
   license: { once: true, usd: '$6.99', icon: 'quill' },
   harbor: { once: true, usd: '$2.99', icon: 'folder' },
   lupps8: { usd: '$1.99', lupps: 8, icon: 'lupp' },
+  // 1.1
+  market: { once: true, usd: '$2.99', icon: 'tent' },
+  starter: { once: true, usd: '$0.99', lupps: 6, coats: ['teal'], icon: 'gift' },
+  coats: { once: true, usd: '$1.99', coats: ['ivory', 'scarlet', 'midnight'], icon: 'coat' },
+  lupps100: { usd: '$19.99', lupps: 100, icon: 'lupp' },
 };
-export const ORDER = ['license', 'harbor', 'lupps8'];
+export const ORDER = ['starter', 'license', 'market', 'harbor', 'coats', 'lupps8', 'lupps100'];
 function readKop() { try { const k = JSON.parse(localStorage.getItem(KOP_KEY) || '{}'); return { own: k.own || {}, tx: k.tx || [] }; } catch { return { own: {}, tx: [] }; } }
 export const kop = readKop();
 export function persistKop() { try { localStorage.setItem(KOP_KEY, JSON.stringify(kop)); } catch { /* ok */ } }
 let unlockAll = false;
 try { unlockAll = !window.Capacitor?.isNativePlatform?.() && new URLSearchParams(location.search).has('allt'); } catch { /* ok */ }
-export const owns = (k) => unlockAll || !!kop.own[k] || (k === 'harbor' && !!kop.own.license);
+export const owns = (k) => (unlockAll && k !== 'starter' && k !== 'coats') || !!kop.own[k] || ((k === 'harbor' || k === 'market') && !!kop.own.license);
 export function grantProduct(k) {
   const p = PRODUCTS[k];
   if (!p) return false;
   if (p.once && kop.own[k]) return false;
   if (p.once) kop.own[k] = true;
   if (p.lupps) { S.lupps += p.lupps; persist(); }
+  if (p.coats) { for (const c of p.coats) S.coats[c] = 1; persist(); }
   if (k === 'license') weeklyLupps();
   persistKop();
   return true;
@@ -97,3 +105,13 @@ export function weeklyLupps() {
   S.licWeek = w; S.lupps += 3; persist();
   return 3;
 }
+
+// ---------- 1.1: rockar (kosmetika) ----------
+// köpta rockar följer köpet (kop.own), så de kommer tillbaka med «Återställ köp» även om sparningen är borta
+export const hasCoat = (c) => c === 'green' || !!S.coats[c] || Object.entries(PRODUCTS).some(([k, p]) => p.coats?.includes(c) && kop.own[k]);
+export function wear(c) { if (!hasCoat(c)) return false; S.coat = c; persist(); return true; }
+export function giveCoat(c) { if (S.coats[c]) return false; S.coats[c] = 1; persist(); return true; }
+// startpaketet (G2): visas en gång efter en framgång från tredje sessionen och gäller i 72 timmar
+export const OFFER_MS = 72 * 36e5;
+export function offerLeft() { if (kop.own.starter || !S.offer?.t) return 0; return Math.max(0, S.offer.t + OFFER_MS - Date.now()); }
+export function startOffer(fromSession = 3) { if (S.offer || kop.own.starter || S.ses < fromSession) return false; S.offer = { t: Date.now() }; persist(); return true; }

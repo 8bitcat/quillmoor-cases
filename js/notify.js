@@ -15,7 +15,7 @@ const TESTN = (() => { try { return new URLSearchParams(location.search).has('te
 const LN = () => plugins().LocalNotifications || (TESTN ? { checkPermissions: async () => ({ display: 'prompt' }), requestPermissions: async () => ({ display: 'granted' }) } : null);
 const PN = () => plugins().PushNotifications || null;
 const DAY = 864e5;
-const IDS = { knock: 401, streak: 402, back3: 403, back7: 404 };
+const IDS = { knock: 401, streak: 402, back3: 403, back7: 404, news: 405 };
 const st8 = (h) => { try { window.stats8?.h(h); } catch { /* ingen statistik */ } };
 function read() { try { return { asked: false, token: '', hour: 18, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return { asked: false, token: '', hour: 18 }; } }
 const N = read();
@@ -45,6 +45,9 @@ export function plan(now = Date.now()) {
   if (sn >= 2) out.push({ id: IDS.streak, prio: 0, t: at(solved ? 1 : 0, 20, 15), body: L(['Your streak of {0} days ends tonight. One quick case is enough.', 'Din svit på {0} dagar går ut i kväll. Ett snabbt fall räcker.'], sn) });
   out.push({ id: IDS.knock, prio: 1, t: at(1, h, 5), body: L(KNOCKS[(dayNo + 1) % KNOCKS.length]) });
   out.push({ id: IDS.back3, prio: 2, t: at(3, h, 5), body: L(KNOCKS[(dayNo + 3) % KNOCKS.length]) });
+  if (S.ev?.id && !S.ev.got?.[today()] && Object.keys(S.ev.got || {}).length < 9) out.push({ id: 406, prio: 1, t: at(1, Math.min(20, h + 1), 35), body: L(['The Market Fair is on. Solve one case today and a gift is waiting at the stalls.', 'Marknadsfesten pågår. Lös ett fall i dag, så väntar en gåva vid stånden.']) });
+  // 1.1: den som uppdaterat men inte hittat till Marknaden får veta att den är öppen (en gång, dag 2)
+  if (!S.ny?.market) out.push({ id: IDS.news, prio: 1, t: at(2, h, 5), body: L(['New district open! The fog has lifted over the Market: eight new cases, and the first one is free.', 'Ny stadsdel öppen! Dimman har lättat över Marknaden: åtta nya fall, och det första är gratis.']) });
   out.push({ id: IDS.back7, prio: 2, t: at(7, h, 5), body: L(['The Inkhorn has kept your lantern lit. A week of cases is waiting.', 'Bläckhornet har hållit din lykta tänd. En vecka av fall väntar.']) });
   for (const n of out) { n.t = allowed(n.t); n.title = 'Quillmoor Cases'; }
   const perDay = new Map(), keep = [];
@@ -52,7 +55,7 @@ export function plan(now = Date.now()) {
   return keep.filter((n) => n.t > now && n.t < now + 14 * DAY).sort((a, b) => a.t - b.t);
 }
 async function granted() { const ln = LN(); if (!ln) return false; try { return (await ln.checkPermissions())?.display === 'granted'; } catch { return false; } }
-async function clearLocal() { const ln = LN(); if (!ln?.cancel) return; try { await ln.cancel({ notifications: Object.values(IDS).map((id) => ({ id })) }); } catch { /* ok */ } }
+async function clearLocal() { const ln = LN(); if (!ln?.cancel) return; try { await ln.cancel({ notifications: [...Object.values(IDS), 406].map((id) => ({ id })) }); } catch { /* ok */ } }
 async function schedule() {
   const ln = LN(); if (!ln?.schedule || N.on === false || !(await granted())) return;
   try {

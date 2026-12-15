@@ -3,9 +3,9 @@
 import fs from 'fs'; import path from 'path'; import { fileURLToPath, pathToFileURL } from 'url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const { validate } = await import(pathToFileURL(path.join(ROOT, 'js/cases.js')));
-const spec = fs.readFileSync(path.join(ROOT, 'docs/GRAFIK-SPEC.md'), 'utf8');
+const spec = fs.readFileSync(path.join(ROOT, 'docs/GRAFIK-SPEC.md'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'docs/GRAFIK-SPEC-1.1.md'), 'utf8');
 const items = new Set();
-for (const m of spec.matchAll(/^- (?:Försvunna saker och fynd|Spår|Rekvisita[^:]*): `([^`]+)`/gms)) m[1].split(/\s+/).forEach((x) => x && items.add(x));
+for (const m of spec.matchAll(/^- (?:Försvunna saker och fynd[^:]*|Spår[^:]*|Rekvisita[^:]*|Kuriosa[^:]*): `([^`]+)`/gms)) m[1].split(/\s+/).forEach((x) => x && items.add(x));
 let fel = 0, antal = 0;
 const dir = path.join(ROOT, 'js/cases');
 const ids = new Set();

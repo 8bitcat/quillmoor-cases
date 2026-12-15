@@ -6,7 +6,7 @@
 import { CAST, TRAIT_VAL } from './data.js';
 
 export const FIXTURES = ['window', 'door', 'fireplace', 'counter', 'shelf', 'clock', 'desk', 'crate', 'barrel', 'lamp', 'oven', 'stairs', 'ladder', 'curtain', 'portrait', 'globe', 'lens', 'telescope', 'rope', 'sack', 'table'];
-export const SCENES = ['inn', 'clockshop', 'bakery', 'library', 'townhall', 'lighthouse', 'warehouse', 'street', 'square', 'garden', 'quay'];
+export const SCENES = ['inn', 'clockshop', 'bakery', 'library', 'townhall', 'lighthouse', 'warehouse', 'street', 'square', 'garden', 'quay', 'market', 'puppet', 'teller'];
 export const SPOTS = ['s1', 's2', 's3', 's4', 's5', 's6', 's7'];
 
 export function fits(cs, clueId, who) {
@@ -74,6 +74,7 @@ export function validate(cs, known = {}) {
     if (spot && !o.spr) err.push(`saken på ${o.at} saknar bild (spr)`);
     if (o.spr && known.items && !known.items.has(o.spr)) err.push(`okänd bild ${o.spr}`);
     if (o.clue && !cs.clues[o.clue]) err.push(`okänd ledtråd ${o.clue}`);
+    if (o.curio && (o.clue || o.spr !== o.curio || !/^curio_/.test(o.curio) || !spot)) err.push(`kuriosan på ${o.at}: ska stå på en plats (s1–s7), ha spr = curio och inte vara en ledtråd`);
     two(o.name, `object ${o.at} name`, 24); two(o.text, `object ${o.at} text`, 170);
   }
   if ((cs.objects || []).length < ids.length + 1) err.push('scenen ska ha minst en sak som inte är en ledtråd');

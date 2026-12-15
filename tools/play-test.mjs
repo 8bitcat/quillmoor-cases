@@ -28,7 +28,7 @@ async function playCase(id, dag) {
   await closeModals();
   const info = await ev(([id, dag]) => {
     const q = window.__qm; q.S.cur = null;
-    const cs = dag ? q.dailyCase(dag) : [...q.CASES.lantern, ...q.CASES.harbor].find((c) => c.id === id);
+    const cs = dag ? q.dailyCase(dag) : q.allCases().find((c) => c.id === id);
     if (!dag) delete q.S.solved[cs.id]; else delete q.S.daily[dag];
     q.openCase(cs);
     return { id: cs.id, clues: Object.keys(cs.clues), suspects: cs.suspects.map((s) => s.who), culprit: cs.culprit, fit: Object.fromEntries(Object.keys(cs.clues).map((k) => [k, cs.suspects.map((s) => q.fits(cs, k, s.who))])) };
@@ -97,7 +97,7 @@ async function playCase(id, dag) {
   return `${done.stars}★ miss ${done.miss}${scr !== 'home' ? ' (skärm: ' + scr + ')' : ''}`;
 }
 
-const ids = await ev(() => [...window.__qm.CASES.lantern, ...window.__qm.CASES.harbor].map((c) => c.id));
+const ids = await ev(() => window.__qm.allCases().map((c) => c.id));
 const lista = bara.length ? bara : [...ids, 'dag:2026-12-14', 'dag:2026-12-15', 'dag:2026-12-20', 'dag:2027-01-03', 'dag:2027-03-09'];
 let fel = 0;
 for (const id of lista) {

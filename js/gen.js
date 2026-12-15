@@ -39,6 +39,19 @@ const LOST = [
   ['stamp_album', ['The Stamp Album', 'Frimärksalbumet'], ['my stamp album', 'mitt frimärksalbum']],
   ['fishing_rod', ['The Lucky Rod', 'Det lyckosamma spöet'], ['my lucky fishing rod', 'mitt lyckospö']],
 ];
+// 1.1: Marknadens folk, platser och saker kommer in i dagens fall från det här datumet. Före det byggs fallen exakt
+// som i 1.0, så att alla (även de som inte hunnit uppdatera) får samma fall samma dag och arkivet inte ändras.
+export const NEW_FROM = '2027-01-18';
+const LOST_NEW = [
+  ['scales', ['The Crooked Scales', 'Den sneda vågen'], ['my brass scales', 'min mässingsvåg']],
+  ['puppet', ['The Runaway Puppet', 'Dockan som rymde'], ['my best marionette', 'min bästa marionett']],
+  ['honey_jar', ['The Honey Jar', 'Honungsburken'], ['my jar of heather honey', 'min burk ljunghonung']],
+  ['crystal_ball', ['The Clouded Crystal', 'Den grumliga kulan'], ['my crystal ball', 'min kristallkula']],
+  ['carpet', ['The Rolled Rug', 'Den hoprullade mattan'], ['my best rug', 'min finaste matta']],
+  ['spice_box', ['The Spice Box', 'Kryddskrinet'], ['my spice box', 'mitt kryddskrin']],
+  ['cashbox', ['The Cash Box', 'Kassaskrinet'], ['my cash box', 'mitt kassaskrin']],
+];
+const PLACE_NEW = { market: ['at the night market', 'på nattmarknaden'], puppet: ['in the puppet wagon', 'i dockteatervagnen'], teller: ['in the fortune tent', 'i spåtältet'] };
 const PLACE = {
   inn: ['in the Inkhorn taproom', 'i Bläckhornets skänkrum'], clockshop: ['in the clock shop', 'i urmakeriet'], bakery: ['in the bakery', 'i bageriet'],
   library: ['in the library', 'på biblioteket'], townhall: ['in the town hall', 'i rådhuset'], lighthouse: ['up in the lighthouse', 'uppe i fyren'],
@@ -78,11 +91,15 @@ const T = {
     tar: ['tar_smear', ['Smear of tar', 'Tjärfläck'], ['A sticky black smear of tar, the kind they use on boat hulls.', 'En kladdig svart tjärfläck, sådan man stryker båtskrov med.']],
     juice: ['juice_stain', ['Fruit juice', 'Fruktsaft'], ['A sticky red stain. Plum juice, by the smell.', 'En kladdig röd fläck. Plommonsaft, av lukten att döma.']],
     rosin: ['rosin_dust', ['Rosin dust', 'Hartsdamm'], ['A dusting of pale rosin, the kind musicians use.', 'Ett stråk av blek harts, sådan musiker använder.']],
+    tallow: ['tallow_drip', ['Candle tallow', 'Stearindroppe'], ['A hardened drip of pale tallow. It was still soft an hour ago.', 'En stelnad droppe blek stearin. Den var mjuk för en timme sedan.']],
+    glue: ['glue_pot', ['Bone glue', 'Benlim'], ['A sticky amber thread of bone glue, the kind that holds umbrella ribs.', 'En kladdig bärnstensgul tråd av benlim, sådant som håller paraplyspröt.']],
+    spice: ['spice_dust', ['Spice dust', 'Kryddamm'], ['A pinch of red-gold dust. Cinnamon, clove and something secret.', 'En nypa rödgult damm. Kanel, nejlika och något hemligt.']],
+    paint: ['paint_smear', ['Red paint', 'Röd färg'], ['A smear of bright red paint, the kind on a puppet\'s cheeks.', 'En fläck klarröd färg, sådan som dockor har på kinderna.']],
   },
 };
 const HAIR = { auburn: ['an auburn', 'ett kastanjebrunt'], grey: ['a grey', 'ett grått'], black: ['a black', 'ett svart'], blonde: ['a blonde', 'ett blont'], white: ['a white', 'ett vitt'], red: ['a red', 'ett rött'], brown: ['a brown', 'ett brunt'] };
-const SUBNOTE = (v) => [`The culprit carries traces of ${({ oil: 'clock oil', fish: 'fish scales', pomade: 'hair pomade', flour: 'flour', lampoil: 'lamp oil', soil: 'garden soil', soot: 'soot', ink: 'ink', perfume: 'rose perfume', wax: 'moustache wax', tar: 'tar', juice: 'fruit juice', rosin: 'rosin' })[v]}.`,
-  `Den skyldige bär spår av ${({ oil: 'klockolja', fish: 'fiskfjäll', pomade: 'hårpomada', flour: 'mjöl', lampoil: 'lampolja', soil: 'jord', soot: 'sot', ink: 'bläck', perfume: 'rosenparfym', wax: 'mustaschvax', tar: 'tjära', juice: 'fruktsaft', rosin: 'harts' })[v]}.`];
+const SUBNOTE = (v) => [`The culprit carries traces of ${({ oil: 'clock oil', fish: 'fish scales', pomade: 'hair pomade', flour: 'flour', lampoil: 'lamp oil', soil: 'garden soil', soot: 'soot', ink: 'ink', perfume: 'rose perfume', wax: 'moustache wax', tar: 'tar', juice: 'fruit juice', rosin: 'rosin', tallow: 'candle tallow', glue: 'bone glue', spice: 'spice dust', paint: 'red paint' })[v]}.`,
+  `Den skyldige bär spår av ${({ oil: 'klockolja', fish: 'fiskfjäll', pomade: 'hårpomada', flour: 'mjöl', lampoil: 'lampolja', soil: 'jord', soot: 'sot', ink: 'bläck', perfume: 'rosenparfym', wax: 'mustaschvax', tar: 'tjära', juice: 'fruktsaft', rosin: 'harts', tallow: 'stearin', glue: 'benlim', spice: 'kryddamm', paint: 'röd färg' })[v]}.`];
 // vad en misstänkt svarar när man visar ett spår: [stämmer in, stämmer inte]
 const REACT = {
   boots: { big: [['Big boots, yes. So has half the harbor.', 'Stora stövlar, ja. Det har halva hamnen.'], ['Those? My feet are half that size. Look.', 'De där? Mina fötter är hälften så stora. Titta.']], small: [['Small boots are no crime, last I heard.', 'Små stövlar är väl inget brott, vad jag vet.'], ['Those little things? I would not get my toes in.', 'De där små? Jag skulle inte få i tårna.']] },
@@ -110,6 +127,10 @@ const SAYS = {
   marlow: ['Tied up the ferry at dusk and stayed aboard. A captain stays with his boat.', 'Förtöjde färjan i skymningen och stannade ombord. En kapten stannar vid sin båt.'],
   nell: ['Packing up my stall! Forty crates of plums do not carry themselves!', 'Jag packade ihop mitt stånd! Fyrtio lådor plommon bär inte sig själva!'],
   percy: ['Playing by the fountain. I was in the middle of a very long, very sad song.', 'Jag spelade vid fontänen. Jag var mitt i en väldigt lång och väldigt sorglig visa.'],
+  tilda: ['Dipping candles. Forty dips a candle, and you cannot leave a vat of hot tallow alone.', 'Jag stöpte ljus. Fyrtio doppningar per ljus, och en gryta het stearin lämnar man inte ensam.'],
+  oskar: ['Mending an umbrella for the mayor. Eight ribs, one of them stubborn. Like its owner.', 'Jag lagade ett paraply åt borgmästaren. Åtta spröt, varav ett envist. Som ägaren.'],
+  mirabel: ['I was reading the cards. They told me you would ask. They did not say I had to answer.', 'Jag läste korten. De sa att du skulle fråga. De sa inte att jag måste svara.'],
+  bram: ['Rehearsing! The dragon has a new voice. Want to hear it? No? Everyone says no.', 'Jag repeterade! Draken har fått ny röst. Vill du höra? Inte? Alla säger nej.'],
 };
 const SHRUG = [['I could not say.', 'Det kan jag inte svara på.'], ['Means nothing to me.', 'Det säger mig ingenting.'], ['Why show me that?', 'Varför visar du mig det där?'], ['Never seen it before.', 'Aldrig sett det förut.']];
 const ALIBI = [
@@ -154,10 +175,11 @@ export function dailyCase(date) {
   throw new Error('dagsfall gick inte att bygga: ' + date);
 }
 function build(r, date) {
-  const folk = shuffle(r, TOWNSFOLK), sus = folk.slice(0, 3), client = folk[3];
+  const ny = date >= NEW_FROM;
+  const folk = shuffle(r, ny ? TOWNSFOLK : TOWNSFOLK.filter((w) => !CAST[w].since)), sus = folk.slice(0, 3), client = folk[3];
   const culprit = sus[Math.floor(r() * 3)], inn = sus.filter((w) => w !== culprit);
   const C = CAST[culprit];
-  const lost = pick(r, LOST), scene = pick(r, Object.keys(PLACE));
+  const lost = pick(r, ny ? [...LOST, ...LOST_NEW] : LOST), scene = pick(r, ny ? [...Object.keys(PLACE), ...Object.keys(PLACE_NEW)] : Object.keys(PLACE));
   // vilka kännetecken utesluter vem?
   const kinds = ['boots', 'hand', 'height', 'hair', 'habit', 'sub'];
   const out = Object.fromEntries(kinds.map((k) => [k, inn.filter((w) => CAST[w][k] !== C[k])]));
@@ -198,7 +220,7 @@ function build(r, date) {
     return out2;
   };
   const names = sus.map((w) => firstName(w));
-  const their = ITEM_THEIR(lost), mot = pick(r, MOTIVE), place = PLACE[scene];
+  const their = ITEM_THEIR(lost), mot = pick(r, MOTIVE), place = PLACE[scene] || PLACE_NEW[scene];
   const cn = firstName(client);
   return {
     id: 'd' + date, daily: date, district: 'daily', n: dayNumber(date), title: lost[1], client, scene, lost: lost[0],
