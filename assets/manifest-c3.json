@@ -1,0 +1,80 @@
+{
+  "items": {
+    "scales": "items/scales.png",
+    "puppet": "items/puppet.png",
+    "honey_jar": "items/honey_jar.png",
+    "crystal_ball": "items/crystal_ball.png",
+    "carpet": "items/carpet.png",
+    "spice_box": "items/spice_box.png",
+    "cashbox": "items/cashbox.png",
+    "weights": "items/weights.png",
+    "tallow_drip": "items/tallow_drip.png",
+    "glue_pot": "items/glue_pot.png",
+    "spice_dust": "items/spice_dust.png",
+    "paint_smear": "items/paint_smear.png",
+    "playing_card": "items/playing_card.png",
+    "token": "items/token.png",
+    "string_cut": "items/string_cut.png",
+    "ledger": "items/ledger.png",
+    "apple_core": "items/apple_core.png",
+    "paper_lantern": "items/paper_lantern.png",
+    "tent_peg": "items/tent_peg.png",
+    "umbrella_rib": "items/umbrella_rib.png",
+    "curio_marble": "items/curio_marble.png",
+    "curio_soldier": "items/curio_soldier.png",
+    "curio_thimble": "items/curio_thimble.png",
+    "curio_dice": "items/curio_dice.png",
+    "curio_top": "items/curio_top.png",
+    "curio_whistle": "items/curio_whistle.png",
+    "curio_snowglobe": "items/curio_snowglobe.png",
+    "curio_coin": "items/curio_coin.png"
+  },
+  "trophies": {
+    "trophy_19": {
+      "file": "items/trophy_19.png",
+      "desc": "Small brass scales on a wooden base"
+    },
+    "trophy_20": {
+      "file": "items/trophy_20.png",
+      "desc": "Golden honey pot, honey running over the rim"
+    },
+    "trophy_21": {
+      "file": "items/trophy_21.png",
+      "desc": "Little marionette hanging from its wooden cross"
+    },
+    "trophy_22": {
+      "file": "items/trophy_22.png",
+      "desc": "Rolled patterned carpet with a gold tassel fringe"
+    },
+    "trophy_23": {
+      "file": "items/trophy_23.png",
+      "desc": "Corked jar of red and golden spice"
+    },
+    "trophy_24": {
+      "file": "items/trophy_24.png",
+      "desc": "Crystal ball on a brass foot"
+    },
+    "trophy_25": {
+      "file": "items/trophy_25.png",
+      "desc": "Small tin cash box, open and full of coins"
+    },
+    "trophy_26": {
+      "file": "items/trophy_26.png",
+      "desc": "Gold weight with a red ribbon"
+    }
+  },
+  "icons": {
+    "collection": "ui/collection.png",
+    "mission": "ui/mission.png",
+    "new": "ui/new.png",
+    "coat": "ui/coat.png",
+    "podium": "ui/podium.png",
+    "medal": "ui/medal.png",
+    "event": "ui/event.png",
+    "tent": "ui/tent.png"
+  },
+  "ui": {
+    "bunting": "ui/bunting.png",
+    "event_stamp": "ui/event_stamp.png"
+  }
+}

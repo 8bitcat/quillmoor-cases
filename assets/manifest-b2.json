@@ -1,0 +1,234 @@
+{
+ "portraits": {
+  "tilda": {
+   "file": "chars/tilda.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "oskar": {
+   "file": "chars/oskar.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "mirabel": {
+   "file": "chars/mirabel.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "bram": {
+   "file": "chars/bram.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_wine": {
+   "file": "chars/you_wine.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_navy": {
+   "file": "chars/you_navy.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_plum": {
+   "file": "chars/you_plum.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_amber": {
+   "file": "chars/you_amber.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_teal": {
+   "file": "chars/you_teal.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_ivory": {
+   "file": "chars/you_ivory.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_scarlet": {
+   "file": "chars/you_scarlet.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  },
+  "you_midnight": {
+   "file": "chars/you_midnight.png",
+   "fw": 48,
+   "fh": 48,
+   "frames": [
+    "neutral",
+    "blink",
+    "talk",
+    "nervous",
+    "shock",
+    "happy"
+   ]
+  }
+ },
+ "minis": {
+  "tilda": {
+   "file": "chars/mini_tilda.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "oskar": {
+   "file": "chars/mini_oskar.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "mirabel": {
+   "file": "chars/mini_mirabel.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "bram": {
+   "file": "chars/mini_bram.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_wine": {
+   "file": "chars/mini_you_wine.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_navy": {
+   "file": "chars/mini_you_navy.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_plum": {
+   "file": "chars/mini_you_plum.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_amber": {
+   "file": "chars/mini_you_amber.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_teal": {
+   "file": "chars/mini_you_teal.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_ivory": {
+   "file": "chars/mini_you_ivory.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_scarlet": {
+   "file": "chars/mini_you_scarlet.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  },
+  "you_midnight": {
+   "file": "chars/mini_you_midnight.png",
+   "fw": 20,
+   "fh": 28,
+   "n": 2
+  }
+ }
+}
