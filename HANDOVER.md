@@ -1,31 +1,43 @@
-# Överlämning – Quillmoor Cases (15 dec 2026)
+# Överlämning – Quillmoor Cases (15 dec 2026, expansionen 1.1 «Marknaden»)
 
 ## Läget nu
-- **App Store:** 1.0 (bygge 2) är godkänd och ute, `READY_FOR_SALE` sedan 14 dec. Apple ID 6846835917, bundle-id `io.eightbitcat.quillmoor`.
-- **Spelversion:** 1.0.1, släppt 15 dec som självuppdatering (inget nytt bygge, inget inskick). Appen hämtar den vid nästa start och byter efter en omstart till.
-- Inget arbete pågår. Inget väntar på Apple, byggkön eller grafikkortet.
+- **App Store:** 1.0 (bygge 2) är ute. **1.1 finns i App Store Connect** (`PREPARE_FOR_SUBMISSION`, släpps efter godkännande) med texter, «Nyheter i versionen» (en + sv), granskningsanteckningar och Game Center påslaget.
+- **Bygget 1.1** körs hemma via byggkön (`_lock/BYGGKO.md`, rad 102, logg `shots/bygg-1.1.log`). Se «Väntar» för vad som återstår efter bygget.
+- **Spelversion i repot:** 1.1.0. **Inget är pushat** till GitHub: webben och självuppdateringen ligger kvar på 1.0.1 tills Apple har godkänt 1.1 (repot är publikt, en push publicerar spelet).
+- Apple ID 6846835917, bundle-id `io.eightbitcat.quillmoor`.
 
-## Klart i den här sessionen
-- **Dela:** «Bjud in en vän» och resultatdelningen delar `https://apps.apple.com/app/id6846835917`. Kompiskoden står i texten. Den gamla länken `quillmoor.8bitcat.io/v/<kod>` delas inte längre; servern och djuplänken `quillmoor://v/<kod>` finns kvar.
-- **Fler spel:** rutan läser `https://appar.8bitcat.io/flerspel` via `js/flerspel8.js` (oförändrad kopia av `D:\GamesProjects\appar-8bitcat\klient\flerspel8.js`). Den inbyggda listan (`MORE` i `js/data.js`, 9 spel) är reserv utan nät.
-- **CSP** i `index.html`: `https://appar.8bitcat.io` i connect-src, `https://*.mzstatic.com` i img-src.
-- **AI-ljudet** (3 låtar, 30 ljud) följde med i 1.0.1. Ingen har lyssnat på det.
-- `tools/slapp.mjs` pushar med 8bitcat-kontots gh-token utan att byta aktivt gh-konto.
+## Klart i den här sessionen (E1–E6)
+- **E1:** Marknaden, 8 svårare fall (m1–m8 i `js/cases/market.js`, granskning i `docs/FALL-MARKET.md`), 18 → 26 handgjorda fall. Varje misstänkt svarar bara på en ledtråd (`hard: true`). m1 är gratis. Tre nya miljöer (market, puppet, teller).
+- **E2:** fyra nya stadsbor (Tilda, Oskar, Mirabel, Bram) i `js/data.js`. Dagens fall använder dem från 2027-01-18 (`NEW_FROM` i `js/gen.js`).
+- **E3:** 8 kuriosa, fyra samlingar, garderob med 9 rockar, troféerna 19–26 (`js/meta.js`, skärmarna i `js/screens.js`).
+- **E4:** fyra nya köp i ASC (`READY_TO_SUBMIT`, 174 länder utan Kina): `market` 2,99, `starter` 0,99, `coats` 1,99, `lupps100` 19,99 USD. Inget gammalt pris är ändrat. A/B på startpaketet (`live.json`, `js/meta.js`).
+- **E5:** 7 uppdrag, 14 Game Center-prestationer (1 000 p) och 3 topplistor (`app/gamecenter.json`, byggs av `tools/gc-bygg.mjs`), händelsen «Marknadsfesten» i spelet och som utkast i ASC (id 6847632337, `app/tools/asc-event.mjs`).
+- **E6:** «Nytt»-märken, rutan «Nytt i Quillmoor», lokal påminnelse, serverpush till dem som slutat spela (servern driftsatt, kampanjen avstängd).
+- **Guiden:** sju steg i första fallet där spelaren trycker på det utpekade (`js/play.js`, prov `tools/guide-prov.mjs`).
+- **Appen:** Game Center-plugin (`app/plugins/quillmoor-gamecenter`), delningstillägget, rättigheten `com.apple.developer.game-center`.
 
 ## Väntar
-- Ingenting.
+- **Bygget → TestFlight → inskick.** När bygget är VALID: `node app/tools/asc-app.mjs bygge`, `node app/tools/asc-testflight.mjs --bundle io.eightbitcat.quillmoor` (bygget `IN_BETA_TESTING`, Carl `ACCEPTED`/`INSTALLED`), `node app/tools/asc-gamecenter.mjs inskick --version 1.1`, `node app/tools/asc-app.mjs skicka` (tar de fyra nya köpen i samma inskick).
+- **När Apple har godkänt 1.1 och den är ute:**
+  1. `git push` och `node tools/slapp.mjs 1.1.0 "Marknaden är öppen"` (webben, `live.json`, självuppdateringen).
+  2. `node tools/nyhet-push.mjs start` (pushen «Nytt kvarter öppet!» till dem som slutat spela).
+  3. Händelsen: `node app/tools/asc-event.mjs skapa marknaden --start <dagen 1.1 är ute>` och `skicka marknaden`.
 
 ## Nästa steg (när någon ber om det)
-- Prova delningsrutan och Fler spel på en riktig iPhone efter att 1.0.1 har hämtats. Det är bara provat i webbläsare med Playwright.
-- Lyssna igenom AI-ljudet.
-- Nytt innehåll (Slottsbacken, Marknaden) står som «kommer» på kartan.
+- 15 språk (grundregel 0). Spelet är engelska + svenska; fallen är mycket text.
+- AI-ljud till Marknadens miljöer via grafikkön (släpps som självuppdatering).
+- Prova Game Center och köpen på en riktig iPhone från TestFlight.
+- Slottsbacken står kvar som «kommer senare» på kartan.
 
 ## Öppna frågor
-- Inga.
+- Inga som stoppar. Besluten och de rekommenderade valen står i `BESLUT.md`, avsnittet «15 dec, expansionen 1.1».
+
+## Kända svagheter
+- m5–m8 har samma logiska skelett (en uteslutning per oskyldig). Detaljer i slutet av `docs/FALL-MARKET.md`.
+- Tilda är den minst särpräglade av de nya figurerna, och turkos/midnattsblå rock ligger nära grön/marinblå i liten storlek.
+- `wrangler` är mycket långsamt på den här datorn (10 min för en driftsättning). `bash tools/server-deploy.sh` går igenom, men vänta.
 
 ## Bevis
-- Commits: `91d38ca` (rättningen), `2263862` (släpp 1.0.1), tagg `v1.0.1`, pushade till `8bitcat/quillmoor-cases`.
-- `https://8bitcat.github.io/quillmoor-cases/version.json` visar 1.0.1; paketet `app-paket/quillmoor-1.0.1.zip` har sha256 `4702ad70…3b5107`, samma som i `version.json`.
-- Prov: `node tools/dela-prov.mjs sv` och `en` (15 av 15), `node tools/play-test.mjs` (23 fall utan fel). Bilder i `shots/dela-*.png` (ignoreras av git).
-- Besluten: `BESLUT.md`, avsnittet «15 dec».
-- Den här filen är committad lokalt men inte pushad (repot är publikt).
+- Commits (lokalt, inte pushade): `0c72888` grafik, `5f16812` server, `b3f7df3` app och butik, `315cdbb` spelet 1.1, `9a50407` integritetssidan, `8e728bc` Game Center-rättigheten.
+- Prov: `node tools/fallkoll.mjs --dagar 365` (26 fall + 365 dagsfall, 0 fel), `node tools/play-test.mjs` (31 fall utan fel), `node tools/prov-11.mjs en|sv`, `node tools/guide-prov.mjs` (godkänt), `node tools/dela-prov.mjs` (allt OK), `node tools/utan-nat.mjs` (1,5 s, fall öppet), `node server/test.mjs` (godkänt).
+- Bilder (ignoreras av git): `shots/11-*.png`, `shots/mk-*.png`, `shots/guide-*.png`, `shots/a3-ark.png`, `shots/gc-ark.png`, `shots/event-ark.png`.
