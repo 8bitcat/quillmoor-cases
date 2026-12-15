@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 // Prov av delningen och «Fler spel»: node tools/dela-prov.mjs [sv|en]
 // 1. «Bjud in en vän» och «Dela» (resultat) delar https://apps.apple.com/app/id<appens id> – aldrig en webbsida.
 // 2. «Fler spel» läser listan från appar.8bitcat.io/flerspel (riktiga tjänsten), utan det här spelet; ett tryck öppnar
@@ -18,6 +19,8 @@ async function sida({ utanNat = false, utanShare = false } = {}) {
   const pg = await ctx.newPage();
   const errs = [], hamtat = [];
   pg.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()); });
+  // live.json (1.1) finns på webben först när versionen är pushad: svara med repots egen fil
+  await pg.route('**/quillmoor-cases/live.json*', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(new URL('../live.json', import.meta.url), 'utf8') }));
   pg.on('pageerror', (e) => errs.push('PAGEERROR ' + e.message));
   await pg.route('**/stats.8bitcat.io/**', (r) => r.fulfill({ status: 204, body: '' }));
   await pg.route('**/quillmoor.8bitcat.io/**', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"kod":"123456","vanner":[]}' }));
