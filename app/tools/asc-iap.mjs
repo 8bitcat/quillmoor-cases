@@ -59,6 +59,9 @@ const PRODUKTER = [
   { sku: PFX + 'lupps100', typ: 'CONSUMABLE', usd: 19.99, loc: {
     'en-US': ['Chest of Magnifying Glasses', '100 hints for when you are stuck'], sv: ['Luppkista', '100 tips när du kört fast'] } },
 ];
+// 1.2: de 13 övriga språken ur lang/<kod>/butik.json (iap.<sku>.name / .desc)
+{ const { butik, LOC } = await import('./butik-sprak.mjs'); const B = butik();
+  for (const P of PRODUKTER) for (const [kod, t] of Object.entries(B)) { const k = P.sku.slice(PFX.length); P.loc[LOC[kod]] = [t[`iap.${k}.name`], t[`iap.${k}.desc`]]; } }
 for (const P of PRODUKTER) {
   P.namn = P.loc['en-US'][0];   // referensnamnet i App Store Connect
   for (const [l, [n, d]] of Object.entries(P.loc)) if (!n || !d || n.length > 30 || d.length > 45) throw new Error(`fel längd (${P.sku} ${l}): "${n}" ${n?.length}/30, "${d}" ${d?.length}/45`);

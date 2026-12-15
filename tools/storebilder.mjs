@@ -1,5 +1,5 @@
 // Skärmbilder till App Store ur riktigt spel (aldrig startskärmen, APPLE-FEL B 2.3.3), stående, utan rubriker.
-//   node tools/storebilder.mjs [en|sv] [iphone69|iphone65|ipad]
+//   node tools/storebilder.mjs [en|sv|de|…|alla|nya] [iphone69|iphone65|ipad]   (alla = 15 språk, nya = de 13 utan en och sv)
 //   → app/store/skarmbilder/<en|sv>/iphone69-N.png (1320×2868), iphone65-N.png (1242×2688), ipad-N.png (2064×2752)
 //   node tools/storebilder.mjs iap  → app/store/iap/granskning.jpg (butiken, 1242×2208)
 // Laddas upp med: node app/tools/asc-app.mjs bilder [--om]
@@ -11,7 +11,8 @@ import { startServer } from './serve.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = 9100 + Math.floor(Math.random() * 300);
 const IAP = process.argv[2] === 'iap';
-const SPRAK = IAP ? ['en'] : process.argv[2] ? [process.argv[2]] : ['en', 'sv'];
+const NYA = ['de', 'fr', 'es', 'it', 'pt', 'nl', 'nb', 'da', 'fi', 'pl', 'tr', 'id', 'cs'];
+const SPRAK = IAP ? ['en'] : process.argv[2] === 'alla' ? ['en', 'sv', ...NYA] : process.argv[2] === 'nya' ? NYA : process.argv[2] ? process.argv[2].split(',') : ['en', 'sv'];
 const ENHET = { iphone69: { vp: [440, 956], dpr: 3 }, iphone65: { vp: [414, 896], dpr: 3 }, ipad: { vp: [1032, 1376], dpr: 2 }, iap: { vp: [414, 736], dpr: 3 } };
 const ENHETER = IAP ? ['iap'] : process.argv[3] ? [process.argv[3]] : ['iphone69', 'iphone65', 'ipad'];
 const srv = await startServer(PORT);
@@ -22,7 +23,7 @@ for (const lang of SPRAK) for (const enh of ENHETER) {
   await pg.route('**/stats.8bitcat.io/**', (r) => r.fulfill({ status: 204, body: '' }));
   await pg.route('**/quillmoor.8bitcat.io/**', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"kod":"482915","vanner":[]}' }));
   await pg.goto(`http://127.0.0.1:${PORT}/?lang=${lang}&dag=2026-12-14${enh.startsWith('iphone') || IAP ? '&notch=1' : ''}`);
-  await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 20000 });
+  await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 120000 });
   const ev = (f, a) => pg.evaluate(f, a);
   const tap = async (lx, ly) => { const p = await ev(([x, y]) => { const v = window.__qm.V, r = document.getElementById('game').getBoundingClientRect(); return [x * r.width / v.W, y * r.height / v.H]; }, [lx, ly]); await pg.mouse.click(p[0], p[1]); await pg.waitForTimeout(120); };
   const skip = async () => { for (let i = 0; i < 60; i++) { if (!(await ev(() => window.__qm.talking()))) return; await tap(100, 300); } };

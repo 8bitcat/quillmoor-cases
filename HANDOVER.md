@@ -1,4 +1,54 @@
-# Överlämning – Quillmoor Cases (15 dec 2026, expansionen 1.1 «Marknaden»)
+# Överlämning – Quillmoor Cases
+
+## PAUSAD 15 dec 2026 kl. 22:30 – mitt i 1.2 «15 språk» (tornet: mappen flyttas till C:)
+
+**1.1 bygge 3 ligger hos Apple** (inskick c70e9faf, WAITING_FOR_REVIEW, AFTER_APPROVAL). Dra inte tillbaka den.
+**Inget är pushat.** Repot är publikt och en push lägger ut spelet (självuppdatering), så pusha inte förrän 1.1 är godkänd.
+Uppdraget: `D:\GamesProjects\kontrolltorn\app\data\start-1797363889974.txt` (grundregel 0: 15 språk, hela vägen till TestFlight och inskick).
+
+### Klart och committat
+- Språkstödet i spelet: `js/i18n.js` (15 språk, tabell per språk i `js/lang/<kod>.js`), accentbokstäver i `js/font.js`, språkväljare under Inställningar, mallar för text som byggs i farten (`nm()` i gen.js och cases.js).
+- Verktygen: `tools/sprak.mjs` (utdrag | koll | bygg), `tools/sprak-prov.mjs` (skärmbilder per språk), `tools/font-prov.mjs`, briefen `docs/OVERSATTNING.md`.
+- Butiken läser 15 språk: `app/tools/butik-sprak.mjs`, `asc-app.mjs` (`app/appstore-<kod>.md`), `asc-iap.mjs`, `asc-event.mjs`, `tools/gc-bygg.mjs`, `tools/storebilder.mjs nya|alla`.
+- Servern: `server/src/texter.js` byggs av `sprak.mjs bygg`; `/reg` tar emot alla 15 språkkoder. **Inte utlagd.**
+- `ios-linux/mall/Info.plist` anmäler 15 språk. Versionen är 1.2 (`js/config.js` 1.2.0, `app/package.json` 1.2).
+
+### Översättningen: 1 av 13 språk klart
+13 agenter startades, en per språk. Tolv stoppades av användningsgränsen (nollställs 01:10) och är borta efter omstarten.
+Filerna de hann skriva ligger kvar i `lang/<kod>/` och är committade. Varje språk ska ha 19 json-filer + `_ordlista.md` + `app/appstore-<kod>.md`.
+
+| Språk | Saknas |
+|---|---|
+| cs | inget – `koll cs` ger 0 fel |
+| id | butik, appstore-id.md |
+| tr | market-4, butik, appstore |
+| da, fi | market-3, market-4, butik, appstore |
+| es | market-2..4, butik, appstore |
+| it, nb | market-1..4, butik, appstore |
+| de, pt | harbor-4, market-1..4, butik, appstore |
+| fr | harbor-2..4, market-1..4, appstore (butik finns) |
+| nl, pl | harbor-3..4, market-1..4, butik, appstore |
+
+### Nästa steg, i ordning
+1. Starta en agent per ofärdigt språk: «läs docs/OVERSATTNING.md och lang/<kod>/_ordlista.md, skriv bara de filer som saknas (tabellen ovan), kör `node tools/sprak.mjs koll <kod> --langa` till 0 fel». Kör hellre 4–5 åt gången än 12, så att gränsen inte slår till igen.
+2. `node tools/sprak.mjs bygg` → `js/lang/*.js` och `server/src/texter.js`. `node tools/gc-bygg.mjs` → `app/gamecenter.json` på 15 språk.
+3. `node tools/sprak-prov.mjs <kod>` per språk och titta på bilderna i full storlek (text som sticker ut ur knappar och rutor). Fallet m1 och dagens fall är ännu inte sedda med en tabell laddad.
+4. **`node tools/play-test.mjs` slutade med «2 fel»** efter språkändringarna. Raderna hann jag inte läsa. Kör om och rätta innan bygge. Godkända efter ändringarna: fallkoll (26 fall, 60 dagar, 0 fel), guide-prov, prov-11. Inte körda: dela-prov, utan-nat.
+5. Lägg ut servern (`bash tools/server-deploy.sh`, tar ~10 min) och kör `node server/test.mjs`.
+6. `node tools/storebilder.mjs nya` (skärmbilder på 13 språk), `python D:/GamesProjects/inskickskoll.py`, bygg 1.2 via byggkön, `asc-testflight.mjs`.
+7. ASC (texter på 13 språk, köpens och Game Centers lokaliseringar, version 1.2, inskick) går först när 1.1 är godkänd. Varje lokalisering av en prestation behöver sin egen bild.
+8. Svara tornet per punkt och kör `klart.mjs --app 'Quillmoor Cases' --typ regler --text '…'`.
+
+### Öppet från översättaren (cs)
+- Lösa ord som «lupy» böjs efter antal i tjeckiska och polska; spelet sätter ihop dem utan böjning. Se över raderna med antal.
+- Källfel: i fall m7 väger Nells pund 13 uns, i m1/m2 14. Kontrollera `js/cases/market.js`.
+
+### Kvar från 1.1 när Apple godkänt
+`git push` + `node tools/slapp.mjs 1.1.0 "Marknaden är öppen"`, `node tools/nyhet-push.mjs start`, händelsen `asc-event.mjs skapa marknaden --start <datum>` + `skicka marknaden`. Tomt inskicksutkast 8c0f7442 ligger kvar i ASC.
+OBS: `app/appstore.md` och `appstore-en.md` beskriver nu 1.2. Blir 1.1 avslagen, kör inte `asc-app.mjs version` mot 1.1 utan att läsa dem först.
+
+---
+
 
 ## Läget nu
 - **App Store:** 1.0 (bygge 2) är ute. **1.1 (bygge 3) är inskickad till App Review 15 dec kl. 18:05**, inskick `c70e9faf-dc5c-43fc-b506-412c4b14107b`, `WAITING_FOR_REVIEW`, släpps automatiskt efter godkännande. I samma inskick: de fyra nya köpen, 3 topplistor och 14 prestationer.

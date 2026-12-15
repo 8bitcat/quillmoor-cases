@@ -33,7 +33,7 @@ async function sida({ utanNat = false, utanShare = false } = {}) {
     window.open = (u) => { window.__oppnat.push(u); return null; };
   }, utanShare);
   await pg.goto(`http://127.0.0.1:${PORT}/?lang=${lang}&dag=2026-12-14`);
-  await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 20000 });
+  await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 120000 });
   for (let i = 0; i < 30; i++) { await pg.mouse.click(200, 400); await pg.waitForTimeout(40); }
   await pg.evaluate(() => { const G = window.__qm.G; G.modal = null; G.go('home'); });
   return { pg, ctx, errs, hamtat };

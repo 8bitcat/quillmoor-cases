@@ -50,6 +50,9 @@ export const EVENTS = {
     },
   },
 };
+// 1.2: de 13 övriga språken ur lang/<kod>/butik.json (event.name / .short / .long)
+{ const { butik } = await import('./butik-sprak.mjs');
+  for (const [kod, t] of Object.entries(butik())) EVENTS.marknaden.text[kod] = [t['event.name'], t['event.short'], t['event.long']]; }
 for (const [id, E] of Object.entries(EVENTS)) for (const [l, [a, b, c]] of Object.entries(E.text)) {
   if ([...a].length > 30 || [...b].length > 50 || [...c].length > 120) throw new Error(`${id} ${l}: för lång text (${[...a].length}/${[...b].length}/${[...c].length})`);
 }

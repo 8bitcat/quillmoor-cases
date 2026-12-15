@@ -12,6 +12,7 @@
 // Lagras: id, kod, smeknamn, språk, tidszon, pushkod, rang, streak, dagens resultat och när appen senast hördes av.
 // Hemligheter: APNS_KEY (Apples .p8), TEST_NYCKEL. Variabler: TEAM_ID, APNS_KEY_ID, TOPIC.
 import { DurableObject } from 'cloudflare:workers';
+import { PUSH } from './texter.js';
 
 const APPSTORE = 'https://apps.apple.com/app/id6846835917';
 const TILLATNA = new Set(['capacitor://localhost', 'https://quillmoor.8bitcat.io']);
@@ -48,7 +49,10 @@ const TEXT = {
     sv: () => 'Ny stadsdel öppen! Dimman har lättat över Marknaden: åtta nya fall, och det första är gratis.',
   },
 };
-const text = (typ, sprak, ...a) => (TEXT[typ][sprak] || TEXT[typ].en)(...a);
+// 1.2: de 13 övriga språken ur ./texter.js (byggs av tools/sprak.mjs bygg ur lang/<kod>/butik.json, {0} {1} fylls i här)
+const text = (typ, sprak, ...a) => { const m = PUSH[typ]?.[sprak]; return m ? m.replace(/\{(\d)\}/g, (_, i) => a[+i] ?? '') : (TEXT[typ][sprak] || TEXT[typ].en)(...a); };
+const SPRAK = ['en', 'sv', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'nb', 'da', 'fi', 'pl', 'tr', 'id', 'cs'];
+const sprakRen = (v) => { const k = String(v).toLowerCase().slice(0, 2); return SPRAK.includes(k) ? k : 'en'; };
 
 // ---------- tvätt av indata ----------
 const heltal = (v, min, max) => Math.max(min, Math.min(max, Math.round(+v || 0)));
@@ -221,7 +225,7 @@ export default {
     if (sok === '/reg') {
       const p = {
         namn: d.namn == null ? null : namnRen(d.namn) || null,
-        sprak: d.sprak == null ? null : String(d.sprak).toLowerCase().startsWith('sv') ? 'sv' : 'en',
+        sprak: d.sprak == null ? null : sprakRen(d.sprak),
         tz: d.tz == null ? null : tzRen(d.tz),
         rang: d.rang == null ? null : rangRen(d.rang),
         streak: d.streak == null ? null : heltal(d.streak, 0, 99999),

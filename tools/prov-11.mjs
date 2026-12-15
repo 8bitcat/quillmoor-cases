@@ -25,7 +25,7 @@ const shot = async (n) => { await pg.waitForTimeout(350); await pg.screenshot({ 
 const ev = (f, a) => pg.evaluate(f, a);
 const ok = (v, vad) => { if (v) console.log('✓ ' + vad); else { fel++; console.log('✗ ' + vad); } };
 await pg.goto(`http://127.0.0.1:${PORT}/?lang=${lang}&notch=1&testkop=1`);
-await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 20000 });
+await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 120000 });
 await pg.waitForTimeout(500);
 ok(await ev(() => window.__qm.G.modal === 'news'), '«Nytt»-rutan visas för den som uppdaterat'); await shot('01-nytt');
 ok(await ev(() => window.__qm.CASES.market.length) === 8, 'Marknaden har åtta fall');

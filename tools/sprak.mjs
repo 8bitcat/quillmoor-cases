@@ -103,7 +103,7 @@ async function koll(koder, bygg) {
         const v = t[r.id]; r.k = r.en;
         if (typeof v !== 'string' || !v.trim()) { saknas++; continue; }
         if (ph(v) !== ph(r.k)) { fel.push(`${del}: platshållare skiljer: «${r.k.slice(0, 50)}» → «${v.slice(0, 50)}»`); continue; }
-        const okand = del === 'butik' ? [] : [...new Set([...v].filter((ch) => ch !== ' ' && ch !== '\n' && !known(ch)))];
+        const okand = del === 'butik' ? [] : [...new Set([...v.replace(/\{\d\}/g, '')].filter((ch) => ch !== ' ' && ch !== '\n' && !known(ch)))];
         if (okand.length) { fel.push(`${del}: tecken saknas i typsnittet (${okand.join(' ')}): «${v.slice(0, 50)}»`); continue; }
         if (/\n/.test(v) !== /\n/.test(r.k)) varn.push(`${del}: radbrytning skiljer: «${r.k.slice(0, 40)}»`);
         if (del === 'butik' && [...v].length > r.max) { fel.push(`butik: ${r.id} är ${[...v].length} tecken (högst ${r.max}): «${v}»`); continue; }
@@ -123,6 +123,18 @@ async function koll(koder, bygg) {
     }
   }
   if (felTot) process.exitCode = 1;
+  if (bygg) serverTexter();
+}
+// serverns pushtexter (server/src/texter.js) ur lang/<kod>/butik.json – alla språk som har filen, inte bara de som byggdes nu
+function serverTexter() {
+  const ut = { van: {}, tillbaka: {}, nyhet: {} };
+  for (const kod of NYA) {
+    const fil = path.join(ROOT, 'lang', kod, 'butik.json'); if (!fs.existsSync(fil)) continue;
+    let t; try { t = JSON.parse(fs.readFileSync(fil, 'utf8')); } catch { continue; }
+    for (const typ of Object.keys(ut)) { const v = t['push.' + typ]; if (typeof v === 'string' && v.trim() && [...v].length <= 150) ut[typ][kod] = v.trim(); }
+  }
+  fs.writeFileSync(path.join(ROOT, 'server', 'src', 'texter.js'), `// Byggd av tools/sprak.mjs bygg ur lang/<kod>/butik.json (push.*) – ändra där och bygg om.\nexport const PUSH = ${JSON.stringify(ut, null, 1)};\n`);
+  console.log(`✓ server/src/texter.js: ${Object.keys(ut.van).length} språk`);
 }
 const koder = arg.filter((a) => !a.startsWith('--'));
 if (cmd === 'utdrag') await utdrag();

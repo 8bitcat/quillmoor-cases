@@ -5,8 +5,10 @@ import fs from 'fs'; import path from 'path'; import { fileURLToPath, pathToFile
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 globalThis.localStorage = { getItem: () => null, setItem() {} }; globalThis.location = { search: '' }; globalThis.window = {};
 const { ACH } = await import(pathToFileURL(path.join(ROOT, 'js/meta.js')));
-const two = (p) => ({ en: p[0], sv: p[1] });
-const lb = (id, referens, namn, max, enhet, enhetEtt) => ({ id, referens, namn: two(namn), format: 'INTEGER', sort: 'DESC', typ: 'BEST_SCORE', min: 1, max, enhet: two(enhet), enhetEtt: two(enhetEtt) });
+const { butik } = await import(pathToFileURL(path.join(ROOT, 'app/tools/butik-sprak.mjs')));
+const B = butik();   // 1.2: de 13 övriga språken ur lang/<kod>/butik.json
+const two = (p, id, pre = '') => ({ en: p[0], sv: p[1], ...Object.fromEntries(Object.entries(B).map(([kod, t]) => [kod, pre + t[id]])) });
+const lb = (id, referens, namn, max, enhet, enhetEtt) => ({ id, referens, namn: two(namn, `gc.lb.${id}.name`), format: 'INTEGER', sort: 'DESC', typ: 'BEST_SCORE', min: 1, max, enhet: two(enhet, `gc.lb.${id}.unit`, ' '), enhetEtt: two(enhetEtt, `gc.lb.${id}.unit1`, ' ') });
 const ut = {
   _om: 'Game Center för Quillmoor Cases. Byggs av tools/gc-bygg.mjs ur js/meta.js (ACH) – ändra där och bygg om. Läses av app/tools/asc-gamecenter.mjs (koll | allt). id blir vendorIdentifier quillmoor.<id>.',
   leaderboards: [
@@ -14,7 +16,7 @@ const ut = {
     lb('svit', 'Bästa svit (dagar i rad)', ['Longest Streak', 'Längsta sviten'], 5000, [' days', ' dagar'], [' day', ' dag']),
     lb('felfria', 'Felfria fall', ['Flawless Cases', 'Felfria fall'], 100000, [' cases', ' fall'], [' case', ' fall']),
   ],
-  achievements: ACH.map((a) => ({ id: a.id, referens: `${a.name[1]} (${a.id})`, poang: a.pts, dold: false, namn: two(a.name), fore: two(a.desc), efter: two(a.desc), bild: `gc/${a.id}.png` })),
+  achievements: ACH.map((a) => ({ id: a.id, referens: `${a.name[1]} (${a.id})`, poang: a.pts, dold: false, namn: two(a.name, `gc.ach.${a.id}.name`), fore: two(a.desc, `gc.ach.${a.id}.desc`), efter: two(a.desc, `gc.ach.${a.id}.desc`), bild: `gc/${a.id}.png` })),
 };
 const sum = ut.achievements.reduce((n, a) => n + a.poang, 0);
 if (sum > 1000) throw new Error(`poängsumman ${sum} är över 1000`);

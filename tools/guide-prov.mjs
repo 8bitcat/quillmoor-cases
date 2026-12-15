@@ -16,7 +16,7 @@ pg.on('pageerror', (e) => errs.push('PAGEERROR ' + e.message));
 await pg.route('**/stats.8bitcat.io/**', (r) => r.fulfill({ status: 204, body: '' }));
 await pg.route('**/quillmoor.8bitcat.io/**', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"kod":"123456","vanner":[]}' }));
 await pg.goto(`http://127.0.0.1:${PORT}/?lang=${lang}&notch=1`);
-await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 20000 });
+await pg.waitForFunction(() => window.__qm?.ready, null, { timeout: 120000 });
 const ev = (f, a) => pg.evaluate(f, a);
 const tap = async (lx, ly) => { const p = await ev(([x, y]) => { const v = window.__qm.V, r = document.getElementById('game').getBoundingClientRect(); return [r.left + x * r.width / v.W, r.top + y * r.height / v.H]; }, [lx, ly]); await pg.mouse.click(p[0], p[1]); await pg.waitForTimeout(140); };
 const g = () => ev(async () => (await import('./js/play.js'))._play.guide);

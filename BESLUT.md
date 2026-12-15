@@ -50,3 +50,14 @@ Rekommenderade val, tagna utan att fråga (uppdraget: «Fråga inte Carl, ta de 
 - **Guiden (grundregel 1c):** första fallet har nu en guide i sju steg där spelaren trycker på det som pekas ut (resten är nedtonat), med «Hoppa över» och «Visa guiden igen» i inställningarna. Prov: `node tools/guide-prov.mjs`.
 - **Inte gjort i 1.1:** 15 språk (spelet är fortfarande engelska + svenska: fallen är omkring 40 000 ord text, det blir en egen omgång), ny rang och nytt AI-ljud till Marknaden (miljöljuden från 1.0 återanvänds; ljud kan komma som självuppdatering via grafikkön).
 - **Inskickat 15 dec kl. 18:05:** 1.1 bygge 3, inskick c70e9faf (version + köpen market, starter, coats, lupps100 + 3 topplistor + 14 prestationer), AFTER_APPROVAL. TestFlight: IN_BETA_TESTING, Carl INSTALLED. Inskicket dröjde en timme eftersom ASC-nyckelns timkvot var slut (429); asc-app.mjs väntar nu per anrop och följer tornets paus.
+
+## 1.2 – 15 språk (15–16 dec 2026, Kontrolltornets «Bygg om och skicka in», grundregel 0)
+
+Rekommenderade val, tagna utan att fråga:
+- **Egen version 1.2**, eftersom 1.1 ligger hos Apple och inte ska dras tillbaka. 1.2 byggs och laddas upp till TestFlight nu; versionen skapas och skickas in i ASC så fort 1.1 är godkänd (Apple tillåter bara en version i taget).
+- **Språken:** en sv de fr es it pt (brasiliansk) nl nb da fi pl tr id cs. Spelet följer telefonens språk; kan bytas under Inställningar → Språk.
+- **Så är det byggt:** engelska och svenska står kvar som par i koden. De 13 nya språken är tabeller (engelsk text → översättning) i `js/lang/<kod>.js`, byggda av `node tools/sprak.mjs bygg` ur `lang/<kod>/*.json`. Saknas en rad visas den på engelska. Text som byggs ihop när spelet körs (alibin, bekännelser, dagens fall) går via mallar med {0} {1}, så att ordföljden kan ändras per språk.
+- **Typsnittet:** spelets eget pixeltypsnitt har fått alla accentbokstäver som de 15 språken behöver (sammansatta i kod, `node tools/font-prov.mjs` visar dem).
+- **Översättningen** gjordes av 13 egna agenter, en per språk, efter `docs/OVERSATTNING.md` (ton, ordlista först, längdgränser, namn och fakta i fallen ändras inte). Ingen ny kostnad.
+- **Butiken:** namn, undertitel, beskrivning, nyckelord, köpens namn, Game Center-texterna, händelsen och serverns pushtexter finns på alla 15 språk (`app/appstore-<kod>.md` och `lang/<kod>/butik.json`). Skärmbilderna tas om på varje språk (`node tools/storebilder.mjs nya`).
+- **Priser:** inga ändrade priser och inga nya köp i 1.2.
