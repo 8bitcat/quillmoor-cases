@@ -17,7 +17,7 @@ const HAR = path.dirname(fileURLToPath(import.meta.url)), STORE = path.join(HAR,
 const ISS = '08e19ca3-bbeb-4a09-8096-06f1e3eb6e4b', KID = '94H7H2CY53', APP = '6846835917';   // Quillmoor Cases
 const KEYFILE = 'C:/Users/palss/Downloads/AuthKey_94H7H2CY53.p8';
 const BILD = path.join(STORE, 'iap', 'granskning.jpg');   // butiken i spelet, iPhone 2208×1242 (tools/iap-bild.mjs)
-const REVIEW = 'Open the shop with the market-stall button in the bottom row of the start screen (the first case, about 3 minutes, must be finished once to reach the start screen). Detective License: unlocks every case file (The Harbor now, later districts when they are released), the archive of earlier daily cases (start screen, office button, Archive) and adds 3 magnifying glasses every week. Case File: The Harbor: 10 hand-made cases, opened from CASE FILES on the start screen, then The Harbor on the map. Pouch of Magnifying Glasses: 8 hints; a hint is used with the magnifying-glass button at the top right inside a case. Restore purchases is in the shop and in the settings.';
+const REVIEW = 'Open the shop with the market-stall button in the bottom row of the start screen (the first case, about 3 minutes, must be finished once to reach the start screen). The shop is a scrolling list. Detective License: unlocks every case file (The Harbor and The Market now, later districts when they are released), the archive of earlier daily cases and adds 3 magnifying glasses every week. Case File: The Harbor / Case File: The Market: hand-made cases, opened from the case files button on the start screen, then the district on the map (the first Market case is free). Pouch / Chest of Magnifying Glasses: 8 / 100 hints; a hint is used with the magnifying-glass button at the top right inside a case. Starter Kit: 6 hints and a teal coat for the player character; it is a one-time welcome offer shown for 72 hours after a solved case from the third session, and is listed in the shop during that time. Tailor\'s Trunk: three cosmetic coats for the player character, worn from the start screen: office button, Collections, Wardrobe. Restore purchases is in the shop and in the settings.';
 const key = fs.readFileSync(KEYFILE, 'utf8');
 const b64 = (o) => Buffer.from(typeof o === 'string' ? o : JSON.stringify(o)).toString('base64url');
 function jwt() {
@@ -49,6 +49,15 @@ const PRODUKTER = [
     'en-US': ['Case File: The Harbor', 'Ten hand-made cases by the quay'], sv: ['Fallmapp: Hamnen', 'Tio handgjorda fall vid kajen'] } },
   { sku: PFX + 'lupps8', typ: 'CONSUMABLE', usd: 1.99, loc: {
     'en-US': ['Pouch of Magnifying Glasses', '8 hints for when you are stuck'], sv: ['Luppask', '8 tips när du kört fast'] } },
+  // 1.1 (15 dec 2026): Marknaden. Priserna följer butiken: fallmappen som Hamnen ($2.99), startpaketet på lägsta nivån.
+  { sku: PFX + 'market', typ: 'NON_CONSUMABLE', usd: 2.99, loc: {
+    'en-US': ['Case File: The Market', 'Eight harder cases at the night market'], sv: ['Fallmapp: Marknaden', 'Åtta svårare fall på nattmarknaden'] } },
+  { sku: PFX + 'starter', typ: 'NON_CONSUMABLE', usd: 0.99, loc: {
+    'en-US': ['Starter Kit', '6 magnifying glasses and a teal coat'], sv: ['Startpaket', '6 luppar och en blågrön rock'] } },
+  { sku: PFX + 'coats', typ: 'NON_CONSUMABLE', usd: 1.99, loc: {
+    'en-US': ['Tailor\'s Trunk', 'Three coats for the night porter'], sv: ['Skräddarens koffert', 'Tre rockar till nattportiern'] } },
+  { sku: PFX + 'lupps100', typ: 'CONSUMABLE', usd: 19.99, loc: {
+    'en-US': ['Chest of Magnifying Glasses', '100 hints for when you are stuck'], sv: ['Luppkista', '100 tips när du kört fast'] } },
 ];
 for (const P of PRODUKTER) {
   P.namn = P.loc['en-US'][0];   // referensnamnet i App Store Connect

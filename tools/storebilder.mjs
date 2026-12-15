@@ -33,8 +33,11 @@ for (const lang of SPRAK) for (const enh of ENHETER) {
   const V = await ev(() => ({ ...window.__qm.V }));
   const tabY = V.H - V.bot - 15, tw = V.cw / 4, tab = (i) => tap(V.cx + tw * (i + 0.5), tabY);
   if (IAP) {
-    await skip(); await ev(() => { const q = window.__qm; q.S.seen.firstCase = 1; q.S.cur = null; q.G.go('home'); q.G.modal = 'shop'; q.G.mdata = {}; });
+    await skip(); await ev(() => { const q = window.__qm; q.S.seen.firstCase = 1; q.S.cur = null; q.S.ses = 3; q.S.offer = { t: Date.now() }; q.G.go('home'); q.G.modal = 'shop'; q.G.mdata = {}; });
     await pg.waitForTimeout(600); await pg.screenshot({ path: path.join(mapp, 'granskning.jpg'), type: 'jpeg', quality: 92 });
+    // 1.1: butiken är en rullista – en bild till med nedre delen (rockarna och kistan)
+    await pg.mouse.move(207, 560); await pg.mouse.down(); await pg.mouse.move(207, 400, { steps: 6 }); await pg.mouse.move(207, 160, { steps: 10 }); await pg.mouse.up(); await pg.waitForTimeout(900);
+    await pg.screenshot({ path: path.join(mapp, 'granskning-2.jpg'), type: 'jpeg', quality: 92 });
     console.log('✓ app/store/iap/granskning.jpg'); await pg.close(); continue;
   }
   // en spelare en bit in: några lösta fall, rang Spanare, en svit

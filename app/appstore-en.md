@@ -14,7 +14,7 @@ A cosy pixel detective mystery
 
 **Promotional Text**
 ```
-A new case every day in the lantern-lit town of Quillmoor. Search the scene, question three suspects, pin the threads on your board and name the culprit.
+New: the Market is open, with eight harder cases and four new townsfolk. Search the scene, question three suspects, pin the threads and name the culprit.
 ```
 
 **Description**
@@ -22,7 +22,7 @@ A new case every day in the lantern-lit town of Quillmoor. Search the scene, que
 Quillmoor Cases is a cosy pixel-art detective game. You are the night porter at the Inkhorn Inn, and the town keeps losing things: a pocket watch, a prize pumpkin, a whole pie. Every case takes three to five minutes and has exactly one answer.
 
 SEARCH THE SCENE
-Tap your way through hand-pixelled rooms and streets: the clock shop, the bakery, the library, the lantern-lit alley. Real clues glint in gold.
+Tap your way through hand-pixelled rooms and streets: the clock shop, the bakery, the library, the lantern-lit alley, the market stalls and the fortune teller's tent. Real clues glint in gold.
 
 QUESTION THE SUSPECTS
 Three townsfolk, three stories. Show them what you found and watch their faces. Every answer teaches you something for your notebook: who is left-handed, who wears small boots, who can never resist a peppermint.
@@ -37,11 +37,26 @@ A NEW CASE EVERY DAY
 The daily case is the same for everyone. Keep your streak, share your result without spoilers, and see how your friends did with a simple friend code. No account needed.
 
 A TOWN THAT REMEMBERS
-The same sixteen townsfolk return case after case, and everything you learn about them stays in your notebook. Rise from Apprentice to Master Detective, fill your office with trophies and follow the mystery of the anonymous notes.
+The same twenty townsfolk return case after case, and everything you learn about them stays in your notebook. Rise from Apprentice to Master Detective, fill your office with trophies and follow the mystery of the anonymous notes.
 
-Free: the eight cases of the Lantern Quarter and the daily case, forever. Optional one-time purchases unlock more case files. No ads, no subscriptions. English and Swedish.
+NEW: THE MARKET
+Eight harder cases among the stalls, where every suspect answers only one question. Four new townsfolk, eight curios hidden in the scenes, collections that reward you with new coats, missions, awards and Game Center leaderboards.
+
+Free: the eight cases of the Lantern Quarter, the first Market case and the daily case, forever. Optional one-time purchases unlock more case files. No ads, no subscriptions. English and Swedish.
 
 Made by 8bitcat.
+```
+
+**What's New**
+```
+The Market is open!
+
+• A new district: eight harder cases among the market stalls. The first one is free.
+• Four new townsfolk: the chandler, the umbrella maker, the fortune teller and the puppeteer.
+• Eight curios to find, and collections that reward you with new coats.
+• Missions, awards and Game Center leaderboards.
+• The Market Fair: gifts for every case you solve in the first ten days.
+• A hands-on guide for the first case.
 ```
 
 **Keywords**
@@ -66,19 +81,21 @@ https://8bitcat.github.io/quillmoor-cases/
 
 **Notes**
 ```
-1) No account or login. The app opens with the first case, "The Silent Clock" (about 3 minutes). After it you land on the start screen: the Inkhorn Inn at night. DAILY CASE opens today's case (the same for every player), CASE FILES opens the town map with the districts. The round buttons at the bottom: daily gift, your office (trophies and rank), the townsfolk notebook, friends, the shop and the settings.
+1) No account or login. The app opens with the first case, "The Silent Clock" (about 3 minutes). Then the start screen. DAILY CASE opens today's case (the same for every player), CASE FILES opens the town map with the districts. The round buttons at the bottom: daily gift, your office (trophies, collections and rank), missions and awards, friends, the shop and the settings. In the very first case a short hands-on guide points at each button to press; "Skip" is always available and the guide can be shown again from the settings.
 
-2) How to play a case (portrait): four tabs at the bottom. SCENE: tap objects in the room; clues glint in gold and are collected. QUESTIONING: pick one of the three suspects and show them a clue (two per suspect); the answer reveals a trait (boots, height, handedness, habit ...) that is written into your permanent notebook. BOARD: tap a clue, then a suspect, to pin a thread: gold = fits, red = contradiction. ACCUSE: pick the suspect and two clues that prove it, then tap ACCUSE. Only one suspect has no contradiction. A wrong accusation only costs a star. The magnifying glass at the top right is a hint (it reveals a missed clue or rules out one suspect).
+2) How to play a case (portrait): four tabs at the bottom. SCENE: tap objects in the room; clues glint in gold and are collected. QUESTIONING: pick a suspect and show them a clue; the answer reveals a trait (boots, height, handedness ...) kept in your notebook. BOARD: tap a clue, then a suspect, to pin a thread: gold = fits, red = contradiction. ACCUSE: pick the suspect and two clues that prove it, then tap ACCUSE. Only one suspect has no contradiction. A wrong accusation only costs a star. The magnifying glass at the top right is a hint.
 
-3) Purpose and audience: a cosy logic and deduction puzzle for all ages (4+). Every case is a small theft or mix-up in a friendly town (a missing pocket watch, a pie, a pumpkin). No violence, no crime scenes, no chat, no user generated content, no gambling.
+3) Purpose and audience: a cosy logic puzzle for all ages (4+). Every case is a small theft or mix-up in a friendly town. No violence, no chat, no user generated content, no gambling.
 
-4) In-app purchases (shop button on the start screen): Detective License (non-consumable: unlocks every case file now and later, the archive of earlier daily cases, and 3 magnifying glasses each week), Case File: The Harbor (non-consumable: 10 hand-made cases; reached from the map), Pouch of Magnifying Glasses (consumable: 8 hints). The 8 cases of the Lantern Quarter and the daily case are free forever. Restore purchases is in the shop and in the settings. The two districts marked with a padlock and fog on the map (Market, Castle Hill) are announced as coming later and cannot be bought.
+4) In-app purchases (shop button on the start screen): Detective License (non-consumable: unlocks every case file now and later, the archive of earlier daily cases, and 3 magnifying glasses each week), Case File: The Harbor (non-consumable: 10 hand-made cases; reached from the map), Pouch of Magnifying Glasses (consumable: 8 hints). New in 1.1: Case File: The Market (non-consumable: 8 harder cases; the first one is free; reached from the map: CASE FILES > The Market), Starter Pack (non-consumable, one-time: 6 magnifying glasses and a teal coat; offered in the shop for 72 hours from the third session), Coat Collection (non-consumable: three coats for your detective, worn from Office > Collections), Chest of Magnifying Glasses (consumable: 100 hints). The Detective License also unlocks the Market. The 8 cases of the Lantern Quarter, the first Market case and the daily case are free forever. Restore purchases is in the shop and in the settings. The district marked with a padlock and fog on the map (Castle Hill) is announced as coming later and cannot be bought.
 
-5) Friends: no accounts. Each install gets a random six-digit code and a nickname picked from a built-in list (e.g. "Brass Owl"); players cannot type names or messages. Adding a friend's code shows whether they solved today's case, with how many stars and hints. Data is stored on our own server quillmoor.8bitcat.io and removed on request from the settings ("Reset my code") or after long inactivity.
+5) Friends: no accounts. Each install gets a random six-digit code and a nickname picked from a built-in list (e.g. "Brass Owl"); players cannot type names or messages. Adding a friend's code shows whether they solved today's case, with how many stars and hints. Stored on our server quillmoor.8bitcat.io; removed from the settings ("Reset my code").
 
-6) Notifications: the game asks for permission only after the first solved case, with its own explanation first. Local reminders (a new daily case, streak about to end) at most twice a day, never at night. If allowed, the push token, language and time zone are sent to quillmoor.8bitcat.io, which sends "a friend solved today's case" (at most one per day) and one come-back message after 3 and 7 days without play. Turned off in the settings.
+6) Notifications: the game asks for permission only after the first solved case, with its own explanation first. Local reminders at most twice a day, never at night. If allowed, the push token, language and time zone are sent to quillmoor.8bitcat.io, which sends "a friend solved today's case" (at most one per day) and rare come-back messages. Turned off in the settings.
 
-7) Data: we do not track. No ATT, IDFA or ad/analytics SDK. Anonymous usage statistics (a random install id, app version and a few game events) go to our own server stats.8bitcat.io; declared in App Privacy. Game updates (HTML/JS content only) are checked at https://8bitcat.github.io/quillmoor-cases/version.json. Apple's rating prompt may appear after a good moment (a flawless case or a streak), at the earliest after 3 days of play, never from a button; "Rate the game" in the settings opens the App Store review page.
+7) Data: we do not track. No ATT, IDFA or ad/analytics SDK. Anonymous usage statistics (a random install id, app version and a few game events) go to our own server stats.8bitcat.io; declared in App Privacy. Game updates (HTML/JS content only) are checked at https://8bitcat.github.io/quillmoor-cases/version.json.
 
-8) Regional differences: none. English and Swedish, following the device language. Not offered in China mainland. Third-party content: none; all art, characters, names, music and code are original (8bitcat).
+8) Game Center (new in 1.1): three leaderboards (rank points, longest streak, flawless cases) and 14 achievements. The player is signed in quietly at start if Game Center is on; the game is fully playable without it. Settings > Game Center opens the dashboard. The Market Fair is an in-game event that runs for ten days from the first start of 1.1: every solved case gives a small gift (hints), nothing is sold in it.
+
+9) Regional differences: none. English and Swedish, following the device language. Not offered in China mainland. All content is original (8bitcat).
 ```

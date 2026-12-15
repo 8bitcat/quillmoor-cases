@@ -1,0 +1,336 @@
+{
+  "_om": "Game Center för Quillmoor Cases. Byggs av tools/gc-bygg.mjs ur js/meta.js (ACH) – ändra där och bygg om. Läses av app/tools/asc-gamecenter.mjs (koll | allt). id blir vendorIdentifier quillmoor.<id>.",
+  "leaderboards": [
+    {
+      "id": "rang",
+      "referens": "Rangpoäng",
+      "namn": {
+        "en": "Rank Points",
+        "sv": "Rangpoäng"
+      },
+      "format": "INTEGER",
+      "sort": "DESC",
+      "typ": "BEST_SCORE",
+      "min": 1,
+      "max": 1000000,
+      "enhet": {
+        "en": " points",
+        "sv": " poäng"
+      },
+      "enhetEtt": {
+        "en": " point",
+        "sv": " poäng"
+      }
+    },
+    {
+      "id": "svit",
+      "referens": "Bästa svit (dagar i rad)",
+      "namn": {
+        "en": "Longest Streak",
+        "sv": "Längsta sviten"
+      },
+      "format": "INTEGER",
+      "sort": "DESC",
+      "typ": "BEST_SCORE",
+      "min": 1,
+      "max": 5000,
+      "enhet": {
+        "en": " days",
+        "sv": " dagar"
+      },
+      "enhetEtt": {
+        "en": " day",
+        "sv": " dag"
+      }
+    },
+    {
+      "id": "felfria",
+      "referens": "Felfria fall",
+      "namn": {
+        "en": "Flawless Cases",
+        "sv": "Felfria fall"
+      },
+      "format": "INTEGER",
+      "sort": "DESC",
+      "typ": "BEST_SCORE",
+      "min": 1,
+      "max": 100000,
+      "enhet": {
+        "en": " cases",
+        "sv": " fall"
+      },
+      "enhetEtt": {
+        "en": " case",
+        "sv": " fall"
+      }
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first_case",
+      "referens": "Nattportier (first_case)",
+      "poang": 20,
+      "dold": false,
+      "namn": {
+        "en": "Night Porter",
+        "sv": "Nattportier"
+      },
+      "fore": {
+        "en": "Solve your first case.",
+        "sv": "Lös ditt första fall."
+      },
+      "efter": {
+        "en": "Solve your first case.",
+        "sv": "Lös ditt första fall."
+      },
+      "bild": "gc/first_case.png"
+    },
+    {
+      "id": "lantern_done",
+      "referens": "Lyktorna tända (lantern_done)",
+      "poang": 60,
+      "dold": false,
+      "namn": {
+        "en": "Lanterns Lit",
+        "sv": "Lyktorna tända"
+      },
+      "fore": {
+        "en": "Solve every case in the Lantern Quarter.",
+        "sv": "Lös alla fall i Lyktkvarteren."
+      },
+      "efter": {
+        "en": "Solve every case in the Lantern Quarter.",
+        "sv": "Lös alla fall i Lyktkvarteren."
+      },
+      "bild": "gc/lantern_done.png"
+    },
+    {
+      "id": "harbor_done",
+      "referens": "Hamnens mästare (harbor_done)",
+      "poang": 90,
+      "dold": false,
+      "namn": {
+        "en": "Harbor Master",
+        "sv": "Hamnens mästare"
+      },
+      "fore": {
+        "en": "Solve every case in the Harbor.",
+        "sv": "Lös alla fall i Hamnen."
+      },
+      "efter": {
+        "en": "Solve every case in the Harbor.",
+        "sv": "Lös alla fall i Hamnen."
+      },
+      "bild": "gc/harbor_done.png"
+    },
+    {
+      "id": "market_done",
+      "referens": "Ärliga vågar (market_done)",
+      "poang": 100,
+      "dold": false,
+      "namn": {
+        "en": "Honest Scales",
+        "sv": "Ärliga vågar"
+      },
+      "fore": {
+        "en": "Solve every case at the Market.",
+        "sv": "Lös alla fall på Marknaden."
+      },
+      "efter": {
+        "en": "Solve every case at the Market.",
+        "sv": "Lös alla fall på Marknaden."
+      },
+      "bild": "gc/market_done.png"
+    },
+    {
+      "id": "market_flawless",
+      "referens": "Inte en tråd fel (market_flawless)",
+      "poang": 60,
+      "dold": false,
+      "namn": {
+        "en": "Not a Thread Wrong",
+        "sv": "Inte en tråd fel"
+      },
+      "fore": {
+        "en": "Solve a Market case flawlessly.",
+        "sv": "Lös ett fall på Marknaden felfritt."
+      },
+      "efter": {
+        "en": "Solve a Market case flawlessly.",
+        "sv": "Lös ett fall på Marknaden felfritt."
+      },
+      "bild": "gc/market_flawless.png"
+    },
+    {
+      "id": "flawless5",
+      "referens": "Skarpa ögon (flawless5)",
+      "poang": 50,
+      "dold": false,
+      "namn": {
+        "en": "Sharp Eyes",
+        "sv": "Skarpa ögon"
+      },
+      "fore": {
+        "en": "Solve 5 cases flawlessly.",
+        "sv": "Lös 5 fall felfritt."
+      },
+      "efter": {
+        "en": "Solve 5 cases flawlessly.",
+        "sv": "Lös 5 fall felfritt."
+      },
+      "bild": "gc/flawless5.png"
+    },
+    {
+      "id": "flawless20",
+      "referens": "Guldsigillet (flawless20)",
+      "poang": 100,
+      "dold": false,
+      "namn": {
+        "en": "Gold Seal",
+        "sv": "Guldsigillet"
+      },
+      "fore": {
+        "en": "Solve 20 cases flawlessly.",
+        "sv": "Lös 20 fall felfritt."
+      },
+      "efter": {
+        "en": "Solve 20 cases flawlessly.",
+        "sv": "Lös 20 fall felfritt."
+      },
+      "bild": "gc/flawless20.png"
+    },
+    {
+      "id": "streak7",
+      "referens": "En vecka av knackningar (streak7)",
+      "poang": 60,
+      "dold": false,
+      "namn": {
+        "en": "A Week of Knocks",
+        "sv": "En vecka av knackningar"
+      },
+      "fore": {
+        "en": "Solve the daily case 7 days in a row.",
+        "sv": "Lös dagens fall 7 dagar i rad."
+      },
+      "efter": {
+        "en": "Solve the daily case 7 days in a row.",
+        "sv": "Lös dagens fall 7 dagar i rad."
+      },
+      "bild": "gc/streak7.png"
+    },
+    {
+      "id": "streak30",
+      "referens": "Lyktan slocknar aldrig (streak30)",
+      "poang": 100,
+      "dold": false,
+      "namn": {
+        "en": "Lantern Never Out",
+        "sv": "Lyktan slocknar aldrig"
+      },
+      "fore": {
+        "en": "Solve the daily case 30 days in a row.",
+        "sv": "Lös dagens fall 30 dagar i rad."
+      },
+      "efter": {
+        "en": "Solve the daily case 30 days in a row.",
+        "sv": "Lös dagens fall 30 dagar i rad."
+      },
+      "bild": "gc/streak30.png"
+    },
+    {
+      "id": "daily10",
+      "referens": "Stamgäst på Bläckhornet (daily10)",
+      "poang": 50,
+      "dold": false,
+      "namn": {
+        "en": "Regular at the Inkhorn",
+        "sv": "Stamgäst på Bläckhornet"
+      },
+      "fore": {
+        "en": "Solve 10 daily cases.",
+        "sv": "Lös 10 dagsfall."
+      },
+      "efter": {
+        "en": "Solve 10 daily cases.",
+        "sv": "Lös 10 dagsfall."
+      },
+      "bild": "gc/daily10.png"
+    },
+    {
+      "id": "daily50",
+      "referens": "Hela stans samtalsämne (daily50)",
+      "poang": 100,
+      "dold": false,
+      "namn": {
+        "en": "Talk of the Town",
+        "sv": "Hela stans samtalsämne"
+      },
+      "fore": {
+        "en": "Solve 50 daily cases.",
+        "sv": "Lös 50 dagsfall."
+      },
+      "efter": {
+        "en": "Solve 50 daily cases.",
+        "sv": "Lös 50 dagsfall."
+      },
+      "bild": "gc/daily50.png"
+    },
+    {
+      "id": "curios_all",
+      "referens": "Skata (curios_all)",
+      "poang": 70,
+      "dold": false,
+      "namn": {
+        "en": "Magpie",
+        "sv": "Skata"
+      },
+      "fore": {
+        "en": "Find all eight curios at the Market.",
+        "sv": "Hitta alla åtta kuriosa på Marknaden."
+      },
+      "efter": {
+        "en": "Find all eight curios at the Market.",
+        "sv": "Hitta alla åtta kuriosa på Marknaden."
+      },
+      "bild": "gc/curios_all.png"
+    },
+    {
+      "id": "folk_all",
+      "referens": "Känner alla (folk_all)",
+      "poang": 60,
+      "dold": false,
+      "namn": {
+        "en": "Knows Everyone",
+        "sv": "Känner alla"
+      },
+      "fore": {
+        "en": "Fill in every note about the townsfolk.",
+        "sv": "Fyll i alla anteckningar om stadsborna."
+      },
+      "efter": {
+        "en": "Fill in every note about the townsfolk.",
+        "sv": "Fyll i alla anteckningar om stadsborna."
+      },
+      "bild": "gc/folk_all.png"
+    },
+    {
+      "id": "rank_master",
+      "referens": "Mästerdetektiv (rank_master)",
+      "poang": 80,
+      "dold": false,
+      "namn": {
+        "en": "Master Detective",
+        "sv": "Mästerdetektiv"
+      },
+      "fore": {
+        "en": "Reach the highest rank.",
+        "sv": "Nå den högsta rangen."
+      },
+      "efter": {
+        "en": "Reach the highest rank.",
+        "sv": "Nå den högsta rangen."
+      },
+      "bild": "gc/rank_master.png"
+    }
+  ]
+}
