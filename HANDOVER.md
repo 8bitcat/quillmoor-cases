@@ -1,5 +1,14 @@
 # Överlämning – Quillmoor Cases
 
+## LJUDET PÅ IPHONE (16 dec 2026, superprio) – 1.0.2 är ute som självuppdatering
+
+- **Ute nu:** spelversion **1.0.2 «Ljudet spelas nu på iPhone»** (tagg `v1.0.2`, commit `e21718b`), släppt från den publicerade 1.0.1-linjen, inte från main. Pages visar 1.0.2 och paketets sha256 stämmer (`9a8bbc62…6075f`). Appen 1.0 (bygge 2) hämtar den vid nästa start och byter efter en omstart.
+- **Varför inte `slapp.mjs`:** det skriptet pushar main, och main innehåller 1.1/1.2 som inte får publiceras förrän Apple har godkänt 1.1. Släppet gjordes för hand i en worktree från `origin/main` och pushades som `main`. Det är sedan inlagt i lokala main (`9d00dcf`), så nästa push går rakt fram.
+- **origin/main = 1.0.2. Lokala main ligger före (1.1 + 1.2) och är fortfarande inte pushad.**
+- **VIKTIGT för 1.1:** bygge 3 (hos Apple, dras inte tillbaka) byggdes före rättningen och har ljudfelet inbyggt. Släpp därför **`node tools/slapp.mjs 1.1.1 "…"`** (inte 1.1.0) när 1.1 är godkänd: appen hämtar bara en version som är nyare än den inbyggda 1.1.0. Men main är nu 1.2.0 med halvfärdiga språk. Är 1.2 inte klar då, släpp 1.1.1 från commit `6368d8d` (1.1 + ljudrättningen) på samma sätt som 1.0.2. Bygget av 1.2 får rättningen av sig självt.
+- **Prov:** `node tools/ljud-prov.mjs` låtsas att filservern svarar ljudfiler med status 0 och kräver att alla avkodas (34 av 34; utan rättningen 0 och underkänt). `play-test` 31 fall utan fel på main (ett varv gav «1 fel», nästa varv 0 – ostadigt, se punkt 4 nedan).
+- **Inte gjort:** ingen har lyssnat på en riktig iPhone. Öppna appen, stäng den, öppna igen (versionsraden ska visa 1.0.2) och lyssna på musik och tryckljud.
+
 ## PAUSAD 15 dec 2026 kl. 22:30 – mitt i 1.2 «15 språk» (tornet: mappen flyttas till C:)
 
 **1.1 bygge 3 ligger hos Apple** (inskick c70e9faf, WAITING_FOR_REVIEW, AFTER_APPROVAL). Dra inte tillbaka den.
@@ -44,7 +53,7 @@ Filerna de hann skriva ligger kvar i `lang/<kod>/` och är committade. Varje spr
 - Källfel: i fall m7 väger Nells pund 13 uns, i m1/m2 14. Kontrollera `js/cases/market.js`.
 
 ### Kvar från 1.1 när Apple godkänt
-`git push` + `node tools/slapp.mjs 1.1.0 "Marknaden är öppen"`, `node tools/nyhet-push.mjs start`, händelsen `asc-event.mjs skapa marknaden --start <datum>` + `skicka marknaden`. Tomt inskicksutkast 8c0f7442 ligger kvar i ASC.
+`git push` + `node tools/slapp.mjs 1.1.1 "Marknaden är öppen"` (1.1.1, se ljudavsnittet överst), `node tools/nyhet-push.mjs start`, händelsen `asc-event.mjs skapa marknaden --start <datum>` + `skicka marknaden`. Tomt inskicksutkast 8c0f7442 ligger kvar i ASC.
 OBS: `app/appstore.md` och `appstore-en.md` beskriver nu 1.2. Blir 1.1 avslagen, kör inte `asc-app.mjs version` mot 1.1 utan att läsa dem först.
 
 ---
@@ -69,7 +78,7 @@ OBS: `app/appstore.md` och `appstore-en.md` beskriver nu 1.2. Blir 1.1 avslagen,
 ## Väntar
 - **Apples granskning av 1.1.** Dra inte tillbaka inskicket. Läget: `node app/tools/asc-app.mjs inskick`.
 - **När Apple har godkänt 1.1 och den är ute:**
-  1. `git push` och `node tools/slapp.mjs 1.1.0 "Marknaden är öppen"` (webben, `live.json`, självuppdateringen).
+  1. `git push` och `node tools/slapp.mjs 1.1.1 "Marknaden är öppen"` (1.1.1, inte 1.1.0: bygge 3 har ljudfelet inbyggt) (webben, `live.json`, självuppdateringen).
   2. `node tools/nyhet-push.mjs start` (pushen «Nytt kvarter öppet!» till dem som slutat spela).
   3. Händelsen: `node app/tools/asc-event.mjs skapa marknaden --start <dagen 1.1 är ute>` och `skicka marknaden`.
 

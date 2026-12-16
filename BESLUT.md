@@ -61,3 +61,6 @@ Rekommenderade val, tagna utan att fråga:
 - **Översättningen** gjordes av 13 egna agenter, en per språk, efter `docs/OVERSATTNING.md` (ton, ordlista först, längdgränser, namn och fakta i fallen ändras inte). Ingen ny kostnad.
 - **Butiken:** namn, undertitel, beskrivning, nyckelord, köpens namn, Game Center-texterna, händelsen och serverns pushtexter finns på alla 15 språk (`app/appstore-<kod>.md` och `lang/<kod>/butik.json`). Skärmbilderna tas om på varje språk (`node tools/storebilder.mjs nya`).
 - **Priser:** inga ändrade priser och inga nya köp i 1.2.
+
+## 16 dec, ljudet på iPhone (superprio, Carl: «ljudet fungerar inte»)
+- **Självuppdatering 1.0.2 «Ljudet spelas nu på iPhone» är ute** (e21718b, v1.0.2). Rekommenderat val: släppt från den publicerade 1.0.1-linjen i stället för main, så att 1.1/1.2 inte publiceras före Apples godkännande. 1.1 bygge 3 ligger kvar i granskning och har felet inbyggt; den rättas med självuppdatering 1.1.1 direkt efter godkännandet. Inget nytt bygge, ingen ny kostnad. Nytt prov: `tools/ljud-prov.mjs` (status 0). Ingen har lyssnat på telefon än.
