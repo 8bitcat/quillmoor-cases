@@ -140,3 +140,13 @@ old sea map = velha carta náutica · blue teapot = bule azul.
 ## Medidas
 
 Libras, onças e stone viram quilos e gramas (números coerentes dentro de cada caso).
+
+### Casos do Mercado (m1–m8)
+
+- pound = meio quilo (rótulo: 500 g); 14 oz = 440 g, 15 oz = 470 g, 13 oz = 410 g; half-pound weight = peso de um quarto
+  de quilo; quarter-pound = peso de 125 gramas; half a stone = três quilos; seven stone = 45 quilos; eleven stone four = 72 quilos.
+- Dinheiro: shilling = xelim, penny = centavo, ha'penny = meio centavo. A féria = takings.
+- scales = balança, weights = pesos, the Weighing = a Pesagem, Weighing Carpet = Tapete da Pesagem, platform = tablado,
+  Town Standard = o Padrão da Cidade, Market Warden = fiscal do Mercado, gingerbread = pão de mel, bun = pãozinho,
+  Mr Punch = Sr. Polichinelo, umbrella rib = vareta, awning = toldo, cashbox = caixa de dinheiro, Ace of Coins = Ás de Ouros.
+- Tratamentos: Tilda «querido», Bram «amigo», Fenna «meu bem», Nell «MEU FILHO», Oskar «meu jovem».

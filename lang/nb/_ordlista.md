@@ -116,3 +116,13 @@ regattamedalje, weathervane = værhane, shop bell = butikkbjelle, sea map = sjø
 ## Mål og vekt
 
 Pounds, ounces og stone er regnet om til kilo og gram (1 pound ≈ et halvt kilo), med samme tall gjennom hele saken.
+
+### Markedssakene (m1–m8)
+
+- pound = et halvt kilo (halvkiloslodd, merket 500 g); 14 oz = 440 g, 15 oz = 470 g, 13 oz = 410 g; half-pound weight =
+  kvartkiloslodd; quarter-pound = 125-gramslodd; half a stone = tre kilo; seven stone = 45 kilo; eleven stone four = 72 kilo.
+- Penger: shilling = skilling, penny = øre, ha'penny = halvøre.
+- scales = vekt (vekta), weights = lodd, the Weighing = Veiingen, Weighing Carpet = veieteppet, platform = (veie)plattformen,
+  Town Standard = Bynormalen, Market Warden = markedsvokter, gingerbread = pepperkake, bun = bolle, Mr Punch = herr Kasper,
+  umbrella rib = spile, awning = markise, cashbox = pengeskrin, Ace of Coins = myntess.
+- Tiltale: Tilda «kjære deg», Bram «min venn», Fenna «vennen», Oskar «unge mann».

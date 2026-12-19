@@ -101,3 +101,16 @@ old sea map – alte Seekarte · blue teapot – blaue Teekanne
 
 Pfund/Unzen/Stone werden in Kilo und Gramm umgerechnet; innerhalb eines Falls bleiben die Zahlen stimmig
 (Einzelheiten siehe Ende der Datei, sobald die Marktfälle übersetzt sind).
+
+### Marktfälle (m1–m8)
+
+- pound → **Pfund** (das deutsche Pfund, 500 g; „ein Pfund ist kein Pfund“ bleibt so erhalten). Auf Etiketten: 500 g.
+- ounces → Gramm: 14 oz = 440 g, 15 oz = 470 g, 13 oz = 410 g.
+- half-pound / quarter-pound weight → Halbpfundgewicht / Viertelpfundgewicht (Viertelpfund).
+- stone → Kilo: half a stone = drei Kilo, seven stone = 45 Kilo, eleven stone four = 72 Kilo.
+- Geld: shilling = Schilling, penny = Penny (Pl. Pennys, als Betrag „zwei Pence“), ha'penny = halber Penny.
+- scales = Waage, weights = Gewichte, beam = Waagbalken, the Weighing = das Wiegen, Weighing Carpet = Wiegeteppich,
+  Weighing platform = Wiegepodest, Town Standard = das Stadtnormal, Market Warden = Marktaufseherin.
+- gingerbread = Lebkuchen, bun = Brötchen (saffron buns = Safranbrötchen), Mr Punch = Herr Kasper,
+  umbrella rib = Strebe, awning = Markise, spice box = Gewürzkasten, cashbox = (Geld-)Kassette, Ace of Coins = Münz-Ass.
+- Anreden: Tilda „Liebes“, Bram „mein Freund“, Fenna „Schätzchen“, Nell „HERZCHEN“, Oskar „junger Mann“.
