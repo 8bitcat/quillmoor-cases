@@ -64,3 +64,8 @@ Rekommenderade val, tagna utan att fråga:
 
 ## 16 dec, ljudet på iPhone (superprio, Carl: «ljudet fungerar inte»)
 - **Självuppdatering 1.0.2 «Ljudet spelas nu på iPhone» är ute** (e21718b, v1.0.2). Rekommenderat val: släppt från den publicerade 1.0.1-linjen i stället för main, så att 1.1/1.2 inte publiceras före Apples godkännande. 1.1 bygge 3 ligger kvar i granskning och har felet inbyggt; den rättas med självuppdatering 1.1.1 direkt efter godkännandet. Inget nytt bygge, ingen ny kostnad. Nytt prov: `tools/ljud-prov.mjs` (status 0). Ingen har lyssnat på telefon än.
+
+## 19 dec, apprapporten (Carl 17 dec: «gör den för de appar som inte fått den.. och genomför allt den kommer fram till»)
+- **Apprapporten är klar:** https://kingensdator.taildec823.ts.net/rapport/quillmoor-cases/ (fem flikar, 36 förslag, 34 som självuppdatering). Ingen kod i appen ändrades för rapporten. Underlag och skript: `D:\GamesProjects\kontrolltorn\app\rapporter\_verktyg\quillmoor\`.
+- **Rekommenderade val:** rapporten granskar koden som blir 1.2. Slottsbacken (ny stadsdel) står som text utan ruta, eftersom den kräver nya scener. Inget pris ändras och inga betalda annonser föreslås. Namnbytet till «Whodunit: Detective Puzzle» (NAMNVAL: ja) ligger först i försäljningslistan och görs med 1.2.
+- **1.1 är ute sedan 18 dec** (READY_FOR_DISTRIBUTION, alla köp godkända). Självuppdatering 1.1.1 med ljudrättningen ska därför släppas nu.
