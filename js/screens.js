@@ -721,7 +721,21 @@ M.lang = (c) => {
     button(c, x, y, bw, 22, LANG_NAMES[l], () => { if (l === LANG) { G.modal = 'settings'; return; } setLang(l).then((ok) => { if (ok) { G.st8('sprak_' + l); G.modal = 'settings'; } else say1(L(['Could not load the language.', 'Kunde inte ladda språket.']), 'bad'); }); }, { kind: l === LANG ? 'gold' : 'parch' });
   });
 };
-M.news = (c) => {
+M.news = (c, d) => {
+  if (d?.v === 12) {   // 1.2: det som kom ur apprapporten
+    const r = modal(c, 236, 262, L(['New in Quillmoor', 'Nytt i Quillmoor']), G.close);
+    const rows = [
+      ['door', ['One more case: a practice case when today\'s case is solved.', 'Ett fall till: ett övningsfall när dagens fall är löst.']],
+      ['lock', ['The first case in the Harbor is free, and yesterday\'s daily case too.', 'Första fallet i Hamnen är gratis, och gårdagens dagsfall också.']],
+      ['archive', ['A calendar of your daily cases in the office.', 'En kalender över dina dagsfall på kontoret.']],
+      ['flame', ['Hard daily cases: switch it on in the settings.', 'Svåra dagsfall: slå på det i inställningarna.']],
+      ['medal', ['New ranks beyond Master Detective.', 'Nya ranger efter Mästerdetektiv.']],
+    ];
+    let y = r.y + 4;
+    for (const [ic, tx] of rows) { icon(c, ic, r.x + 4, y + 1); y += Math.max(2, para(c, L(tx), r.x + 26, y, r.w - 30, { color: PAL.night1 })) * LINE + 5; }
+    button(c, r.x + 16, r.y + r.h - 29, r.w - 32, 27, 'OK', G.close, { kind: 'gold' });
+    return;
+  }
   const r = modal(c, 236, 300, L(['New in Quillmoor', 'Nytt i Quillmoor']), G.close);
   const st = img(assets.ui.event_stamp); if (st) c.drawImage(st, Math.round(r.x + r.w / 2 - 16), r.y);
   text(c, L(['The Market is open!', 'Marknaden är öppen!']), r.x + r.w / 2, r.y + 36, { align: 'c', color: PAL.red3 });

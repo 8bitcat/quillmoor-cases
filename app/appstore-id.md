@@ -49,11 +49,13 @@ Dibuat oleh 8bitcat.
 
 **What's New**
 ```
-Quillmoor kini berbicara dalam 15 bahasa.
+Quillmoor kini berbicara dalam 15 bahasa, dan setiap hari ada lebih banyak yang bisa dilakukan.
 
-• Seluruh game, ke-26 kasus dan kasus harian, dalam bahasa Inggris, Swedia, Jerman, Prancis, Spanyol, Italia, Portugis, Belanda, Norwegia, Denmark, Finlandia, Polandia, Turki, Indonesia, dan Ceko.
-• Pilih bahasamu di pengaturan. Pada awalnya game mengikuti bahasa ponselmu.
-• Perbaikan kecil di sekitar Pasar.
+• Seluruh permainan dalam 15 bahasa. Pilih bahasamu di pengaturan.
+• Satu kasus lagi: kasus latihan baru saat kasus hari ini sudah beres.
+• Kasus pertama di Pelabuhan gratis, begitu juga kasus harian kemarin.
+• Kalender kasus harianmu, mode sulit, dan pangkat baru di atas Detektif Ulung.
+• Panduan yang lebih singkat, tombol yang lebih besar, dan jawaban yang jelas saat tuduhanmu salah.
 ```
 
 **Keywords**

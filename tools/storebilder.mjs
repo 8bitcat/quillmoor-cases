@@ -69,10 +69,28 @@ for (const lang of SPRAK) for (const enh of ENHETER) {
   await bild();
   // 5. fallet löst
   await ev(async () => { const m = await import('./js/play.js'); m._play.finish(); });
-  await pg.waitForTimeout(1600); await bild();
+  await pg.waitForTimeout(3200); await bild();
   // 6. stadskartan
   await ev(() => { const q = window.__qm; q.G.modal = null; q.G.go('map'); });
   await bild();
+  // 1.2: första bilden får en rubrik som säger vad spelet är (i spelets eget typsnitt). Bilden under är samma skärmbild.
+  const RUB = { en: ['Solve a new case', 'every day'], sv: ['Lös ett nytt fall', 'varje dag'] }[lang];
+  if (RUB && !IAP) {
+    const fil = path.join(mapp, `${enh}-1.png`), b64 = fs.readFileSync(fil).toString('base64');
+    const ut = await ev(async ([b64, a, b, klipp]) => {
+      const { text } = await import('./js/font.js');
+      const im = new Image(); im.src = 'data:image/png;base64,' + b64; await im.decode();
+      const W = im.width, H = im.height, k = document.createElement('canvas'); k.width = W; k.height = H;
+      const c = k.getContext('2d'); c.fillStyle = '#12111f'; c.fillRect(0, 0, W, H);
+      const sc = Math.round(W / 130), t = document.createElement('canvas'); t.width = Math.ceil(W / sc); t.height = 30;
+      const tc = t.getContext('2d'); text(tc, a, t.width / 2, 4, { align: 'c', color: '#f2b134' }); text(tc, b, t.width / 2, 17, { align: 'c', color: '#fff8ec' });
+      const y0 = Math.round(H * 0.03); c.imageSmoothingEnabled = false; c.drawImage(t, 0, y0, t.width * sc, t.height * sc);
+      const top = y0 + t.height * sc + Math.round(H * 0.01), sy = Math.round(H * klipp), s = (H - top) / (H - sy), w2 = Math.round(W * s);
+      c.imageSmoothingEnabled = true; c.imageSmoothingQuality = 'high'; c.drawImage(im, 0, sy, W, H - sy, Math.round((W - w2) / 2), top, w2, H - top);
+      return k.toDataURL('image/png').split(',')[1];
+    }, [b64, RUB[0], RUB[1], enh === 'ipad' ? 0 : 0.055]);
+    fs.writeFileSync(fil, Buffer.from(ut, 'base64'));
+  }
   console.log(`✓ ${lang} ${enh}: ${n} bilder`);
   await pg.close();
 }

@@ -49,11 +49,13 @@ Créé par 8bitcat.
 
 **What's New**
 ```
-Quillmoor parle maintenant 15 langues.
+Quillmoor parle désormais 15 langues, et il y a plus à faire chaque jour.
 
-• Tout le jeu, les 26 affaires et l'affaire du jour, en anglais, suédois, allemand, français, espagnol, italien, portugais, néerlandais, norvégien, danois, finnois, polonais, turc, indonésien et tchèque.
-• Choisis ta langue dans les réglages. Au départ, le jeu suit la langue de ton téléphone.
-• Petites corrections autour du Marché.
+• Tout le jeu en 15 langues. Choisis la tienne dans les réglages.
+• Encore une affaire : une nouvelle affaire d'exercice une fois l'affaire du jour résolue.
+• La première affaire du Port est offerte, et l'affaire du jour d'hier aussi.
+• Un calendrier de tes affaires du jour, un mode difficile et de nouveaux rangs au-delà de Maître détective.
+• Un guide plus court, des boutons plus grands et une réponse claire quand une accusation est fausse.
 ```
 
 **Keywords**

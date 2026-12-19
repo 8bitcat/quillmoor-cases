@@ -49,11 +49,13 @@ Lavet af 8bitcat.
 
 **What's New**
 ```
-Quillmoor taler nu 15 sprog.
+Quillmoor taler nu 15 sprog, og der er mere at lave hver dag.
 
-• Hele spillet, alle 26 sager og dagens sag, på engelsk, svensk, tysk, fransk, spansk, italiensk, portugisisk, hollandsk, norsk, dansk, finsk, polsk, tyrkisk, indonesisk og tjekkisk.
-• Vælg dit sprog i indstillingerne. Til at begynde med følger spillet din telefon.
-• Mindre rettelser omkring Markedet.
+• Hele spillet på 15 sprog. Vælg dit i indstillingerne.
+• En sag mere: en frisk øvelsessag, når dagens sag er løst.
+• Den første sag i Havnen er gratis, og det er gårsdagens sag også.
+• En kalender over dagens sager, en svær tilstand og nye range efter Mesterdetektiv.
+• En kortere guide, større knapper og et klart svar, når en anklage er forkert.
 ```
 
 **Keywords**

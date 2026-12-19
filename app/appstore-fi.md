@@ -49,11 +49,13 @@ Tekijä: 8bitcat.
 
 **What's New**
 ```
-Quillmoor puhuu nyt 15 kieltä.
+Quillmoor puhuu nyt 15 kieltä, ja tekemistä on joka päivä enemmän.
 
-• Koko peli, kaikki 26 tapausta ja päivän tapaus, suomeksi, englanniksi, ruotsiksi, saksaksi, ranskaksi, espanjaksi, italiaksi, portugaliksi, hollanniksi, norjaksi, tanskaksi, puolaksi, turkiksi, indonesiaksi ja tšekiksi.
-• Valitse kieli asetuksista. Aluksi peli seuraa puhelimesi kieltä.
-• Pieniä korjauksia Markkinoilla.
+• Koko peli 15 kielellä. Valitse omasi asetuksista.
+• Vielä yksi tapaus: tuore harjoitustapaus, kun päivän tapaus on ratkaistu.
+• Sataman ensimmäinen tapaus on ilmainen, samoin eilinen päivän tapaus.
+• Kalenteri päivän tapauksistasi, vaikea tila ja uusia arvoja Mestarietsivän jälkeen.
+• Lyhyempi opas, isommat painikkeet ja selkeä vastaus, kun syytös on väärä.
 ```
 
 **Keywords**

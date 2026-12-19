@@ -1,26 +1,5 @@
 [
  {
-  "id": "1cseeby",
-  "en": "Purchases are made in the iPhone app.",
-  "sv": "Köp görs i iPhone-appen.",
-  "max": 53,
-  "ctx": "screens.js:265"
- },
- {
-  "id": "m8ph4",
-  "en": "Waiting for approval.",
-  "sv": "Väntar på godkännande.",
-  "max": 33,
-  "ctx": "screens.js:265"
- },
- {
-  "id": "kuvam0",
-  "en": "The purchase did not go through.",
-  "sv": "Köpet gick inte igenom.",
-  "max": 46,
-  "ctx": "screens.js:265"
- },
- {
   "id": "1y2fvmg",
   "en": "Ends in {0}",
   "sv": "Slutar om {0}",
@@ -655,77 +634,112 @@
   "en": "New in Quillmoor",
   "sv": "Nytt i Quillmoor",
   "max": 25,
-  "ctx": "screens.js:725"
+  "ctx": "screens.js:726"
+ },
+ {
+  "id": "5vfrak",
+  "en": "One more case: a practice case when today's case is solved.",
+  "sv": "Ett fall till: ett övningsfall när dagens fall är löst.",
+  "max": 81,
+  "ctx": "screens.js:728"
+ },
+ {
+  "id": "1p2t5qo",
+  "en": "The first case in the Harbor is free, and yesterday's daily case too.",
+  "sv": "Första fallet i Hamnen är gratis, och gårdagens dagsfall också.",
+  "max": 94,
+  "ctx": "screens.js:729"
+ },
+ {
+  "id": "4z5oxg",
+  "en": "A calendar of your daily cases in the office.",
+  "sv": "En kalender över dina dagsfall på kontoret.",
+  "max": 63,
+  "ctx": "screens.js:730"
+ },
+ {
+  "id": "hcp18x",
+  "en": "Hard daily cases: switch it on in the settings.",
+  "sv": "Svåra dagsfall: slå på det i inställningarna.",
+  "max": 66,
+  "ctx": "screens.js:731"
+ },
+ {
+  "id": "1xmc5cw",
+  "en": "New ranks beyond Master Detective.",
+  "sv": "Nya ranger efter Mästerdetektiv.",
+  "max": 49,
+  "ctx": "screens.js:732"
  },
  {
   "id": "3gag47",
   "en": "The Market is open!",
   "sv": "Marknaden är öppen!",
   "max": 29,
-  "ctx": "screens.js:727"
+  "ctx": "screens.js:741"
  },
  {
   "id": "2wnszc",
   "en": "Eight new, harder cases at the night market. The first one is free.",
   "sv": "Åtta nya, svårare fall på nattmarknaden. Det första är gratis.",
   "max": 92,
-  "ctx": "screens.js:729"
+  "ctx": "screens.js:743"
  },
  {
   "id": "1ie4crb",
   "en": "Four new townsfolk: Tilda, Oskar, Mirabel and Bram.",
   "sv": "Fyra nya stadsbor: Tilda, Oskar, Mirabel och Bram.",
   "max": 71,
-  "ctx": "screens.js:730"
+  "ctx": "screens.js:744"
  },
  {
   "id": "8ofsag",
   "en": "Hidden curios, collections and new coats for the porter.",
   "sv": "Gömda kuriosa, samlingar och nya rockar till portiern.",
   "max": 77,
-  "ctx": "screens.js:731"
+  "ctx": "screens.js:745"
  },
  {
   "id": "2jz2ao",
   "en": "Market Fair: a gift every day you solve a case.",
   "sv": "Marknadsfesten: en gåva varje dag du löser ett fall.",
   "max": 72,
-  "ctx": "screens.js:732"
+  "ctx": "screens.js:746"
  },
  {
   "id": "j40gzs",
   "en": "Missions, awards and Game Center leaderboards.",
   "sv": "Uppdrag, utmärkelser och topplistor i Game Center.",
   "max": 69,
-  "ctx": "screens.js:733"
+  "ctx": "screens.js:747"
  },
  {
   "id": "kd3ejd",
   "en": "To the Market",
   "sv": "Till Marknaden",
   "max": 23,
-  "ctx": "screens.js:737"
+  "ctx": "screens.js:751"
  },
  {
   "id": "11009cc",
   "en": "Well solved, porter! A welcome gift from the Inkhorn:",
   "sv": "Bra löst, portier! En välkomstgåva från Bläckhornet:",
   "max": 73,
-  "ctx": "screens.js:749"
+  "ctx": "screens.js:763"
  },
  {
   "id": "dy23sm",
   "en": "6 magnifiers",
   "sv": "6 luppar",
   "max": 22,
-  "ctx": "screens.js:750"
+  "ctx": "screens.js:764"
  },
  {
   "id": "1mfci06",
   "en": "Offer ends in {0}",
   "sv": "Erbjudandet slutar om {0}",
   "max": 37,
-  "ctx": "screens.js:752"
+  "ctx": "screens.js:766"
  },
  {
   "id": "11483if",

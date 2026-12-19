@@ -49,11 +49,13 @@ Tezgahların arasında daha zorlu sekiz vaka; burada her şüpheli yalnızca tek
 
 **What's New**
 ```
-Quillmoor artık 15 dil konuşuyor.
+Quillmoor artık 15 dil konuşuyor ve her gün yapacak daha çok şey var.
 
-• Oyunun tamamı, 26 vakanın hepsi ve günün vakası; İngilizce, İsveççe, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Felemenkçe, Norveççe, Danca, Fince, Lehçe, Türkçe, Endonezce ve Çekçe.
-• Dilini ayarlardan seç. Oyun başlangıçta telefonunun dilini izler.
-• Çarşı çevresinde küçük düzeltmeler.
+• Oyunun tamamı 15 dilde. Kendi dilini ayarlardan seç.
+• Bir vaka daha: bugünün vakası çözülünce yepyeni bir alıştırma vakası.
+• Limandaki ilk vaka ücretsiz, dünün günlük vakası da öyle.
+• Günlük vakalarının takvimi, zor mod ve Usta Dedektif'in ötesinde yeni rütbeler.
+• Daha kısa bir rehber, daha büyük düğmeler ve suçlama yanlış olduğunda net bir yanıt.
 ```
 
 **Keywords**

@@ -648,28 +648,28 @@
   "en": "Thank you! Your purchase is ready.",
   "sv": "Tack! Ditt köp är klart.",
   "max": 49,
-  "ctx": "main.js:88"
+  "ctx": "main.js:90"
  },
  {
   "id": "1wb1nn3",
   "en": "Weekly magnifiers",
   "sv": "Veckans luppar",
   "max": 27,
-  "ctx": "main.js:92"
+  "ctx": "main.js:94"
  },
  {
   "id": "1np67f5",
   "en": "3 lupps from your Detective License.",
   "sv": "3 luppar från din Detektivlicens.",
   "max": 51,
-  "ctx": "main.js:92"
+  "ctx": "main.js:94"
  },
  {
   "id": "1bbvhsm",
   "en": "Friend added!",
   "sv": "Kompis tillagd!",
   "max": 24,
-  "ctx": "main.js:96"
+  "ctx": "main.js:98"
  },
  {
   "id": "cweqtg",
@@ -774,6 +774,13 @@
   "en": "Market plum",
   "sv": "Marknadsplommon",
   "max": 24,
+  "ctx": "meta.js:24"
+ },
+ {
+  "id": "jm7v6v",
+  "en": "Complete the Market trophies.",
+  "sv": "Samla alla troféer på Marknaden.",
+  "max": 46,
   "ctx": "meta.js:24"
  }
 ]

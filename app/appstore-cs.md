@@ -49,11 +49,13 @@ Vytvořil 8bitcat.
 
 **What's New**
 ```
-Quillmoor teď mluví 15 jazyky.
+Quillmoor teď mluví 15 jazyky a každý den je v něm víc co dělat.
 
-• Celá hra, všech 26 případů i případ dne, anglicky, švédsky, německy, francouzsky, španělsky, italsky, portugalsky, nizozemsky, norsky, dánsky, finsky, polsky, turecky, indonésky a česky.
-• Jazyk si vybereš v nastavení. Na začátku se hra řídí jazykem telefonu.
-• Drobné opravy kolem Tržiště.
+• Celá hra v 15 jazycích. Ten svůj si vyber v nastavení.
+• Ještě jeden případ: nový cvičný případ, když je dnešní případ vyřešen.
+• První případ v Přístavu je zdarma a včerejší případ dne také.
+• Kalendář tvých případů dne, těžký režim a nové hodnosti nad Mistrem detektivem.
+• Kratší průvodce, větší tlačítka a jasná odpověď, když je obvinění mylné.
 ```
 
 **Keywords**

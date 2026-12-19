@@ -49,11 +49,13 @@ Gemaakt door 8bitcat.
 
 **What's New**
 ```
-Quillmoor spreekt nu 15 talen.
+Quillmoor spreekt nu 15 talen, en er is elke dag meer te doen.
 
-• Het hele spel, alle 26 zaken en de dagzaak, in het Engels, Zweeds, Duits, Frans, Spaans, Italiaans, Portugees, Nederlands, Noors, Deens, Fins, Pools, Turks, Indonesisch en Tsjechisch.
-• Kies je taal in de instellingen. In het begin volgt het spel de taal van je telefoon.
-• Kleine verbeteringen rond de Markt.
+• Het hele spel in 15 talen. Kies de jouwe bij de instellingen.
+• Nog een zaak: een verse oefenzaak als de zaak van vandaag is opgelost.
+• De eerste zaak in de Haven is gratis, en de dagzaak van gisteren ook.
+• Een kalender van je dagzaken, een moeilijke stand en nieuwe rangen na Meesterdetective.
+• Een kortere uitleg, grotere knoppen en een duidelijk antwoord als een beschuldiging niet klopt.
 ```
 
 **Keywords**

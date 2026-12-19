@@ -49,11 +49,13 @@ Creato da 8bitcat.
 
 **What's New**
 ```
-Quillmoor ora parla 15 lingue.
+Quillmoor ora parla 15 lingue, e ogni giorno c'è più da fare.
 
-• Tutto il gioco, i 26 casi e il caso del giorno, in italiano, inglese, svedese, tedesco, francese, spagnolo, portoghese, olandese, norvegese, danese, finlandese, polacco, turco, indonesiano e ceco.
-• Scegli la lingua nelle impostazioni. All'inizio il gioco segue la lingua del telefono.
-• Piccole correzioni al Mercato.
+• Tutto il gioco in 15 lingue. Scegli la tua nelle impostazioni.
+• Un caso in più: un nuovo caso di esercizio quando il caso di oggi è risolto.
+• Il primo caso del Porto è gratis, e anche il caso del giorno di ieri.
+• Un calendario dei tuoi casi del giorno, una modalità difficile e nuovi gradi oltre Maestro detective.
+• Una guida più breve, pulsanti più grandi e una risposta chiara quando un'accusa è sbagliata.
 ```
 
 **Keywords**

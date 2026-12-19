@@ -1,12 +1,5 @@
 [
  {
-  "id": "jm7v6v",
-  "en": "Complete the Market trophies.",
-  "sv": "Samla alla troféer på Marknaden.",
-  "max": 46,
-  "ctx": "meta.js:24"
- },
- {
   "id": "17djsgi",
   "en": "Curio amber",
   "sv": "Bärnsten",
@@ -775,5 +768,19 @@
   "sv": "Fallet löst",
   "max": 21,
   "ctx": "play.js:414"
+ },
+ {
+  "id": "xa8kp6",
+  "en": "Flawless",
+  "sv": "Felfritt",
+  "max": 17,
+  "ctx": "play.js:415"
+ },
+ {
+  "id": "houkd3",
+  "en": "Hard mode",
+  "sv": "Svårt läge",
+  "max": 19,
+  "ctx": "play.js:416"
  }
 ]

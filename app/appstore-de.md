@@ -49,11 +49,13 @@ Gemacht von 8bitcat.
 
 **What's New**
 ```
-Quillmoor spricht jetzt 15 Sprachen.
+Quillmoor spricht jetzt 15 Sprachen, und es gibt jeden Tag mehr zu tun.
 
-• Das ganze Spiel, alle 26 Fälle und der Tagesfall, auf Englisch, Schwedisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Norwegisch, Dänisch, Finnisch, Polnisch, Türkisch, Indonesisch und Tschechisch.
-• Wähle deine Sprache in den Einstellungen. Anfangs richtet sich das Spiel nach deinem Telefon.
-• Kleinere Korrekturen rund um den Markt.
+• Das ganze Spiel in 15 Sprachen. Wähle deine in den Einstellungen.
+• Noch ein Fall: ein frischer Übungsfall, sobald der heutige Fall gelöst ist.
+• Der erste Fall im Hafen ist gratis, der gestrige Tagesfall auch.
+• Ein Kalender deiner Tagesfälle, ein schwerer Modus und neue Ränge jenseits des Meisterdetektivs.
+• Eine kürzere Anleitung, größere Knöpfe und eine klare Antwort, wenn eine Beschuldigung falsch ist.
 ```
 
 **Keywords**

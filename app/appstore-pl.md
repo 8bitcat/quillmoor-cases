@@ -49,11 +49,13 @@ Autor: 8bitcat.
 
 **What's New**
 ```
-Quillmoor mówi teraz w 15 językach.
+Quillmoor mówi teraz w 15 językach, a każdego dnia jest więcej do zrobienia.
 
-• Cała gra, wszystkie 26 spraw i sprawa dnia, po angielsku, szwedzku, niemiecku, francusku, hiszpańsku, włosku, portugalsku, niderlandzku, norwesku, duńsku, fińsku, polsku, turecku, indonezyjsku i czesku.
-• Język wybierzesz w ustawieniach. Na początku gra używa języka telefonu.
-• Drobne poprawki wokół Targu.
+• Cała gra w 15 językach. Wybierz swój w ustawieniach.
+• Jeszcze jedna sprawa: nowa sprawa ćwiczebna, gdy dzisiejsza jest rozwiązana.
+• Pierwsza sprawa w Porcie jest darmowa, wczorajsza sprawa dnia też.
+• Kalendarz twoich spraw dnia, tryb trudny i nowe rangi powyżej Arcydetektywa.
+• Krótszy samouczek, większe przyciski i jasna odpowiedź, gdy oskarżenie jest błędne.
 ```
 
 **Keywords**

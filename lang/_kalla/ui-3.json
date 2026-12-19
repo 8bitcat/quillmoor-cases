@@ -1,19 +1,5 @@
 [
  {
-  "id": "xa8kp6",
-  "en": "Flawless",
-  "sv": "Felfritt",
-  "max": 17,
-  "ctx": "play.js:415"
- },
- {
-  "id": "houkd3",
-  "en": "Hard mode",
-  "sv": "Svårt läge",
-  "max": 19,
-  "ctx": "play.js:416"
- },
- {
   "id": "9moqk4",
   "en": "{0} days in a row",
   "sv": "{0} dagar i rad",
@@ -775,5 +761,26 @@
   "sv": "Allt är upplåst, och 3 luppar kommer varje vecka.",
   "max": 81,
   "ctx": "screens.js:263"
+ },
+ {
+  "id": "1cseeby",
+  "en": "Purchases are made in the iPhone app.",
+  "sv": "Köp görs i iPhone-appen.",
+  "max": 53,
+  "ctx": "screens.js:265"
+ },
+ {
+  "id": "m8ph4",
+  "en": "Waiting for approval.",
+  "sv": "Väntar på godkännande.",
+  "max": 33,
+  "ctx": "screens.js:265"
+ },
+ {
+  "id": "kuvam0",
+  "en": "The purchase did not go through.",
+  "sv": "Köpet gick inte igenom.",
+  "max": 46,
+  "ctx": "screens.js:265"
  }
 ]

@@ -82,14 +82,16 @@ async function boot() {
   markDay();
   // 1.1: session, rock, styrning utan bygge, Game Center (tyst), marknadsfesten och «Nytt» för den som uppdaterat
   S.ses = (S.ses | 0) + 1; applyCoat(); loadLive(); gcLogin().then(() => checkAch()).catch(() => {});
-  const uppdaterad = !isNew && S.ver !== '1.1' && !!S.seen.firstCase;
-  if (S.ver !== '1.1') { S.ver = '1.1'; if (isNew) { S.ny.col = 1; } fairStart(); }
+  // «Nytt»: den som kommer från 1.0 ser Marknaden (1.1), den som kommer från 1.1 ser nyheterna i 1.2
+  const fran11 = S.ver === '1.1', uppdaterad = !isNew && S.ver !== '1.1' && S.ver !== '1.2' && !!S.seen.firstCase, uppd12 = !isNew && fran11 && !!S.seen.firstCase;
+  if (S.ver !== '1.1' && S.ver !== '1.2') { if (isNew) { S.ny.col = 1; } fairStart(); }
+  if (S.ver !== '1.2') { S.ver = '1.2'; persist(); }
   persist();
   startShop((k) => { if (k) G.show('reward', { icon: 'check', title: productName(k), body: L(['Thank you! Your purchase is ready.', 'Tack! Ditt köp är klart.']) }); });
   startNotify((djup) => { if (G.screen === 'case' || talking()) return; if (djup === 'marknaden' || (!S.ny.market && S.seen.firstCase && !S.cur && S.daily[today()])) G.go('map'); else resumeOrDaily(); });
   ambience('amb_natt');
   // första starten går rakt in i första fallet (ingen inloggning, inga frågor)
-  if (isNew && !S.seen.firstCase && CASES.lantern[0]) { persist(); startCase(CASES.lantern[0]); } else if (uppdaterad && CASES.market.length && !window.__prov) { G.show('news'); G.st8('nytt_visat'); weeklyLupps(); } else if (weeklyLupps()) G.show('reward', { icon: 'lupp', title: L(['Weekly magnifiers', 'Veckans luppar']), body: L(['3 lupps from your Detective License.', '3 luppar från din Detektivlicens.']) });
+  if (isNew && !S.seen.firstCase && CASES.lantern[0]) { persist(); startCase(CASES.lantern[0]); } else if (uppdaterad && CASES.market.length && !window.__prov) { G.show('news'); G.st8('nytt_visat'); weeklyLupps(); } else if (uppd12 && !window.__prov) { G.show('news', { v: 12 }); G.st8('nytt_12_visat'); weeklyLupps(); } else if (weeklyLupps()) G.show('reward', { icon: 'lupp', title: L(['Weekly magnifiers', 'Veckans luppar']), body: L(['3 lupps from your Detective License.', '3 luppar från din Detektivlicens.']) });
   // djuplänk quillmoor://v/<kod> lägger till en kompis
   try {
     const App = window.Capacitor?.Plugins?.App;
