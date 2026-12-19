@@ -141,7 +141,7 @@ export const vanner = {
 
   async rapportera(r) {
     try {
-      const v = { dag: String(r?.dag || idagLokalt()), stjarnor: +r?.stjarnor || 0, tips: +r?.tips || 0, ledtradar: +r?.ledtradar || 0 };
+      const v = { dag: String(r?.dag || idagLokalt()), stjarnor: +r?.stjarnor || 0, tips: +r?.tips || 0, ledtradar: +r?.ledtradar || 0, tid: +r?.tid || 0 };
       if (r?.streak != null) v.streak = r.streak;
       if (r?.rang != null) v.rang = r.rang;
       let j = await anrop('POST', '/dag', { id: this.id(), ...v });

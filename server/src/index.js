@@ -247,7 +247,7 @@ export default {
       const dag = String(d.dag || '');
       if (!dagOk(dag, nu)) return svar({ ok: false, fel: 'dag' });
       const p = {
-        dag, stjarnor: heltal(d.stjarnor, 0, 9), tips: heltal(d.tips, 0, 99), ledtradar: heltal(d.ledtradar, 0, 99),
+        dag, stjarnor: heltal(d.stjarnor, 0, 9), tips: heltal(d.tips, 0, 99), ledtradar: heltal(d.ledtradar, 0, 99), tid: heltal(d.tid, 0, 3599),
         streak: d.streak == null ? null : heltal(d.streak, 0, 99999), rang: d.rang == null ? null : rangRen(d.rang),
       };
       const r = await hub.dag(id, p, nu);
@@ -280,6 +280,8 @@ export class Hub extends DurableObject {
       CREATE TABLE IF NOT EXISTS kampanj (n INTEGER PRIMARY KEY, id TEXT, fran INTEGER, till INTEGER);`);
     // 1.1: vilken nyhetskampanj installationen redan fått push om
     try { this.sql.exec('ALTER TABLE spelare ADD COLUMN nyhet TEXT'); } catch { /* finns redan */ }
+    // 1.2: tiden för dagens fall (sekunder, 0 = okänd)
+    try { this.sql.exec('ALTER TABLE spelare ADD COLUMN tid INTEGER'); } catch { /* finns redan */ }
   }
   kampanj(nu) { const k = this.rad('SELECT id, fran, till FROM kampanj WHERE n = 1'); return k && k.id && nu >= k.fran && nu < k.till ? k : null; }
   kampanjSatt(id, fran, till) { this.sql.exec('INSERT INTO kampanj (n, id, fran, till) VALUES (1, ?, ?, ?) ON CONFLICT (n) DO UPDATE SET id = excluded.id, fran = excluded.fran, till = excluded.till', id, fran, till); }
@@ -328,10 +330,10 @@ export class Hub extends DurableObject {
   }
   antal(kod) { return this.rad('SELECT COUNT(*) AS n FROM vanner WHERE a = ?', kod).n; }
   lista(kod, dag, nu) {
-    return this.rader(`SELECT s.kod, s.namn, s.rang, s.streak, s.dag, s.stjarnor, s.tips, s.ledtradar, s.dag_t, s.sedd
+    return this.rader(`SELECT s.kod, s.namn, s.rang, s.streak, s.dag, s.stjarnor, s.tips, s.ledtradar, s.dag_t, s.tid, s.sedd
       FROM vanner v JOIN spelare s ON s.kod = v.b WHERE v.a = ? ORDER BY v.t`, kod).map((s) => ({
       kod: s.kod, namn: s.namn, rang: s.rang ?? null, streak: s.streak,
-      idag: s.dag && s.dag === dag ? { stjarnor: s.stjarnor, tips: s.tips, ledtradar: s.ledtradar, t: s.dag_t } : null,
+      idag: s.dag && s.dag === dag ? { stjarnor: s.stjarnor, tips: s.tips, ledtradar: s.ledtradar, tid: s.tid | 0, t: s.dag_t } : null,
       inne: nu - s.sedd < INNE,
     }));
   }
@@ -363,7 +365,7 @@ export class Hub extends DurableObject {
     if (!jag) return { ok: false, fel: 'id' };
     this.sql.exec('UPDATE spelare SET streak = COALESCE(?, streak), rang = COALESCE(?, rang) WHERE id = ?', p.streak, p.rang, id);
     if (jag.dag && p.dag <= jag.dag) return { ok: true, namn: jag.namn, push: [] };
-    this.sql.exec('UPDATE spelare SET dag = ?, stjarnor = ?, tips = ?, ledtradar = ?, dag_t = ? WHERE id = ?', p.dag, p.stjarnor, p.tips, p.ledtradar, nu, id);
+    this.sql.exec('UPDATE spelare SET dag = ?, stjarnor = ?, tips = ?, ledtradar = ?, dag_t = ?, tid = ? WHERE id = ?', p.dag, p.stjarnor, p.tips, p.ledtradar, nu, p.tid | 0, id);
     const push = [];
     for (const f of this.rader(`SELECT s.id, s.kod, s.token, s.sprak, s.tz, s.dag, s.vpush FROM vanner v JOIN spelare s ON s.kod = v.b
       WHERE v.a = ? AND s.token IS NOT NULL`, jag.kod)) {

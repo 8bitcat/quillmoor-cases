@@ -9,10 +9,11 @@ import { play, blip } from './sound.js';
 
 export const G = {
   t: 0, screen: 'home', data: null, modal: null, mdata: null, queue: [],
-  go(screen, data = null) { G.screen = screen; G.data = data; G.modal = null; G.shopSeen = null; G.onScreen?.(screen); },
+  go(screen, data = null) { G.after = null; if (G.screen !== screen) G.fadeT = G.t; G.screen = screen; G.data = data; G.modal = null; G.shopSeen = null; G.onScreen?.(screen); },
   // rutor som ska visas efter varandra (rang upp, belöning, erbjudande): nästa visas när den förra stängs
-  show(modal, data = null) { if (G.modal) G.queue.push([modal, data]); else { G.modal = modal; G.mdata = data; play('oppna'); } },
-  close() { G.modal = null; G.mdata = null; G.shopSeen = null; const n = G.queue.shift(); if (n) { G.modal = n[0]; G.mdata = n[1]; play('oppna'); } else play('stang', 0.6); },
+  show(modal, data = null) { if (G.modal) G.queue.push([modal, data]); else { G.modal = modal; G.mdata = data; G.mt = G.t; play('oppna'); } },
+  // rutan som stängs ritas kvar en kort stund (G.ghost) medan den glider undan; den tar inte emot tryck
+  close() { if (G.modal) G.ghost = { modal: G.modal, mdata: G.mdata, t: G.t }; G.modal = null; G.mdata = null; G.shopSeen = null; const n = G.queue.shift(); if (n) { G.modal = n[0]; G.mdata = n[1]; G.mt = G.t; G.ghost = null; play('oppna'); } else { play('stang', 0.6); const f = G.after; G.after = null; f?.(); } },
   st8(h) { try { window.stats8?.h(h); } catch { /* ingen statistik */ } },
 };
 
@@ -23,10 +24,13 @@ export function drawToast(c) {
   if (!toast) return;
   const age = G.t - toast.t;
   if (age > 2.6) { toast = null; return; }
+  const ut = Math.max(0, (age - 2.3) / 0.3);   // tonar ut och glider upp den sista tredjedels sekunden
   const lines = wrap(toast.msg, V.cw - 40), w = Math.max(...lines.map((l) => textW(l))) + 16, h = lines.length * LINE + 9;
-  const y = V.top + 30 + Math.round(Math.max(0, 1 - age * 8) * -20), x = Math.round(V.W / 2 - w / 2);
+  const y = V.top + 30 + Math.round(Math.max(0, 1 - age * 8) * -20) - Math.round(ut * 6), x = Math.round(V.W / 2 - w / 2);
+  c.save(); c.globalAlpha = 1 - ut;
   panel(c, x, y, w, h, toast.kind === 'bad' ? 'dark' : 'parch');
   lines.forEach((l, i) => text(c, l, V.W / 2, y + 5 + i * LINE, { align: 'c', color: toast.kind === 'bad' ? PAL.red0 : PAL.night1 }));
+  c.restore();
 }
 
 // ---------- repliker ----------

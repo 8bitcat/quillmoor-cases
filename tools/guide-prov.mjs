@@ -27,7 +27,7 @@ const vanta = async (k) => { for (let i = 0; i < 40; i++) { const s = await g();
 
 await skip();
 let n = 0;
-for (const k of ['find', 'suspects', 'show', 'board', 'pick', 'pin', 'accuse']) {
+for (const k of ['find', 'suspects', 'show', 'board', 'pin', 'scene']) {
   const s = await vanta(k);
   if (!s || s.k !== k || !s.r) { ok(false, `steg ${k}: guiden pekar inte (${JSON.stringify(s)})`); break; }
   await pg.waitForTimeout(250); await pg.screenshot({ path: `shots/guide-${lang}-${++n}-${k}.png` });
@@ -40,17 +40,14 @@ for (const k of ['find', 'suspects', 'show', 'board', 'pick', 'pin', 'accuse']) 
   await tap(s.r.x + s.r.w / 2, s.r.y + s.r.h / 2);
   await pg.waitForTimeout(300); await skip();
   let s3 = await g(); for (let i = 0; i < 15 && s3 && s3.k === k; i++) { await pg.waitForTimeout(150); await skip(); s3 = await g(); }
-  ok(s3 && s3.k !== k, `steg ${n} ${k}: tryck på det utpekade går vidare (→ ${s3?.k})`);
+  ok(!s3 || s3.k !== k, `steg ${n} ${k}: tryck på det utpekade går vidare (→ ${s3?.k})`);
 }
-const slut = await vanta('end');
-ok(slut?.k === 'end', 'sista steget förklarar och har knappen «Jag förstår»');
-await pg.waitForTimeout(200); await pg.screenshot({ path: `shots/guide-${lang}-${++n}-end.png` });
-// knappen ligger i mitten under texten: hitta den via tryckytorna
-await ev(() => { window.__prov = true; }); await pg.waitForTimeout(120);
-const hs = await ev(() => window.__qm.hits || []);
-const knapp = hs.filter((h) => h.h === 22).pop();
-if (knapp) await tap(knapp.x + knapp.w / 2, knapp.y + knapp.h / 2);
+ok(n === 6, `guiden har sex steg (${n})`);
+// 1.2: guiden slutar på brottsplatsen med en ruta som säger vad som är kvar att göra
+await pg.waitForTimeout(300); await pg.screenshot({ path: `shots/guide-${lang}-${++n}-slut.png` });
 ok((await g()) === null && (await ev(() => window.__qm.S.seen.guide)) === 1, 'guiden är klar och sparad som sedd');
+ok((await ev(async () => (await import('./js/play.js'))._play.tab)) === 'scene', 'guiden slutar på brottsplatsen');
+ok((await ev(() => window.__qm.S.cur?.miss | 0)) === 0, 'guidens trådar räknas inte som felsteg');
 // «Visa guiden igen» i inställningarna, och sedan «Hoppa över»
 await ev(() => { window.__prov = false; const q = window.__qm; q.S.seen.firstCase = 1; q.S.cur = null; q.G.go('home'); q.G.modal = 'settings'; q.G.mdata = {}; });
 await ev(() => { window.__prov = true; }); await pg.waitForTimeout(300);
@@ -60,7 +57,7 @@ const rad = await ev((t) => (window.__qm.labels || []).find((l) => l.t === t) ||
 let startad = false;
 if (rad) { await tap(rad.x + 10, rad.y + 4); }
 else { // ingen etikettlista: prova inställningarnas knappar uppifrån och ned tills guiden startar
-  const kn = (await ev(() => window.__qm.hits || [])).filter((h) => h.w > 100 && h.h >= 18 && h.h <= 26).sort((a, b) => a.y - b.y);
+  const kn = (await ev(() => window.__qm.hits || [])).filter((h) => h.w > 100 && h.h >= 18 && h.h <= 28).sort((a, b) => a.y - b.y);
   await ev(() => { window.__prov = false; window.__guide = true; });
   for (const k of kn) { await tap(k.x + k.w / 2, k.y + k.h / 2); await pg.waitForTimeout(250); if (await ev(async () => !!(await import('./js/play.js'))._play.guide || window.__qm.talking())) { startad = true; break; } if (!(await ev(() => window.__qm.G.modal === 'settings'))) { await ev(() => { const q = window.__qm; q.G.modal = 'settings'; q.G.mdata = {}; }); await pg.waitForTimeout(150); } }
 }
@@ -70,7 +67,7 @@ ok(om?.k === 'find', '«Visa guiden igen» i inställningarna startar guiden fr�
 // Hoppa över: knappen uppe till höger i guidens textruta
 await ev(() => { window.__prov = true; window.__guide = true; }); await pg.waitForTimeout(150);
 const hs2 = await ev(() => window.__qm.hits || []);
-const hopp = hs2.filter((h) => h.h === 14).pop();
+const hopp = hs2.filter((h) => h.id === 'guide_skip').pop();
 if (hopp) await tap(hopp.x + hopp.w / 2, hopp.y + hopp.h / 2);
 ok((await g()) === null, '«Hoppa över» stänger guiden');
 ok(errs.length === 0, `inga fel i konsolen${errs.length ? ': ' + errs.slice(0, 3).join(' | ') : ''}`);

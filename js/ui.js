@@ -6,6 +6,10 @@ import { play } from './sound.js';
 
 const P = { x: -1, y: -1, down: false, sx: 0, sy: 0, moved: false, tap: null, scrollId: null, t0: 0 };
 let hits = [], barrier = 0;
+// Minsta tryckyta: 27 enheter är 45 punkter på en iPhone (Apples gräns är 44). Knappen ritas som förut, ytan växer.
+export const MIN = 27;
+// rutans rörelse när den öppnas och stängs (sätts av drawModal): dy = förskjutning nedåt, a = slöjans styrka 0–1
+export const manim = { dy: 0, a: 1 };
 const scrolls = new Map();
 
 export function initInput(cv) {
@@ -24,14 +28,16 @@ export const pointer = P;
 export function begin() { hits = []; barrier = 0; for (const s of scrolls.values()) s.live = false; }
 // anmäl en tryckyta. → true om fingret hålls nere på den just nu (för nedtryckt utseende)
 export function hit(x, y, w, h, fn, o = {}) {
-  hits.push({ x, y, w, h, fn, clip: clipStack[clipStack.length - 1] || null, quiet: o.quiet });
+  hits.push({ x, y, w, h, fn, clip: clipStack[clipStack.length - 1] || null, quiet: o.quiet, id: o.id });
   return P.down && !P.moved && inside(P.x, P.y, x, y, w, h);
 }
 const inside = (px, py, x, y, w, h) => px >= x && px < x + w && py >= y && py < y + h;
 export function block() { barrier = hits.length; }
+// rita något som inte ska ta emot tryck (en ruta som håller på att stängas)
+export function mute(fn) { const n = hits.length, b = barrier; fn(); hits.length = n; barrier = b; }
 export function end() {
   const tp = P.tap; P.tap = null;
-  if (window.__prov && window.__qm) window.__qm.hits = hits.slice(barrier).map((h) => ({ x: h.x, y: h.y, w: h.w, h: h.h }));
+  if (window.__prov && window.__qm) window.__qm.hits = hits.slice(barrier).map((h) => ({ x: h.x, y: h.y, w: h.w, h: h.h, id: h.id }));
   if (!tp) return;
   for (let i = hits.length - 1; i >= barrier; i--) {
     const h = hits[i];
@@ -71,7 +77,8 @@ const KINDS = {
 export function button(c, x, y, w, h, label, fn, o = {}) {
   x = Math.round(x); y = Math.round(y); w = Math.round(w); h = Math.round(h);
   const K = KINDS[o.disabled ? 'dark' : o.kind || 'gold'];
-  const down = hit(x, y, w, h, o.disabled ? o.onDisabled || null : fn, { quiet: o.quiet || (o.disabled && !o.onDisabled) }) && !o.disabled;
+  const pv = h < MIN ? Math.ceil((MIN - h) / 2) : 0, ph = w < MIN ? Math.ceil((MIN - w) / 2) : 0;
+  const down = hit(x - ph, y - pv, w + ph * 2, h + pv * 2, o.disabled ? o.onDisabled || null : fn, { quiet: o.quiet || (o.disabled && !o.onDisabled), id: o.id }) && !o.disabled;
   const dy = down ? 1 : 0;
   rect(c, x + 1, y + h - 1, w - 2, 2, 'rgba(10,9,20,0.5)');
   rect(c, x + 1, y + dy, w - 2, h - 1, K.edge); rect(c, x, y + 1 + dy, w, h - 3, K.edge);
@@ -86,7 +93,7 @@ export function button(c, x, y, w, h, label, fn, o = {}) {
 // rund ikonknapp 22×22
 export function iconButton(c, x, y, name, fn, o = {}) {
   x = Math.round(x); y = Math.round(y);
-  const s = o.size || 22, down = hit(x - 2, y - 2, s + 4, s + 4, fn), dy = down ? 1 : 0;
+  const s = o.size || 22, pad = Math.max(2, Math.ceil((MIN - s) / 2)), down = hit(x - pad, y - pad, s + pad * 2, (o.tall || s) + pad * 2, fn), dy = down ? 1 : 0;
   rect(c, x + 1, y + s - 1, s - 2, 2, 'rgba(10,9,20,0.5)');
   rect(c, x + 1, y + dy, s - 2, s - 1, PAL.night0); rect(c, x, y + 1 + dy, s, s - 3, PAL.night0);
   rect(c, x + 1, y + 1 + dy, s - 2, s - 3, o.on ? PAL.teal2 : PAL.night2);
@@ -97,11 +104,11 @@ export function iconButton(c, x, y, name, fn, o = {}) {
 }
 // mörk slöja + centrerad ruta för en meny. → { x, y, w, h } för innehållet
 export function modal(c, w, h, title, onClose, kind = 'parch') {
-  rect(c, 0, 0, V.W, V.H, 'rgba(12,11,24,0.72)');
+  rect(c, 0, 0, V.W, V.H, `rgba(12,11,24,${(0.72 * manim.a).toFixed(3)})`);
   block();
   hit(0, 0, V.W, V.H, onClose || null, { quiet: true });
   w = Math.min(w, V.cw - 8); h = Math.min(h, V.H - V.top - V.bot - 16);
-  const x = Math.round((V.W - w) / 2), y = Math.round(V.top + (V.H - V.top - V.bot - h) / 2);
+  const x = Math.round((V.W - w) / 2), y = Math.round(V.top + (V.H - V.top - V.bot - h) / 2) + manim.dy;
   hit(x, y, w, h, null, { quiet: true });
   panel(c, x, y, w, h, kind);
   if (title) {

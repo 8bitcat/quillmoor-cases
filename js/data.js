@@ -1,3 +1,4 @@
+import { L } from './i18n.js';
 // Quillmoors invånare och deras fasta kännetecken. Både de handgjorda fallen och dagens fall (gen.js) bygger på dem,
 // så det spelaren lär sig om en stadsbo gäller i alla fall. Texter är par: [engelska, svenska].
 // boots: big|small · hand: left|right · height: tall|short · hair · habit: tea|pipe|mint · sub: ämne de bär spår av
@@ -49,12 +50,19 @@ export const RANKS = [
   { at: 80, name: ['Lookout', 'Spanare'] },
   { at: 250, name: ['Inspector', 'Kommissarie'] },
   { at: 600, name: ['Master Detective', 'Mästerdetektiv'] },
+  // 1.2: efter högsta rangen fortsätter stegen med samma märke och en siffra
+  { at: 1000, name: ['Master Detective', 'Mästerdetektiv'], num: 'II' },
+  { at: 1500, name: ['Master Detective', 'Mästerdetektiv'], num: 'III' },
+  { at: 2200, name: ['Master Detective', 'Mästerdetektiv'], num: 'IV' },
+  { at: 3000, name: ['Master Detective', 'Mästerdetektiv'], num: 'V' },
 ];
+export const MASTER = 3;   // första steget av högsta rangen (prestationen, märket)
+export const rankName = (i) => { const r = RANKS[Math.max(0, Math.min(RANKS.length - 1, i | 0))]; return L(r.name) + (r.num ? ' ' + r.num : ''); };
 export function rankOf(rp) { let i = 0; RANKS.forEach((r, k) => { if (rp >= r.at) i = k; }); return i; }
 
 export const DISTRICTS = {
   lantern: { name: ['Lantern Quarter', 'Lyktkvarteren'], blurb: ['Cobbled lanes around the Inkhorn. Eight cases and the riddle of the ink-stained letters.', 'Kullerstensgränder kring Bläckhornet. Åtta fall och gåtan med de bläckfläckade breven.'], free: true },
-  harbor: { name: ['The Harbor', 'Hamnen'], blurb: ['Ten cases among masts and crates, and the secret of the lighthouse log.', 'Tio fall bland master och lådor, och hemligheten i fyrens loggbok.'], product: 'harbor' },
+  harbor: { name: ['The Harbor', 'Hamnen'], blurb: ['Ten cases among masts and crates, and the secret of the lighthouse log.', 'Tio fall bland master och lådor, och hemligheten i fyrens loggbok.'], product: 'harbor', freeN: 1 },
   market: { name: ['The Market', 'Marknaden'], blurb: ['The fog has lifted over the night market. Eight harder cases, and the riddle of the scales that lie.', 'Dimman har lättat över nattmarknaden. Åtta svårare fall, och gåtan med vågarna som ljuger.'], product: 'market', freeN: 1, isNew: '1.1' },
   castle: { name: ['Castle Hill', 'Slottsbacken'], blurb: ['The fog has not lifted here yet. New cases arrive in a coming update.', 'Dimman har inte lättat här än. Nya fall kommer i en uppdatering.'], soon: true },
 };

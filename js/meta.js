@@ -2,7 +2,7 @@
 // marknadsfesten (händelsen som lanserar Marknaden) och det som styrs utan nytt bygge (live.json på webben).
 import { S, persist, addRP, giveCoat, knows, today, kop } from './state.js';
 import { CASES, allCases, doneIn } from './files.js';
-import { TOWNSFOLK, TRAITS, CAST, RANKS } from './data.js';
+import { TOWNSFOLK, TRAITS, CAST, RANKS, MASTER } from './data.js';
 import { gcAchieve, gcScore } from './gamecenter.js';
 import { WEB } from './config.js';
 
@@ -53,6 +53,18 @@ export function checkCollections() {
   return out;
 }
 
+// ---------- stadsborna som samling (1.2): komplett = alla sex kännetecken antecknade. 10 ger en lupp, alla ger tre ----------
+export const folkFull = (w) => TRAITS.every((t) => knows(w, t));
+export const folkFullCount = () => TOWNSFOLK.filter(folkFull).length;
+const FOLK_STEG = [[10, 1], [TOWNSFOLK.length, 3]];
+// → [{ n, lupps }] för stegen som nåddes nu (lupparna är redan utdelade)
+export function checkFolk() {
+  const n = folkFullCount(), out = [];
+  for (const [at, lupps] of FOLK_STEG) if (n >= at && !S.folk?.[at]) { (S.folk ||= {})[at] = today(); S.lupps += lupps; out.push({ n: at, lupps }); st8('stadsbor_' + at); }
+  if (out.length) persist();
+  return out;
+}
+
 // ---------- siffror ----------
 export const flawless = () => Object.values(S.solved).filter((q) => q.perfect).length + Object.values(S.daily).filter((q) => q.perfect).length;
 const dailies = () => Object.keys(S.daily).length;
@@ -75,7 +87,7 @@ export const ACH = [
   { id: 'daily50', pts: 100, name: ['Talk of the Town', 'Hela stans samtalsämne'], desc: ['Solve 50 daily cases.', 'Lös 50 dagsfall.'], p: () => [Math.min(50, dailies()), 50] },
   { id: 'curios_all', pts: 70, name: ['Magpie', 'Skata'], desc: ['Find all eight curios at the Market.', 'Hitta alla åtta kuriosa på Marknaden.'], p: () => [curioCount(), 8] },
   { id: 'folk_all', pts: 60, name: ['Knows Everyone', 'Känner alla'], desc: ['Fill in every note about the townsfolk.', 'Fyll i alla anteckningar om stadsborna.'], p: () => [folkKnown(), TOWNSFOLK.length * TRAITS.length] },
-  { id: 'rank_master', pts: 80, name: ['Master Detective', 'Mästerdetektiv'], desc: ['Reach the highest rank.', 'Nå den högsta rangen.'], p: () => [Math.min(S.rp, RANKS[RANKS.length - 1].at), RANKS[RANKS.length - 1].at] },
+  { id: 'rank_master', pts: 80, name: ['Master Detective', 'Mästerdetektiv'], desc: ['Reach the highest rank.', 'Nå den högsta rangen.'], p: () => [Math.min(S.rp, RANKS[MASTER].at), RANKS[MASTER].at] },
 ];
 // → prestationer som togs nu. Skickar också framsteg och topplistor till Game Center (tyst, väntar aldrig).
 export function checkAch() {

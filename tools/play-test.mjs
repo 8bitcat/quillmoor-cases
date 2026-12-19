@@ -54,7 +54,7 @@ async function playCase(id, dag) {
     const cards = hs.filter((h) => h.h === 74).sort((a, b) => a.x - b.x);
     if (cards.length !== 3) throw new Error('förhör: hittar inte tre kort');
     await tap(...mid(cards[i]));
-    const cl = (await hits()).filter((h) => h.w === 28 && h.h === 28).sort((a, b) => a.x - b.x);
+    const cl = (await hits()).filter((h) => h.w === 28 && h.h === 28 && h.y > 90).sort((a, b) => a.x - b.x);
     if (cl.length !== info.clues.length) throw new Error(`förhör: ${cl.length} ledtrådsknappar, väntade ${info.clues.length}`);
     await tap(...mid(cl[i % cl.length])); await skip();
   }
@@ -80,9 +80,9 @@ async function playCase(id, dag) {
   await tap(...mid(sc[ci]));
   const good = found.map((c, i) => [c, i]).filter(([c]) => info.fit[c][ci] === 1).slice(0, 2);
   if (good.length < 2) throw new Error('anklaga: färre än två ledtrådar passar');
-  for (const [, i] of good) { const cl = (await hits()).filter((h) => h.w === 28 && h.h === 28).sort((a, b) => a.x - b.x); await tap(...mid(cl[i])); }
+  for (const [, i] of good) { const cl = (await hits()).filter((h) => h.w === 28 && h.h === 28 && h.y > 90).sort((a, b) => a.x - b.x); await tap(...mid(cl[i])); }
   hs = await hits();
-  const btn = hs.filter((h) => h.w > 100 && h.h >= 20 && h.h <= 26 && h.y < tabY - 20).sort((a, b) => b.y - a.y)[0];
+  const btn = hs.filter((h) => h.w > 100 && h.h >= 20 && h.h <= 28 && h.y < tabY - 20).sort((a, b) => b.y - a.y)[0];
   if (!btn) throw new Error('anklaga: hittar inte knappen');
   await tap(...mid(btn)); await skip();
   await pg.waitForTimeout(400);
@@ -91,7 +91,7 @@ async function playCase(id, dag) {
   // 5. resultatet: Fortsätt
   await pg.waitForTimeout(1300);
   hs = await hits();
-  const cont = hs.filter((h) => h.h === 22).sort((a, b) => b.x - a.x)[0];
+  const cont = hs.filter((h) => h.h === 27 && h.y > 400).sort((a, b) => b.x - a.x)[0];
   await tap(...mid(cont)); await pg.waitForTimeout(200); await skip(); await closeModals();
   const scr = await ev(() => window.__qm.G.screen);
   return `${done.stars}★ miss ${done.miss}${scr !== 'home' ? ' (skärm: ' + scr + ')' : ''}`;

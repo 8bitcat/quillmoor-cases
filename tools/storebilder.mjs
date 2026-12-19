@@ -54,7 +54,7 @@ for (const lang of SPRAK) for (const enh of ENHETER) {
   const hs = await ev(() => window.__qm.hits || []);
   await ev(() => { window.__prov = true; }); await pg.waitForTimeout(100);
   let h2 = await ev(() => window.__qm.hits || []);
-  const cl = h2.filter((h) => h.w === 28 && h.h === 28).sort((a, b) => a.x - b.x);
+  const cl = h2.filter((h) => h.w === 28 && h.h === 28 && h.y > 90).sort((a, b) => a.x - b.x);
   if (cl[0]) { await tap(cl[0].x + 14, cl[0].y + 14); await tap(100, 300); await tap(100, 300); await pg.waitForTimeout(1600); }
   await bild(); await skip();
   // 3. tavlan med trådar

@@ -10,8 +10,11 @@ import { APP_STORE_ID } from './config.js';
 // Allt som delas bär appens riktiga App Store-länk (aldrig en webbsida). lank=false ger bara texten (flerspel8.dela
 // lägger själv till länken).
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
+// fallets rubrik på bilden: titeln för stadsdelarnas fall, «Övningsfall» för de extra. Aldrig något som avslöjar lösningen
+const rubrik = (cs) => (cs.practice ? L(['Practice case', 'Övningsfall']) : L(cs.title));
 export function shareText(cs, r, lank = true) {
   const st = '★'.repeat(r.stars || 0) + '☆'.repeat(3 - (r.stars || 0));
+  if (!cs.daily) return L(['Quillmoor Cases – {0}\n{1}\nSolved with {2} clues, {3} hints.\nCan you beat that?', 'Quillmoor Cases – {0}\n{1}\nLöst med {2} ledtrådar, {3} tips.\nKlarar du det?'], rubrik(cs), st, r.clues ?? 0, r.hints ?? 0) + (lank ? `\n${APP_STORE_URL}` : '');
   return L(['Quillmoor Cases – daily case {0}\n{1}\nSolved with {2} clues, {3} hints.\nCan you beat that?', 'Quillmoor Cases – dagens fall {0}\n{1}\nLöst med {2} ledtrådar, {3} tips.\nKlarar du det?'], cs.n, st, r.clues ?? 0, r.hints ?? 0) + (lank ? `\n${APP_STORE_URL}` : '');
 }
 export function shareCanvas(cs, r) {
@@ -22,7 +25,7 @@ export function shareCanvas(cs, r) {
   rect(c, 0, 0, W, H, 'rgba(18,17,31,0.62)');
   const logo = img(assets.ui.logo);
   if (logo) c.drawImage(logo, Math.round(W / 2 - logo.width / 2), 8); else text(c, 'QUILLMOOR CASES', W / 2, 20, { align: 'c', scale: 2, color: PAL.gold2, outline: PAL.night0 });
-  text(c, L(['Daily case {0}', 'Dagens fall {0}'], cs.n), W / 2, 74, { align: 'c', color: PAL.parch0, outline: PAL.night0 });
+  text(c, cs.daily ? L(['Daily case {0}', 'Dagens fall {0}'], cs.n) : rubrik(cs), W / 2, 74, { align: 'c', color: PAL.parch0, outline: PAL.night0 });
   glow(c, W / 2, 110, 30, '#f2b134', 1.5);
   drawSeal(c, W / 2 - 16, 92, r.perfect);
   for (let i = 0; i < 3; i++) text(c, i < r.stars ? '★' : '☆', W / 2 - 30 + i * 22, 132, { color: i < r.stars ? PAL.gold2 : PAL.fog1, scale: 2, outline: PAL.night0 });
@@ -36,7 +39,7 @@ export function shareCanvas(cs, r) {
 }
 export async function shareResult(cs, r) {
   const cv = shareCanvas(cs, r), msg = shareText(cs, r);
-  try { window.stats8?.h('dela'); } catch { /* ok */ }
+  try { window.stats8?.h('dela'); window.stats8?.h(cs.daily ? 'dela_dag' : cs.practice ? 'dela_ovning' : 'dela_fall'); } catch { /* ok */ }
   const P = window.Capacitor?.isNativePlatform?.() ? window.Capacitor.Plugins : null;
   try {
     if (P?.Filesystem && P?.Share) {

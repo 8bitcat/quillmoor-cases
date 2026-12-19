@@ -52,7 +52,7 @@ for (const lang of koder) {
     await bild(id + '-scen');
     for (const t of ['suspects', 'board', 'accuse']) {
       await ev(async (t) => { (await import('./js/play.js'))._play.tab = t; }, t);
-      if (t === 'suspects') { await pg.waitForTimeout(150); const hs = await ev(() => window.__qm.hits || []); const cl = hs.filter((h) => h.w === 28 && h.h === 28).sort((a, b) => a.x - b.x); if (cl[0]) { await tap(cl[0].x + 14, cl[0].y + 14); await bild(id + '-svar'); await skip(); } }
+      if (t === 'suspects') { await pg.waitForTimeout(150); const hs = await ev(() => window.__qm.hits || []); const cl = hs.filter((h) => h.w === 28 && h.h === 28 && h.y > 90).sort((a, b) => a.x - b.x); if (cl[0]) { await tap(cl[0].x + 14, cl[0].y + 14); await bild(id + '-svar'); await skip(); } }
       if (t === 'board') await ev(() => { const q = window.__qm, cs = q.currentCase(), L = {}; for (const k of Object.keys(cs.clues)) for (const s of cs.suspects) { const f = q.fits(cs, k, s.who); if (f != null) (L[k] ||= {})[s.who] = f; } q.S.cur.links = L; });
       await bild(id + '-' + t);
     }
