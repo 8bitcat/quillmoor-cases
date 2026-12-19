@@ -120,7 +120,7 @@ export function drawHome(c, dt) {
   const erbj = offerLeft();
   const btns = [['gift', () => G.show('gift'), giftReady(), ['Gift', 'Gåva']], ['mission', () => openGoals(), goalsDot(), ['Goals', 'Mål']], ['office', () => G.go('office'), false, ['Office', 'Kontor']], ['friends', () => G.show('friends'), false, ['Friends', 'Kompisar']], ['shop', () => G.show('shop', erbj > 0 ? { mark: 'starter', from: 'start_erbj' } : { from: 'start' }), erbj > 0, ['Shop', 'Butik']], ['settings', () => G.show('settings'), false, ['More', 'Mer']]];
   const gap = Math.floor((iw - btns.length * 24) / (btns.length - 1));
-  btns.forEach(([ic, fn, dot, nm], i) => { const bx2 = ix + i * (24 + gap); iconButton(c, bx2, y, ic, fn, { size: 24, dot, tall: 36 }); const tid = ic === 'shop' && erbj > 0; text(c, tid ? hms(erbj).slice(0, 5) : L(nm), bx2 + 12, y + 27, { align: 'c', color: tid ? PAL.gold1 : PAL.fog2 }); });
+  btns.forEach(([ic, fn, dot, nm], i) => { const bx2 = ix + i * (24 + gap); iconButton(c, bx2, y, ic, fn, { size: 24, dot, tall: 36 }); const tid = ic === 'shop' && erbj > 0; let ord = L(nm); while (ord.length > 2 && textW(ord) > 24 + gap - 2) ord = ord.slice(0, -2) + '.'; text(c, tid ? hms(erbj).slice(0, 5) : ord, bx2 + 12, y + 27, { align: 'c', color: tid ? PAL.gold1 : PAL.fog2 }); });
 }
 
 // ---------- kartan ----------

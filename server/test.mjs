@@ -66,7 +66,7 @@ try {
 
   // ---- dagens fall + kompispush (torrkörd) ----
   check((await post('/dag', { id: A.id, dag: '2020-01-01', stjarnor: 3, tips: 0, ledtradar: 4 })).fel === 'dag', "/dag med fel datum → fel:'dag'");
-  const d1 = await post('/dag', { id: A.id, dag: idag, stjarnor: 3, tips: 2, ledtradar: 7, streak: 5, rang: 2, nyckel, torr: true });
+  const d1 = await post('/dag', { id: A.id, dag: idag, stjarnor: 3, tips: 2, ledtradar: 7, tid: 187, streak: 5, rang: 2, nyckel, torr: true });
   const till = (d1.push || []).map((x) => x.kod);
   check(d1.ok && till.includes(B.kod), 'A löser dagens fall: B (vaken, har pushkod, olöst) får push');
   check(!till.includes(C.kod), 'C får ingen push (tysta timmar 22–08 hos C)');
@@ -75,7 +75,7 @@ try {
   check(tB === "Foggy Owl solved today's case with 2 hints. Can you beat that?", `engelsk text till B: «${tB}»`);
   const bl2 = await get(`/vanner?id=${B.id}&dag=${idag}`);
   const a2 = bl2.vanner.find((x) => x.kod === A.kod);
-  check(a2 && a2.idag && a2.idag.stjarnor === 3 && a2.idag.tips === 2 && a2.idag.ledtradar === 7 && a2.idag.t > 0 && a2.streak === 5 && a2.rang === 2, 'B ser A:s resultat i dag (stjärnor, tips, ledtrådar, t) + streak och rang');
+  check(a2 && a2.idag && a2.idag.stjarnor === 3 && a2.idag.tips === 2 && a2.idag.ledtradar === 7 && a2.idag.tid === 187 && a2.idag.t > 0 && a2.streak === 5 && a2.rang === 2, 'B ser A:s resultat i dag (stjärnor, tips, ledtrådar, t) + streak och rang');
   const d2 = await post('/dag', { id: A.id, dag: idag, stjarnor: 1, tips: 9, ledtradar: 1, nyckel, torr: true });
   check(d2.ok && d2.push.length === 0, '/dag en gång till samma dag: ingen ny push');
   check((await get(`/vanner?id=${B.id}&dag=${idag}`)).vanner.find((x) => x.kod === A.kod).idag.tips === 2, '… och första resultatet står kvar');

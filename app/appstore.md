@@ -4,12 +4,12 @@ Läses av `node app/tools/asc-app.mjs info|version` (kodblocken under de feta ru
 
 **Name**
 ```
-Quillmoor Cases
+Whodunit: Detective Puzzle
 ```
 
 **Subtitle**
 ```
-Mysig detektivgåta i pixelstil
+Mysiga mysterier med ledtrådar
 ```
 
 **Promotional Text**
@@ -49,14 +49,16 @@ Gjort av 8bitcat.
 
 **What's New**
 ```
-Quillmoor talar nu 15 språk.
+Quillmoor talar nu 15 språk, och det finns mer att göra varje dag.
 
-• Hela spelet, alla 26 fall och dagens fall, på svenska, engelska, tyska, franska, spanska, italienska, portugisiska, nederländska, norska, danska, finska, polska, turkiska, indonesiska och tjeckiska.
-• Välj språk i inställningarna. Från början följer spelet din telefon.
-• Mindre rättningar på Marknaden.
+• Hela spelet på 15 språk. Välj ditt i inställningarna.
+• Ett fall till: ett nytt övningsfall när dagens fall är löst.
+• Första fallet i Hamnen är gratis, och gårdagens dagsfall också.
+• En kalender över dina dagsfall, ett svårt läge och nya ranger efter Mästerdetektiv.
+• En kortare guide, större knappar och ett tydligt svar när en anklagelse är fel.
 ```
 
 **Keywords**
 ```
-detektiv,mysterium,pussel,logik,ledtrådar,gåta,pixel,mysig,dagens,deckare,fall,klurig,utredning
+mysterium,ledtråd,logik,brott,mysig,gåta,deckare,dagens,pixel,utredning,fall,misstänkt,klurig,lös
 ```

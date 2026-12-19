@@ -54,7 +54,9 @@ async function utdrag() {
       if (!/[A-Za-z]/.test(en)) continue;
       const rad = src.slice(0, m.index).split('\n').length;
       const kort = Math.max(en.length, sv.length) <= 12;
-      add(del, en, sv, del === 'dag' ? Math.max(170, en.length + 20) : Math.ceil(Math.max(en.length, sv.length) * 1.3) + (kort ? 6 : 4), `${f}:${rad}`);
+      // orden under startskärmens sex ikoner har 36 enheter var: högst åtta tecken
+      const ikon = f === 'screens.js' && ['Gift', 'Goals', 'Office', 'Friends', 'Shop', 'More'].includes(en) && /btns = \[\['gift'/.test(src.split('\n')[rad - 1] || '');
+      add(del, en, sv, ikon ? 8 : del === 'dag' ? Math.max(170, en.length + 20) : Math.ceil(Math.max(en.length, sv.length) * 1.3) + (kort ? 6 : 4), `${f}:${rad}${ikon ? ' (label under a home screen icon, max 8 characters, abbreviate if needed)' : ''}`);
     }
   }
   // 4. butiken: köpens namn, Game Center, händelsen och serverns pushtexter (egna id:n, läses av app/tools och servern)

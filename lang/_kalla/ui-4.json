@@ -1,0 +1,765 @@
+[
+ {
+  "id": "1cseeby",
+  "en": "Purchases are made in the iPhone app.",
+  "sv": "Köp görs i iPhone-appen.",
+  "max": 53,
+  "ctx": "screens.js:265"
+ },
+ {
+  "id": "m8ph4",
+  "en": "Waiting for approval.",
+  "sv": "Väntar på godkännande.",
+  "max": 33,
+  "ctx": "screens.js:265"
+ },
+ {
+  "id": "kuvam0",
+  "en": "The purchase did not go through.",
+  "sv": "Köpet gick inte igenom.",
+  "max": 46,
+  "ctx": "screens.js:265"
+ },
+ {
+  "id": "1y2fvmg",
+  "en": "Ends in {0}",
+  "sv": "Slutar om {0}",
+  "max": 21,
+  "ctx": "screens.js:289"
+ },
+ {
+  "id": "1n5gyia",
+  "en": "On their own the Harbor and the Market cost {0} + {1}.",
+  "sv": "Var för sig kostar Hamnen och Marknaden {0} + {1}.",
+  "max": 75,
+  "ctx": "screens.js:291"
+ },
+ {
+  "id": "1nn0if0",
+  "en": "Unlocked",
+  "sv": "Upplåst",
+  "max": 17,
+  "ctx": "screens.js:292"
+ },
+ {
+  "id": "ffako5",
+  "en": "Restore purchases",
+  "sv": "Återställ köp",
+  "max": 27,
+  "ctx": "screens.js:298"
+ },
+ {
+  "id": "1g43f85",
+  "en": "Could not reach the App Store.",
+  "sv": "Kunde inte nå App Store.",
+  "max": 43,
+  "ctx": "screens.js:298"
+ },
+ {
+  "id": "1fj8un3",
+  "en": "Purchases restored.",
+  "sv": "Köpen är återställda.",
+  "max": 32,
+  "ctx": "screens.js:298"
+ },
+ {
+  "id": "16p3od5",
+  "en": "Nothing to restore.",
+  "sv": "Inget att återställa.",
+  "max": 32,
+  "ctx": "screens.js:298"
+ },
+ {
+  "id": "1fe45ct",
+  "en": "One-time purchases, no subscriptions. No ads, ever.",
+  "sv": "Engångsköp, inga prenumerationer. Aldrig någon reklam.",
+  "max": 75,
+  "ctx": "screens.js:299"
+ },
+ {
+  "id": "yfa6ud",
+  "en": "Daily reward",
+  "sv": "Dagens belöning",
+  "max": 24,
+  "ctx": "screens.js:304"
+ },
+ {
+  "id": "zo7n8l",
+  "en": "freeze ready",
+  "sv": "frysskydd redo",
+  "max": 23,
+  "ctx": "screens.js:307"
+ },
+ {
+  "id": "18la7cf",
+  "en": "freeze used",
+  "sv": "frysskydd använt",
+  "max": 25,
+  "ctx": "screens.js:307"
+ },
+ {
+  "id": "8rkf4z",
+  "en": "Day {0}",
+  "sv": "Dag {0}",
+  "max": 16,
+  "ctx": "screens.js:314"
+ },
+ {
+  "id": "4j3f98",
+  "en": "magnifiers",
+  "sv": "luppar",
+  "max": 19,
+  "ctx": "screens.js:316"
+ },
+ {
+  "id": "u83y07",
+  "en": "magnifier",
+  "sv": "lupp",
+  "max": 18,
+  "ctx": "screens.js:316"
+ },
+ {
+  "id": "1u53aa9",
+  "en": "Collect",
+  "sv": "Ta emot",
+  "max": 16,
+  "ctx": "screens.js:320"
+ },
+ {
+  "id": "17kt0di",
+  "en": "{0} magnifiers",
+  "sv": "{0} luppar",
+  "max": 23,
+  "ctx": "screens.js:320"
+ },
+ {
+  "id": "w6vvmq",
+  "en": "Come back tomorrow for the next card. A missed day never takes anything away.",
+  "sv": "Kom tillbaka i morgon för nästa kort. En missad dag tar aldrig bort något.",
+  "max": 105,
+  "ctx": "screens.js:321"
+ },
+ {
+  "id": "1fp7spz",
+  "en": "New rank: {0}",
+  "sv": "Ny rang: {0}",
+  "max": 21,
+  "ctx": "screens.js:335"
+ },
+ {
+  "id": "jpyra",
+  "en": "Quillmoor tips its hat. The Detective License is waiting in the shop.",
+  "sv": "Quillmoor lyfter på hatten. Detektivlicensen väntar i butiken.",
+  "max": 94,
+  "ctx": "screens.js:335"
+ },
+ {
+  "id": "1t1m6gi",
+  "en": "Quillmoor is starting to talk about you.",
+  "sv": "Quillmoor har börjat prata om dig.",
+  "max": 56,
+  "ctx": "screens.js:335"
+ },
+ {
+  "id": "m2bcgo",
+  "en": "Share",
+  "sv": "Dela",
+  "max": 13,
+  "ctx": "screens.js:346"
+ },
+ {
+  "id": "1d5e4gf",
+  "en": "Archive of past cases",
+  "sv": "Arkivet med gamla fall",
+  "max": 33,
+  "ctx": "screens.js:349"
+ },
+ {
+  "id": "1cuklmm",
+  "en": "Unlock the Market",
+  "sv": "Lås upp Marknaden",
+  "max": 27,
+  "ctx": "screens.js:357"
+ },
+ {
+  "id": "1afvc68",
+  "en": "Unlock the Harbor",
+  "sv": "Lås upp Hamnen",
+  "max": 27,
+  "ctx": "screens.js:357"
+ },
+ {
+  "id": "1r7w7id",
+  "en": "Free case",
+  "sv": "Gratis fall",
+  "max": 21,
+  "ctx": "screens.js:366"
+ },
+ {
+  "id": "1bery8v",
+  "en": "New case",
+  "sv": "Nytt fall",
+  "max": 18,
+  "ctx": "screens.js:366"
+ },
+ {
+  "id": "13g91js",
+  "en": "Solve the case before this one first.",
+  "sv": "Lös fallet före det här först.",
+  "max": 53,
+  "ctx": "screens.js:367"
+ },
+ {
+  "id": "1ndjk5h",
+  "en": "What you learn about someone holds in every case.",
+  "sv": "Det du lär dig om någon gäller i alla fall.",
+  "max": 68,
+  "ctx": "screens.js:375"
+ },
+ {
+  "id": "105mvcm",
+  "en": "Complete: {0}/{1}",
+  "sv": "Kompletta: {0}/{1}",
+  "max": 28,
+  "ctx": "screens.js:377"
+ },
+ {
+  "id": "1r6aujk",
+  "en": "10 = 1 magnifier · all = 3",
+  "sv": "10 = 1 lupp · alla = 3",
+  "max": 38,
+  "ctx": "screens.js:378"
+ },
+ {
+  "id": "iclvek",
+  "en": "Older daily cases open with the Detective License. Today's and yesterday's cases are always free.",
+  "sv": "Äldre dagsfall öppnas med Detektivlicensen. Dagens och gårdagens fall är alltid gratis.",
+  "max": 131,
+  "ctx": "screens.js:406"
+ },
+ {
+  "id": "1g0a97n",
+  "en": "Your code",
+  "sv": "Din kod",
+  "max": 18,
+  "ctx": "screens.js:429"
+ },
+ {
+  "id": "18kthsp",
+  "en": "Enter a friend's code",
+  "sv": "Skriv en kompis kod",
+  "max": 32,
+  "ctx": "screens.js:436"
+ },
+ {
+  "id": "e494g3",
+  "en": "No detective has that code.",
+  "sv": "Ingen detektiv har den koden.",
+  "max": 42,
+  "ctx": "screens.js:447"
+ },
+ {
+  "id": "1xasxa6",
+  "en": "That is your own code.",
+  "sv": "Det är din egen kod.",
+  "max": 33,
+  "ctx": "screens.js:447"
+ },
+ {
+  "id": "c8u1o0",
+  "en": "Could not reach the server.",
+  "sv": "Kunde inte nå servern.",
+  "max": 40,
+  "ctx": "screens.js:447"
+ },
+ {
+  "id": "ew9em3",
+  "en": "Cancel",
+  "sv": "Avbryt",
+  "max": 14,
+  "ctx": "screens.js:451"
+ },
+ {
+  "id": "i1ud61",
+  "en": "Add a friend with a code",
+  "sv": "Lägg till kompis med kod",
+  "max": 36,
+  "ctx": "screens.js:454"
+ },
+ {
+  "id": "1669onn",
+  "en": "Looking for your friends …",
+  "sv": "Letar efter dina kompisar …",
+  "max": 40,
+  "ctx": "screens.js:457"
+ },
+ {
+  "id": "flleje",
+  "en": "No friends yet. Share your code, and you will see each other's result on the daily case.",
+  "sv": "Inga kompisar än. Dela din kod, så ser ni varandras resultat på dagens fall.",
+  "max": 119,
+  "ctx": "screens.js:457"
+ },
+ {
+  "id": "5mheaz",
+  "en": "{0} hints",
+  "sv": "{0} tips",
+  "max": 18,
+  "ctx": "screens.js:465"
+ },
+ {
+  "id": "33v28l",
+  "en": "not yet today",
+  "sv": "inte än i dag",
+  "max": 21,
+  "ctx": "screens.js:465"
+ },
+ {
+  "id": "ohwdis",
+  "en": "Music",
+  "sv": "Musik",
+  "max": 13,
+  "ctx": "screens.js:482"
+ },
+ {
+  "id": "1dvvwok",
+  "en": "Sound",
+  "sv": "Ljud",
+  "max": 13,
+  "ctx": "screens.js:483"
+ },
+ {
+  "id": "k1r2hg",
+  "en": "Reminders",
+  "sv": "Påminnelser",
+  "max": 21,
+  "ctx": "screens.js:484"
+ },
+ {
+  "id": "13a2nig",
+  "en": "Hard daily cases",
+  "sv": "Svåra dagsfall",
+  "max": 25,
+  "ctx": "screens.js:486"
+ },
+ {
+  "id": "1fuhpdm",
+  "en": "One answer per suspect in the daily case. 5 extra rank points.",
+  "sv": "Ett svar per misstänkt i dagens fall. 5 rangpoäng extra.",
+  "max": 85,
+  "ctx": "screens.js:486"
+ },
+ {
+  "id": "16us7mj",
+  "en": "Language",
+  "sv": "Språk",
+  "max": 17,
+  "ctx": "screens.js:488"
+ },
+ {
+  "id": "1dj8cao",
+  "en": "More games from 8bitcat",
+  "sv": "Fler spel från 8bitcat",
+  "max": 34,
+  "ctx": "screens.js:490"
+ },
+ {
+  "id": "12psvoz",
+  "en": "Show the guide again",
+  "sv": "Visa guiden igen",
+  "max": 30,
+  "ctx": "screens.js:491"
+ },
+ {
+  "id": "15inzq6",
+  "en": "Rate the game",
+  "sv": "Betygsätt spelet",
+  "max": 25,
+  "ctx": "screens.js:494"
+ },
+ {
+  "id": "1ip0imb",
+  "en": "Reset my code",
+  "sv": "Nollställ min kod",
+  "max": 27,
+  "ctx": "screens.js:495"
+ },
+ {
+  "id": "wujwnj",
+  "en": "Tap again to erase your friend code and friends from the server.",
+  "sv": "Tryck igen för att radera din kompiskod och dina vänner från servern.",
+  "max": 94,
+  "ctx": "screens.js:496"
+ },
+ {
+  "id": "19ofxmm",
+  "en": "Erased. You have a new code.",
+  "sv": "Raderat. Du har fått en ny kod.",
+  "max": 45,
+  "ctx": "screens.js:498"
+ },
+ {
+  "id": "18hhz4b",
+  "en": "Could not reach the server. Try again later.",
+  "sv": "Kunde inte nå servern. Försök igen senare.",
+  "max": 62,
+  "ctx": "screens.js:498"
+ },
+ {
+  "id": "1th4hrb",
+  "en": "Privacy",
+  "sv": "Integritet",
+  "max": 19,
+  "ctx": "screens.js:500"
+ },
+ {
+  "id": "txsyvc",
+  "en": "Support",
+  "sv": "Support",
+  "max": 16,
+  "ctx": "screens.js:501"
+ },
+ {
+  "id": "awpogz",
+  "en": "More games",
+  "sv": "Fler spel",
+  "max": 19,
+  "ctx": "screens.js:533"
+ },
+ {
+  "id": "m2825p",
+  "en": "Other games from 8bitcat. A tap opens the App Store.",
+  "sv": "Andra spel från 8bitcat. Ett tryck öppnar App Store.",
+  "max": 72,
+  "ctx": "screens.js:535"
+ },
+ {
+  "id": "169wzmx",
+  "en": "A knock a day",
+  "sv": "En knackning om dagen",
+  "max": 32,
+  "ctx": "screens.js:553"
+ },
+ {
+  "id": "x9t02s",
+  "en": "Well solved! A new case knocks on the Inkhorn's door every day. Shall I let you know when it does?",
+  "sv": "Bra löst! Ett nytt fall knackar på Bläckhornets dörr varje dag. Ska jag säga till när det gör det?",
+  "max": 132,
+  "ctx": "screens.js:555"
+ },
+ {
+  "id": "ejvcgp",
+  "en": "At most one reminder a day. You can turn it off in the settings.",
+  "sv": "Högst en påminnelse om dagen. Du kan stänga av det i inställningarna.",
+  "max": 94,
+  "ctx": "screens.js:556"
+ },
+ {
+  "id": "1dccvq5",
+  "en": "Yes, remind me",
+  "sv": "Ja, påminn mig",
+  "max": 23,
+  "ctx": "screens.js:557"
+ },
+ {
+  "id": "c9wfke",
+  "en": "Not now",
+  "sv": "Inte nu",
+  "max": 16,
+  "ctx": "screens.js:558"
+ },
+ {
+  "id": "h7brsh",
+  "en": "{0} magnifier",
+  "sv": "{0} lupp",
+  "max": 21,
+  "ctx": "screens.js:565"
+ },
+ {
+  "id": "10cagcz",
+  "en": "Fair",
+  "sv": "Festen",
+  "max": 14,
+  "ctx": "screens.js:571"
+ },
+ {
+  "id": "gmp1ge",
+  "en": "Missions",
+  "sv": "Uppdrag",
+  "max": 17,
+  "ctx": "screens.js:571"
+ },
+ {
+  "id": "yez4dz",
+  "en": "The fair opens when the Market does.",
+  "sv": "Festen öppnar när Marknaden gör det.",
+  "max": 51,
+  "ctx": "screens.js:579"
+ },
+ {
+  "id": "1smazbc",
+  "en": "The fair has packed up for this time. Thank you for coming! The Market stays open.",
+  "sv": "Festen har packat ihop för den här gången. Tack för att du kom! Marknaden är kvar.",
+  "max": 111,
+  "ctx": "screens.js:580"
+ },
+ {
+  "id": "m97a14",
+  "en": "The Market is open, and Quillmoor is celebrating. Solve one case a day, any case, and collect a gift at the stalls.",
+  "sv": "Marknaden är öppen, och Quillmoor firar. Lös ett fall om dagen, vilket som helst, och hämta en gåva vid stånden.",
+  "max": 154,
+  "ctx": "screens.js:581"
+ },
+ {
+  "id": "1rrn1xn",
+  "en": "Day {0} of {1}",
+  "sv": "Dag {0} av {1}",
+  "max": 23,
+  "ctx": "screens.js:582"
+ },
+ {
+  "id": "10nwg5l",
+  "en": "Today's case is solved",
+  "sv": "Dagens fall är löst",
+  "max": 33,
+  "ctx": "screens.js:594"
+ },
+ {
+  "id": "1v2rmo1",
+  "en": "Today: solve one case",
+  "sv": "I dag: lös ett fall",
+  "max": 32,
+  "ctx": "screens.js:594"
+ },
+ {
+  "id": "i29esv",
+  "en": "Collect: {0}",
+  "sv": "Hämta: {0}",
+  "max": 22,
+  "ctx": "screens.js:595"
+ },
+ {
+  "id": "16q9ltk",
+  "en": "Bonus: {0} magnifiers!",
+  "sv": "Bonus: {0} luppar!",
+  "max": 33,
+  "ctx": "screens.js:595"
+ },
+ {
+  "id": "1w9eb6r",
+  "en": "Collected. A new gift is at the stalls tomorrow.",
+  "sv": "Hämtad. En ny gåva finns vid stånden i morgon.",
+  "max": 67,
+  "ctx": "screens.js:596"
+ },
+ {
+  "id": "v320ji",
+  "en": "To the cases",
+  "sv": "Till fallen",
+  "max": 22,
+  "ctx": "screens.js:597"
+ },
+ {
+  "id": "1tceg2z",
+  "en": "{0}/{1} gifts for a bonus of {2} magnifiers",
+  "sv": "{0}/{1} gåvor till en bonus på {2} luppar",
+  "max": 60,
+  "ctx": "screens.js:598"
+ },
+ {
+  "id": "1lxzwis",
+  "en": "{0} of {1} earned",
+  "sv": "{0} av {1} tagna",
+  "max": 27,
+  "ctx": "screens.js:618"
+ },
+ {
+  "id": "40d1it",
+  "en": "Complete: {0} and {1} magnifiers",
+  "sv": "Komplett: {0} och {1} luppar",
+  "max": 46,
+  "ctx": "screens.js:655"
+ },
+ {
+  "id": "cqqgts",
+  "en": "Reward: a new coat and {0} magnifiers",
+  "sv": "Belöning: en ny rock och {0} luppar",
+  "max": 53,
+  "ctx": "screens.js:655"
+ },
+ {
+  "id": "18x00o5",
+  "en": "Wardrobe",
+  "sv": "Garderob",
+  "max": 17,
+  "ctx": "screens.js:660"
+ },
+ {
+  "id": "1yop2uj",
+  "en": "Rewards",
+  "sv": "Belöningar",
+  "max": 19,
+  "ctx": "screens.js:682"
+ },
+ {
+  "id": "17xfl1b",
+  "en": "Calendar",
+  "sv": "Kalender",
+  "max": 17,
+  "ctx": "screens.js:696"
+ },
+ {
+  "id": "1nl5n04",
+  "en": "Daily cases solved",
+  "sv": "Lösta dagsfall",
+  "max": 28,
+  "ctx": "screens.js:707"
+ },
+ {
+  "id": "7dvg4r",
+  "en": "Streak now",
+  "sv": "Sviten nu",
+  "max": 19,
+  "ctx": "screens.js:708"
+ },
+ {
+  "id": "ak1hir",
+  "en": "Best streak",
+  "sv": "Bästa svit",
+  "max": 21,
+  "ctx": "screens.js:709"
+ },
+ {
+  "id": "1goexo2",
+  "en": "Flawless daily cases",
+  "sv": "Felfria dagsfall",
+  "max": 30,
+  "ctx": "screens.js:710"
+ },
+ {
+  "id": "17w7h1t",
+  "en": "Average time",
+  "sv": "Snittid",
+  "max": 22,
+  "ctx": "screens.js:711"
+ },
+ {
+  "id": "lcck9u",
+  "en": "Could not load the language.",
+  "sv": "Kunde inte ladda språket.",
+  "max": 41,
+  "ctx": "screens.js:721"
+ },
+ {
+  "id": "10l20pk",
+  "en": "New in Quillmoor",
+  "sv": "Nytt i Quillmoor",
+  "max": 25,
+  "ctx": "screens.js:725"
+ },
+ {
+  "id": "3gag47",
+  "en": "The Market is open!",
+  "sv": "Marknaden är öppen!",
+  "max": 29,
+  "ctx": "screens.js:727"
+ },
+ {
+  "id": "2wnszc",
+  "en": "Eight new, harder cases at the night market. The first one is free.",
+  "sv": "Åtta nya, svårare fall på nattmarknaden. Det första är gratis.",
+  "max": 92,
+  "ctx": "screens.js:729"
+ },
+ {
+  "id": "1ie4crb",
+  "en": "Four new townsfolk: Tilda, Oskar, Mirabel and Bram.",
+  "sv": "Fyra nya stadsbor: Tilda, Oskar, Mirabel och Bram.",
+  "max": 71,
+  "ctx": "screens.js:730"
+ },
+ {
+  "id": "8ofsag",
+  "en": "Hidden curios, collections and new coats for the porter.",
+  "sv": "Gömda kuriosa, samlingar och nya rockar till portiern.",
+  "max": 77,
+  "ctx": "screens.js:731"
+ },
+ {
+  "id": "2jz2ao",
+  "en": "Market Fair: a gift every day you solve a case.",
+  "sv": "Marknadsfesten: en gåva varje dag du löser ett fall.",
+  "max": 72,
+  "ctx": "screens.js:732"
+ },
+ {
+  "id": "j40gzs",
+  "en": "Missions, awards and Game Center leaderboards.",
+  "sv": "Uppdrag, utmärkelser och topplistor i Game Center.",
+  "max": 69,
+  "ctx": "screens.js:733"
+ },
+ {
+  "id": "kd3ejd",
+  "en": "To the Market",
+  "sv": "Till Marknaden",
+  "max": 23,
+  "ctx": "screens.js:737"
+ },
+ {
+  "id": "11009cc",
+  "en": "Well solved, porter! A welcome gift from the Inkhorn:",
+  "sv": "Bra löst, portier! En välkomstgåva från Bläckhornet:",
+  "max": 73,
+  "ctx": "screens.js:749"
+ },
+ {
+  "id": "dy23sm",
+  "en": "6 magnifiers",
+  "sv": "6 luppar",
+  "max": 22,
+  "ctx": "screens.js:750"
+ },
+ {
+  "id": "1mfci06",
+  "en": "Offer ends in {0}",
+  "sv": "Erbjudandet slutar om {0}",
+  "max": 37,
+  "ctx": "screens.js:752"
+ },
+ {
+  "id": "11483if",
+  "en": "Quillmoor Cases – {0}\n{1}\nSolved with {2} clues, {3} hints.\nCan you beat that?",
+  "sv": "Quillmoor Cases – {0}\n{1}\nLöst med {2} ledtrådar, {3} tips.\nKlarar du det?",
+  "max": 106,
+  "ctx": "share.js:17"
+ },
+ {
+  "id": "yxksag",
+  "en": "Quillmoor Cases – daily case {0}\n{1}\nSolved with {2} clues, {3} hints.\nCan you beat that?",
+  "sv": "Quillmoor Cases – dagens fall {0}\n{1}\nLöst med {2} ledtrådar, {3} tips.\nKlarar du det?",
+  "max": 120,
+  "ctx": "share.js:18"
+ },
+ {
+  "id": "7b2t5l",
+  "en": "Solved with {0} clues, {1} hints",
+  "sv": "Löst med {0} ledtrådar, {1} tips",
+  "max": 46,
+  "ctx": "share.js:32"
+ },
+ {
+  "id": "1v2fnbs",
+  "en": "Can you beat that?",
+  "sv": "Klarar du det?",
+  "max": 28,
+  "ctx": "share.js:35"
+ },
+ {
+  "id": "fpgd16",
+  "en": "Solve today's case with me in Quillmoor Cases! Add me as a friend – my code: {0}",
+  "sv": "Lös dagens fall med mig i Quillmoor Cases! Lägg till mig som kompis – min kod: {0}",
+  "max": 111,
+  "ctx": "share.js:62"
+ }
+]

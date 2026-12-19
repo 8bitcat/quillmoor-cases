@@ -1,164 +1,381 @@
 [
  {
+  "id": "jm7v6v",
+  "en": "Complete the Market trophies.",
+  "sv": "Samla alla troféer på Marknaden.",
+  "max": 46,
+  "ctx": "meta.js:24"
+ },
+ {
+  "id": "17djsgi",
+  "en": "Curio amber",
+  "sv": "Bärnsten",
+  "max": 21,
+  "ctx": "meta.js:25"
+ },
+ {
+  "id": "fu48vh",
+  "en": "Find all eight curios.",
+  "sv": "Hitta alla åtta kuriosa.",
+  "max": 36,
+  "ctx": "meta.js:25"
+ },
+ {
+  "id": "1oq7cxp",
+  "en": "Brass-button teal",
+  "sv": "Blågrön med mässing",
+  "max": 29,
+  "ctx": "meta.js:26"
+ },
+ {
+  "id": "i1ucmk",
+  "en": "Comes with the Starter Kit.",
+  "sv": "Följer med Startpaketet.",
+  "max": 40,
+  "ctx": "meta.js:26"
+ },
+ {
+  "id": "o9s532",
+  "en": "Regatta ivory",
+  "sv": "Regattavit",
+  "max": 21,
+  "ctx": "meta.js:27"
+ },
+ {
+  "id": "n4gty6",
+  "en": "In the Tailor's Trunk.",
+  "sv": "Finns i Skräddarens koffert.",
+  "max": 41,
+  "ctx": "meta.js:27"
+ },
+ {
+  "id": "jxb14q",
+  "en": "Parade scarlet",
+  "sv": "Paradröd",
+  "max": 23,
+  "ctx": "meta.js:28"
+ },
+ {
+  "id": "1xz40td",
+  "en": "Midnight",
+  "sv": "Midnatt",
+  "max": 17,
+  "ctx": "meta.js:29"
+ },
+ {
+  "id": "vkqge7",
+  "en": "Lantern Quarter trophies",
+  "sv": "Lyktkvarterens troféer",
+  "max": 36,
+  "ctx": "meta.js:34"
+ },
+ {
+  "id": "1onr53v",
+  "en": "Harbor trophies",
+  "sv": "Hamnens troféer",
+  "max": 24,
+  "ctx": "meta.js:35"
+ },
+ {
+  "id": "1dnzxkx",
+  "en": "Market trophies",
+  "sv": "Marknadens troféer",
+  "max": 28,
+  "ctx": "meta.js:36"
+ },
+ {
+  "id": "1n7vm3o",
+  "en": "Market curios",
+  "sv": "Marknadens kuriosa",
+  "max": 28,
+  "ctx": "meta.js:37"
+ },
+ {
+  "id": "1skffyz",
+  "en": "Night Porter",
+  "sv": "Nattportier",
+  "max": 22,
+  "ctx": "meta.js:77"
+ },
+ {
+  "id": "1nlv2wn",
+  "en": "Solve your first case.",
+  "sv": "Lös ditt första fall.",
+  "max": 33,
+  "ctx": "meta.js:77"
+ },
+ {
+  "id": "1nwjwwt",
+  "en": "Lanterns Lit",
+  "sv": "Lyktorna tända",
+  "max": 23,
+  "ctx": "meta.js:78"
+ },
+ {
+  "id": "rq3rv7",
+  "en": "Solve every case in the Lantern Quarter.",
+  "sv": "Lös alla fall i Lyktkvarteren.",
+  "max": 56,
+  "ctx": "meta.js:78"
+ },
+ {
+  "id": "goo8if",
+  "en": "Harbor Master",
+  "sv": "Hamnens mästare",
+  "max": 24,
+  "ctx": "meta.js:79"
+ },
+ {
+  "id": "jg0xnj",
+  "en": "Solve every case in the Harbor.",
+  "sv": "Lös alla fall i Hamnen.",
+  "max": 45,
+  "ctx": "meta.js:79"
+ },
+ {
+  "id": "1o9yoth",
+  "en": "Honest Scales",
+  "sv": "Ärliga vågar",
+  "max": 21,
+  "ctx": "meta.js:80"
+ },
+ {
+  "id": "1phb7hz",
+  "en": "Solve every case at the Market.",
+  "sv": "Lös alla fall på Marknaden.",
+  "max": 45,
+  "ctx": "meta.js:80"
+ },
+ {
+  "id": "ciucbq",
+  "en": "Not a Thread Wrong",
+  "sv": "Inte en tråd fel",
+  "max": 28,
+  "ctx": "meta.js:81"
+ },
+ {
+  "id": "1m2lmyh",
+  "en": "Solve a Market case flawlessly.",
+  "sv": "Lös ett fall på Marknaden felfritt.",
+  "max": 50,
+  "ctx": "meta.js:81"
+ },
+ {
+  "id": "1243g8b",
+  "en": "Sharp Eyes",
+  "sv": "Skarpa ögon",
+  "max": 21,
+  "ctx": "meta.js:82"
+ },
+ {
+  "id": "6e6z00",
+  "en": "Solve 5 cases flawlessly.",
+  "sv": "Lös 5 fall felfritt.",
+  "max": 37,
+  "ctx": "meta.js:82"
+ },
+ {
+  "id": "ejtous",
+  "en": "Gold Seal",
+  "sv": "Guldsigillet",
+  "max": 22,
+  "ctx": "meta.js:83"
+ },
+ {
+  "id": "1ps99w9",
+  "en": "Solve 20 cases flawlessly.",
+  "sv": "Lös 20 fall felfritt.",
+  "max": 38,
+  "ctx": "meta.js:83"
+ },
+ {
+  "id": "1rhtc9m",
+  "en": "A Week of Knocks",
+  "sv": "En vecka av knackningar",
+  "max": 34,
+  "ctx": "meta.js:84"
+ },
+ {
+  "id": "7sw82c",
+  "en": "Solve the daily case 7 days in a row.",
+  "sv": "Lös dagens fall 7 dagar i rad.",
+  "max": 53,
+  "ctx": "meta.js:84"
+ },
+ {
+  "id": "nr3spx",
+  "en": "Lantern Never Out",
+  "sv": "Lyktan slocknar aldrig",
+  "max": 33,
+  "ctx": "meta.js:85"
+ },
+ {
+  "id": "rprwy2",
+  "en": "Solve the daily case 30 days in a row.",
+  "sv": "Lös dagens fall 30 dagar i rad.",
+  "max": 54,
+  "ctx": "meta.js:85"
+ },
+ {
   "id": "1eb439e",
   "en": "Regular at the Inkhorn",
   "sv": "Stamgäst på Bläckhornet",
   "max": 34,
-  "ctx": "meta.js:74"
+  "ctx": "meta.js:86"
  },
  {
   "id": "whi129",
   "en": "Solve 10 daily cases.",
   "sv": "Lös 10 dagsfall.",
   "max": 32,
-  "ctx": "meta.js:74"
+  "ctx": "meta.js:86"
  },
  {
   "id": "t297bl",
   "en": "Talk of the Town",
   "sv": "Hela stans samtalsämne",
   "max": 33,
-  "ctx": "meta.js:75"
+  "ctx": "meta.js:87"
  },
  {
   "id": "993bml",
   "en": "Solve 50 daily cases.",
   "sv": "Lös 50 dagsfall.",
   "max": 32,
-  "ctx": "meta.js:75"
+  "ctx": "meta.js:87"
  },
  {
   "id": "17ansum",
   "en": "Magpie",
   "sv": "Skata",
   "max": 14,
-  "ctx": "meta.js:76"
+  "ctx": "meta.js:88"
  },
  {
   "id": "uxq9n",
   "en": "Find all eight curios at the Market.",
   "sv": "Hitta alla åtta kuriosa på Marknaden.",
   "max": 53,
-  "ctx": "meta.js:76"
+  "ctx": "meta.js:88"
  },
  {
   "id": "ntokmc",
   "en": "Knows Everyone",
   "sv": "Känner alla",
   "max": 23,
-  "ctx": "meta.js:77"
+  "ctx": "meta.js:89"
  },
  {
   "id": "vx1gqd",
   "en": "Fill in every note about the townsfolk.",
   "sv": "Fyll i alla anteckningar om stadsborna.",
   "max": 55,
-  "ctx": "meta.js:77"
+  "ctx": "meta.js:89"
  },
  {
   "id": "1iasb8n",
   "en": "Reach the highest rank.",
   "sv": "Nå den högsta rangen.",
   "max": 34,
-  "ctx": "meta.js:78"
+  "ctx": "meta.js:90"
  },
  {
   "id": "1otndk",
   "en": "Follow the lanterns",
   "sv": "Följ lyktorna",
   "max": 29,
-  "ctx": "meta.js:96"
+  "ctx": "meta.js:108"
  },
  {
   "id": "1xydzw0",
   "en": "Open the Market on the town map.",
   "sv": "Öppna Marknaden på stadskartan.",
   "max": 46,
-  "ctx": "meta.js:96"
+  "ctx": "meta.js:108"
  },
  {
   "id": "s6wcoh",
   "en": "First night at the Market",
   "sv": "Första natten på Marknaden",
   "max": 38,
-  "ctx": "meta.js:97"
+  "ctx": "meta.js:109"
  },
  {
   "id": "1wv79yy",
   "en": "Solve the first Market case. It is free.",
   "sv": "Lös Marknadens första fall. Det är gratis.",
   "max": 59,
-  "ctx": "meta.js:97"
+  "ctx": "meta.js:109"
  },
  {
   "id": "jnqvf9",
   "en": "Pocket treasures",
   "sv": "Skatter i fickan",
   "max": 25,
-  "ctx": "meta.js:98"
+  "ctx": "meta.js:110"
  },
  {
   "id": "1h13gvu",
   "en": "Find 3 curios hidden in Market scenes.",
   "sv": "Hitta 3 kuriosa gömda i Marknadens scener.",
   "max": 59,
-  "ctx": "meta.js:98"
+  "ctx": "meta.js:110"
  },
  {
   "id": "1e1kbwr",
   "en": "New faces",
   "sv": "Nya ansikten",
   "max": 22,
-  "ctx": "meta.js:99"
+  "ctx": "meta.js:111"
  },
  {
   "id": "pelgl8",
   "en": "Note 8 traits of the Market folk.",
   "sv": "Anteckna 8 kännetecken hos Marknadens folk.",
   "max": 60,
-  "ctx": "meta.js:99"
+  "ctx": "meta.js:111"
  },
  {
   "id": "rga834",
   "en": "Halfway down the lane",
   "sv": "Halvvägs genom gränden",
   "max": 33,
-  "ctx": "meta.js:100"
+  "ctx": "meta.js:112"
  },
  {
   "id": "ytux79",
   "en": "Solve 4 Market cases.",
   "sv": "Lös 4 fall på Marknaden.",
   "max": 36,
-  "ctx": "meta.js:100"
+  "ctx": "meta.js:112"
  },
  {
   "id": "yskhm0",
   "en": "One answer each",
   "sv": "Ett svar var",
   "max": 24,
-  "ctx": "meta.js:101"
+  "ctx": "meta.js:113"
  },
  {
   "id": "1askg2a",
   "en": "The scales that lie",
   "sv": "Vågarna som ljuger",
   "max": 29,
-  "ctx": "meta.js:102"
+  "ctx": "meta.js:114"
  },
  {
   "id": "wk8f6a",
   "en": "Solve all 8 Market cases.",
   "sv": "Lös alla 8 fall på Marknaden.",
   "max": 42,
-  "ctx": "meta.js:102"
+  "ctx": "meta.js:114"
  },
  {
   "id": "1umevgh",
   "en": "Market Fair",
   "sv": "Marknadsfesten",
   "max": 23,
-  "ctx": "meta.js:118"
+  "ctx": "meta.js:130"
  },
  {
   "id": "844547",
@@ -277,671 +494,286 @@
   "en": "Look around",
   "sv": "Se dig omkring",
   "max": 23,
-  "ctx": "play.js:33"
+  "ctx": "play.js:38"
  },
  {
   "id": "1do6pln",
   "en": "Tap things in the scene. Clues glimmer in gold.",
   "sv": "Tryck på saker i scenen. Ledtrådar glimmar i guld.",
   "max": 69,
-  "ctx": "play.js:33"
+  "ctx": "play.js:38"
  },
  {
   "id": "1j47hox",
   "en": "All clues found. Time to question the suspects.",
   "sv": "Alla ledtrådar hittade. Dags att förhöra de misstänkta.",
   "max": 76,
-  "ctx": "play.js:80"
+  "ctx": "play.js:86"
  },
  {
   "id": "1or7j3r",
   "en": "Curio for your collection! {0}/8",
   "sv": "Kuriosa till samlingen! {0}/8",
   "max": 46,
-  "ctx": "play.js:85"
+  "ctx": "play.js:91"
  },
  {
   "id": "pr12pz",
   "en": "Clues {0}/{1}",
   "sv": "Ledtrådar {0}/{1}",
   "max": 27,
-  "ctx": "play.js:114"
+  "ctx": "play.js:121"
+ },
+ {
+  "id": "vt0n1o",
+  "en": "Seen {0}/{1}",
+  "sv": "Sett {0}/{1}",
+  "max": 22,
+  "ctx": "play.js:122"
  },
  {
   "id": "17rbhhc",
   "en": "Notebook",
   "sv": "Anteckningar",
   "max": 22,
-  "ctx": "play.js:133"
+  "ctx": "play.js:145"
  },
  {
   "id": "1gmlr19",
   "en": "{0} will not answer more questions tonight.",
   "sv": "{0} svarar inte på fler frågor i kväll.",
   "max": 60,
-  "ctx": "play.js:149"
+  "ctx": "play.js:161"
  },
  {
   "id": "12qbuss",
   "en": "What do you say about this? {0}.",
   "sv": "Vad säger du om det här? {0}.",
   "max": 46,
-  "ctx": "play.js:157"
+  "ctx": "play.js:169"
  },
  {
   "id": "1pmtbpf",
   "en": "Noted: {0} – {1}: {2}",
   "sv": "Antecknat: {0} – {1}: {2}",
   "max": 37,
-  "ctx": "play.js:160"
+  "ctx": "play.js:172"
  },
  {
   "id": "17t059s",
   "en": "Show a clue",
   "sv": "Visa en ledtråd",
   "max": 24,
-  "ctx": "play.js:204"
+  "ctx": "play.js:221"
  },
  {
   "id": "1590mpm",
   "en": "Find a clue in the scene first.",
   "sv": "Hitta en ledtråd i scenen först.",
   "max": 46,
-  "ctx": "play.js:207"
+  "ctx": "play.js:224"
  },
  {
   "id": "rqcf8",
   "en": "Answers",
   "sv": "Svar",
   "max": 16,
-  "ctx": "play.js:222"
+  "ctx": "play.js:239"
+ },
+ {
+  "id": "1yk3ilz",
+  "en": "Hard mode: each suspect answers only one clue. Choose with care.",
+  "sv": "Svårt läge: varje misstänkt svarar bara på en ledtråd. Välj med omsorg.",
+  "max": 97,
+  "ctx": "play.js:250"
  },
  {
   "id": "oox8wp",
   "en": "At the Market each suspect answers only one clue. Choose with care.",
   "sv": "På Marknaden svarar varje misstänkt bara på en ledtråd. Välj med omsorg.",
   "max": 98,
-  "ctx": "play.js:233"
+  "ctx": "play.js:250"
  },
  {
   "id": "8k9kv0",
   "en": "Each suspect answers two clues. Their answers reveal traits for your notebook.",
   "sv": "Varje misstänkt svarar på två ledtrådar. Svaren avslöjar kännetecken till din anteckningsbok.",
   "max": 125,
-  "ctx": "play.js:233"
+  "ctx": "play.js:250"
  },
  {
   "id": "trprhz",
   "en": "This says nothing about {0}. The pin will not hold.",
   "sv": "Det här säger ingenting om {0}. Nålen fäster inte.",
   "max": 71,
-  "ctx": "play.js:246"
+  "ctx": "play.js:263"
  },
  {
   "id": "147ffty",
   "en": "It fits {0}",
   "sv": "Det passar på {0}",
   "max": 27,
-  "ctx": "play.js:251"
+  "ctx": "play.js:268"
  },
  {
   "id": "d6kdzd",
   "en": "Contradiction!",
   "sv": "Motsägelse!",
   "max": 23,
-  "ctx": "play.js:253"
+  "ctx": "play.js:271"
  },
  {
   "id": "q73itw",
   "en": "Choose a clue below first, then a suspect.",
   "sv": "Välj först en ledtråd här nedanför, sedan en misstänkt.",
   "max": 76,
-  "ctx": "play.js:276"
+  "ctx": "play.js:296"
  },
  {
   "id": "zxrn8x",
   "en": "Who does it point to?",
   "sv": "Vem pekar det på?",
   "max": 32,
-  "ctx": "play.js:299"
+  "ctx": "play.js:324"
  },
  {
   "id": "829knm",
   "en": "The board is empty. Find clues in the scene first.",
   "sv": "Tavlan är tom. Hitta ledtrådar i scenen först.",
   "max": 69,
-  "ctx": "play.js:302"
+  "ctx": "play.js:326"
  },
  {
   "id": "x74gv0",
   "en": "The board",
   "sv": "Tavlan",
   "max": 18,
-  "ctx": "play.js:306"
+  "ctx": "play.js:330"
  },
  {
   "id": "v59rxx",
   "en": "Pick a clue, then the suspect it points to. A gold thread fits. A red thread is a contradiction.",
   "sv": "Välj en ledtråd och sedan den misstänkte den pekar på. Guldtråd passar. Röd tråd är en motsägelse.",
   "max": 132,
-  "ctx": "play.js:306"
+  "ctx": "play.js:330"
  },
  {
   "id": "l3vih2",
   "en": "It was you, {0}. {1} and {2} leave no doubt.",
   "sv": "Det var du, {0}. {1} och {2} lämnar inga tvivel.",
   "max": 67,
-  "ctx": "play.js:334"
+  "ctx": "play.js:358"
+ },
+ {
+  "id": "1g28jy0",
+  "en": "✗ {0} proves nothing against {1}.",
+  "sv": "✗ {0} bevisar inget mot {1}.",
+  "max": 47,
+  "ctx": "play.js:362"
  },
  {
   "id": "1h8j86i",
   "en": "Ha! {0} proves nothing against me. Is that all you have?",
   "sv": "Ha! {0} bevisar ingenting mot mig. Är det allt du har?",
   "max": 77,
-  "ctx": "play.js:337"
+  "ctx": "play.js:362"
  },
  {
   "id": "nn5vn7",
   "en": "The instinct may be right, but the proof does not hold. I need two clues that truly point at this person.",
   "sv": "Känslan kan stämma, men bevisen håller inte. Jag behöver två ledtrådar som verkligen pekar på den här personen.",
   "max": 149,
-  "ctx": "play.js:337"
+  "ctx": "play.js:362"
+ },
+ {
+  "id": "10wfzww",
+  "en": "Nothing I have found points at this person. I need more clues.",
+  "sv": "Inget jag har hittat pekar på den här personen. Jag behöver fler ledtrådar.",
+  "max": 102,
+  "ctx": "play.js:366"
  },
  {
   "id": "v5wb10",
   "en": "Me? Certainly not! Look again, porter.",
   "sv": "Jag? Verkligen inte! Titta en gång till, portier.",
   "max": 68,
-  "ctx": "play.js:339"
+  "ctx": "play.js:369"
  },
  {
-  "id": "1lu33xi",
-  "en": "That did not hold. Something on the board contradicts it.",
-  "sv": "Det höll inte. Något på tavlan säger emot.",
-  "max": 79,
-  "ctx": "play.js:339"
+  "id": "1dz8i4m",
+  "en": "A wrong accusation costs a star.",
+  "sv": "En fel anklagelse kostar en stjärna.",
+  "max": 51,
+  "ctx": "play.js:369"
  },
  {
   "id": "dukgcg",
   "en": "Who did it?",
   "sv": "Vem gjorde det?",
   "max": 24,
-  "ctx": "play.js:344"
+  "ctx": "play.js:374"
  },
  {
   "id": "1wcyyca",
   "en": "Prove it with two clues",
   "sv": "Bevisa det med två ledtrådar",
   "max": 41,
-  "ctx": "play.js:350"
+  "ctx": "play.js:380"
  },
  {
   "id": "slx0by",
   "en": "I accuse {0}",
   "sv": "Jag anklagar {0}",
   "max": 25,
-  "ctx": "play.js:361"
+  "ctx": "play.js:391"
  },
  {
   "id": "14alzia",
   "en": ", because of {0}",
   "sv": ", på grund av {0}",
   "max": 27,
-  "ctx": "play.js:361"
+  "ctx": "play.js:391"
  },
  {
   "id": "dukcjc",
   "en": " and ",
   "sv": " och ",
   "max": 13,
-  "ctx": "play.js:361"
+  "ctx": "play.js:391"
  },
  {
   "id": "qdtgzv",
   "en": "Choose a suspect above.",
   "sv": "Välj en misstänkt här ovanför.",
   "max": 43,
-  "ctx": "play.js:362"
+  "ctx": "play.js:392"
  },
  {
   "id": "10j9zw3",
   "en": "You need at least two clues from the scene.",
   "sv": "Du behöver minst två ledtrådar från scenen.",
   "max": 60,
-  "ctx": "play.js:364"
+  "ctx": "play.js:394"
  },
  {
   "id": "1mac54k",
   "en": "Accuse!",
   "sv": "Anklaga!",
   "max": 17,
-  "ctx": "play.js:365"
+  "ctx": "play.js:397"
+ },
+ {
+  "id": "1fhjhuk",
+  "en": "Practice case",
+  "sv": "Övningsfall",
+  "max": 21,
+  "ctx": "play.js:414"
  },
  {
   "id": "1ud54ri",
   "en": "Case solved",
   "sv": "Fallet löst",
   "max": 21,
-  "ctx": "play.js:379"
- },
- {
-  "id": "xa8kp6",
-  "en": "Flawless",
-  "sv": "Felfritt",
-  "max": 17,
-  "ctx": "play.js:380"
- },
- {
-  "id": "9moqk4",
-  "en": "{0} days in a row",
-  "sv": "{0} dagar i rad",
-  "max": 27,
-  "ctx": "play.js:383"
- },
- {
-  "id": "14mspon",
-  "en": "CASE CLOSED",
-  "sv": "FALLET LÖST",
-  "max": 21,
-  "ctx": "play.js:411"
- },
- {
-  "id": "1l4iakg",
-  "en": "{0} clues · {1} hints · {2} missteps",
-  "sv": "{0} ledtrådar · {1} tips · {2} felsteg",
-  "max": 54,
-  "ctx": "play.js:418"
- },
- {
-  "id": "fcx3qe",
-  "en": "Rank points",
-  "sv": "Rangpoäng",
-  "max": 21,
-  "ctx": "play.js:423"
- },
- {
-  "id": "10uglsp",
-  "en": "New for the office: {0}",
-  "sv": "Nytt till kontoret: {0}",
-  "max": 34,
-  "ctx": "play.js:424"
- },
- {
-  "id": "1cly6wd",
-  "en": "Your weekly freeze saved the streak!",
-  "sv": "Veckans frysskydd räddade sviten!",
-  "max": 51,
-  "ctx": "play.js:425"
- },
- {
-  "id": "1uj8usq",
-  "en": "Solved again, just for practice. No new rank points.",
-  "sv": "Löst igen, bara för övnings skull. Inga nya rangpoäng.",
-  "max": 75,
-  "ctx": "play.js:426"
- },
- {
-  "id": "3dqbzn",
-  "en": "It was {0}",
-  "sv": "Det var {0}",
-  "max": 21,
-  "ctx": "play.js:433"
- },
- {
-  "id": "m2bcgo",
-  "en": "Share",
-  "sv": "Dela",
-  "max": 13,
-  "ctx": "play.js:438"
- },
- {
-  "id": "1bipuuc",
-  "en": "Continue",
-  "sv": "Fortsätt",
-  "max": 17,
-  "ctx": "play.js:439"
- },
- {
-  "id": "185clvw",
-  "en": "Blot purrs",
-  "sv": "Blot spinner",
-  "max": 22,
-  "ctx": "play.js:457"
- },
- {
-  "id": "rqwh5z",
-  "en": "The magnifier glints over something you missed. Look where the gold frame is.",
-  "sv": "Luppen glimmar över något du missat. Titta där guldramen är.",
-  "max": 105,
-  "ctx": "play.js:457"
- },
- {
-  "id": "mwbef5",
-  "en": "Blot sniffs",
-  "sv": "Blot nosar",
-  "max": 21,
-  "ctx": "play.js:462"
- },
- {
-  "id": "1homux5",
-  "en": "Through the magnifier it is plain: {0} had nothing to do with it.",
-  "sv": "Genom luppen syns det tydligt: {0} hade ingenting med saken att göra.",
-  "max": 94,
-  "ctx": "play.js:462"
- },
- {
-  "id": "1jnstrn",
-  "en": "Scene",
-  "sv": "Scen",
-  "max": 13,
-  "ctx": "play.js:474"
- },
- {
-  "id": "1tzc36v",
-  "en": "Suspects",
-  "sv": "Förhör",
-  "max": 17,
-  "ctx": "play.js:474"
- },
- {
-  "id": "1hpelzf",
-  "en": "Board",
-  "sv": "Tavlan",
-  "max": 14,
-  "ctx": "play.js:474"
- },
- {
-  "id": "zfxi8t",
-  "en": "Accuse",
-  "sv": "Anklaga",
-  "max": 16,
-  "ctx": "play.js:474"
- },
- {
-  "id": "1pus5xw",
-  "en": "Daily case {0}",
-  "sv": "Dagens fall {0}",
-  "max": 24,
-  "ctx": "play.js:483"
- },
- {
-  "id": "t92jnz",
-  "en": "Case {0}",
-  "sv": "Fall {0}",
-  "max": 17,
-  "ctx": "play.js:483"
- },
- {
-  "id": "1wcyvup",
-  "en": "Tap the thing that glimmers in gold.",
-  "sv": "Tryck på det som glimmar i guld.",
-  "max": 51,
-  "ctx": "play.js:528"
- },
- {
-  "id": "1q2l8lt",
-  "en": "A clue! Now tap Suspects.",
-  "sv": "En ledtråd! Tryck nu på Förhör.",
-  "max": 45,
-  "ctx": "play.js:529"
- },
- {
-  "id": "lseo6",
-  "en": "Tap the clue to show it to {0}.",
-  "sv": "Tryck på ledtråden för att visa den för {0}.",
-  "max": 62,
-  "ctx": "play.js:530"
- },
- {
-  "id": "33cnym",
-  "en": "Answers go in your notebook. Now tap Board.",
-  "sv": "Svaren hamnar i anteckningsboken. Tryck nu på Tavlan.",
-  "max": 73,
-  "ctx": "play.js:531"
- },
- {
-  "id": "k2cy2",
-  "en": "Tap the clue card.",
-  "sv": "Tryck på ledtrådskortet.",
-  "max": 36,
-  "ctx": "play.js:532"
- },
- {
-  "id": "17ynniz",
-  "en": "Now tap {0} to pin a thread.",
-  "sv": "Tryck nu på {0} för att fästa en tråd.",
-  "max": 54,
-  "ctx": "play.js:533"
- },
- {
-  "id": "1ul9hvi",
-  "en": "Gold thread fits, red thread rules out. When one suspect is left, tap Accuse.",
-  "sv": "Guldtråd passar, röd tråd utesluter. När en misstänkt återstår trycker du på Anklaga.",
-  "max": 115,
-  "ctx": "play.js:534"
- },
- {
-  "id": "1axhpw5",
-  "en": "Find the other clues in the scene, rule out two suspects, then accuse with two clues that fit. Good luck, porter!",
-  "sv": "Hitta de andra ledtrådarna i scenen, uteslut två misstänkta och anklaga sedan med två ledtrådar som passar. Lycka till, portier!",
-  "max": 171,
-  "ctx": "play.js:535"
- },
- {
-  "id": "3ufv1h",
-  "en": "Guide {0}/{1}",
-  "sv": "Guide {0}/{1}",
-  "max": 21,
-  "ctx": "play.js:563"
- },
- {
-  "id": "1hpqu3m",
-  "en": "Skip",
-  "sv": "Hoppa över",
-  "max": 19,
-  "ctx": "play.js:565"
- },
- {
-  "id": "l8hqi2",
-  "en": "Got it",
-  "sv": "Jag förstår",
-  "max": 21,
-  "ctx": "play.js:565"
- },
- {
-  "id": "1843ng1",
-  "en": "{0} p to {1}",
-  "sv": "{0} p till {1}",
-  "max": 23,
-  "ctx": "screens.js:89"
- },
- {
-  "id": "1a7u65o",
-  "en": "Top rank reached",
-  "sv": "Högsta rangen nådd",
-  "max": 28,
-  "ctx": "screens.js:89"
- },
- {
-  "id": "fmtrxb",
-  "en": "streak at risk",
-  "sv": "sviten i fara",
-  "max": 23,
-  "ctx": "screens.js:93"
- },
- {
-  "id": "1e72duh",
-  "en": "Continue the case",
-  "sv": "Fortsätt fallet",
-  "max": 27,
-  "ctx": "screens.js:97"
- },
- {
-  "id": "1l96f2h",
-  "en": "Today's case solved",
-  "sv": "Dagens fall löst",
-  "max": 29,
-  "ctx": "screens.js:97"
- },
- {
-  "id": "8z0fqs",
-  "en": "Today's case",
-  "sv": "Dagens fall",
-  "max": 22,
-  "ctx": "screens.js:97"
- },
- {
-  "id": "lh9wz1",
-  "en": "Next case in {0}",
-  "sv": "Nästa fall om {0}",
-  "max": 27,
-  "ctx": "screens.js:100"
- },
- {
-  "id": "5yb4c4",
-  "en": "No. {0} · {1}",
-  "sv": "Nr {0} · {1}",
-  "max": 21,
-  "ctx": "screens.js:100"
- },
- {
-  "id": "18yr14i",
-  "en": "Case files: Lantern Quarter {0}/{1}",
-  "sv": "Fallmappar: Lyktkvarteren {0}/{1}",
-  "max": 50,
-  "ctx": "screens.js:103"
- },
- {
-  "id": "1p5gfib",
-  "en": "Case files: The Market {0}/{1}",
-  "sv": "Fallmappar: Marknaden {0}/{1}",
-  "max": 43,
-  "ctx": "screens.js:103"
- },
- {
-  "id": "1hyf2ov",
-  "en": "Case files and town map",
-  "sv": "Fallmappar och stadskarta",
-  "max": 37,
-  "ctx": "screens.js:103"
- },
- {
-  "id": "hyijsn",
-  "en": "Quillmoor",
-  "sv": "Quillmoor",
-  "max": 18,
-  "ctx": "screens.js:116"
- },
- {
-  "id": "14jfu5k",
-  "en": "Tap a district to open its case file.",
-  "sv": "Tryck på en stadsdel för att öppna dess fallmapp.",
-  "max": 68,
-  "ctx": "screens.js:132"
- },
- {
-  "id": "12huipv",
-  "en": "Seven more cases at the stalls",
-  "sv": "Sju fall till bland stånden",
-  "max": 43,
-  "ctx": "screens.js:143"
- },
- {
-  "id": "t5wecj",
-  "en": "Ten cases by the quay",
-  "sv": "Tio fall vid kajen",
-  "max": 32,
-  "ctx": "screens.js:143"
- },
- {
-  "id": "aur1gk",
-  "en": "Next: {0}",
-  "sv": "Nästa: {0}",
-  "max": 19,
-  "ctx": "screens.js:143"
- },
- {
-  "id": "15ww4b9",
-  "en": "Every case solved",
-  "sv": "Alla fall lösta",
-  "max": 27,
-  "ctx": "screens.js:143"
- },
- {
-  "id": "c8b8se",
-  "en": "Your office",
-  "sv": "Ditt kontor",
-  "max": 21,
-  "ctx": "screens.js:154"
- },
- {
-  "id": "11ovpx4",
-  "en": "{0} rank points",
-  "sv": "{0} rangpoäng",
-  "max": 24,
-  "ctx": "screens.js:183"
- },
- {
-  "id": "12p4c6y",
-  "en": "Next: {0} at {1} p",
-  "sv": "Nästa: {0} vid {1} p",
-  "max": 30,
-  "ctx": "screens.js:185"
- },
- {
-  "id": "z89gyr",
-  "en": "You hold the highest rank in Quillmoor.",
-  "sv": "Du har Quillmoors högsta rang.",
-  "max": 55,
-  "ctx": "screens.js:185"
- },
- {
-  "id": "1levhyh",
-  "en": "Trophies {0}/{1}",
-  "sv": "Troféer {0}/{1}",
-  "max": 25,
-  "ctx": "screens.js:188"
- },
- {
-  "id": "1p3f735",
-  "en": "Daily cases {0}",
-  "sv": "Dagsfall {0}",
-  "max": 24,
-  "ctx": "screens.js:189"
- },
- {
-  "id": "cld3fk",
-  "en": "Flawless {0}",
-  "sv": "Felfria {0}",
-  "max": 22,
-  "ctx": "screens.js:190"
- },
- {
-  "id": "16oks59",
-  "en": "Best streak {0}",
-  "sv": "Bästa svit {0}",
-  "max": 24,
-  "ctx": "screens.js:191"
- },
- {
-  "id": "1futtue",
-  "en": "Townsfolk notes {0}%",
-  "sv": "Anteckningar om stadsborna {0}%",
-  "max": 45,
-  "ctx": "screens.js:192"
- },
- {
-  "id": "7dlh70",
-  "en": "Townsfolk",
-  "sv": "Stadsborna",
-  "max": 19,
-  "ctx": "screens.js:195"
- },
- {
-  "id": "w0suw5",
-  "en": "Archive",
-  "sv": "Arkivet",
-  "max": 16,
-  "ctx": "screens.js:196"
+  "ctx": "play.js:414"
  }
 ]

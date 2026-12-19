@@ -4,12 +4,12 @@ Read by `node app/tools/asc-app.mjs info|version|granskning` (the code blocks un
 
 **Name**
 ```
-Quillmoor Cases
+Whodunit: Detective Puzzle
 ```
 
 **Subtitle**
 ```
-Útulná pixelová detektivka
+Útulné záhady plné stop
 ```
 
 **Promotional Text**

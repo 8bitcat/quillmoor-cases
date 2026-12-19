@@ -4,12 +4,12 @@ Read by `node app/tools/asc-app.mjs info|version|granskning` (the code blocks un
 
 **Name**
 ```
-Quillmoor Cases
+Whodunit: Detective Puzzle
 ```
 
 **Subtitle**
 ```
-A cosy pixel detective mystery
+Cozy mystery cases with clues
 ```
 
 **Promotional Text**
@@ -49,16 +49,18 @@ Made by 8bitcat.
 
 **What's New**
 ```
-Quillmoor now speaks 15 languages.
+Quillmoor now speaks 15 languages, and there is more to do every day.
 
-• The whole game, all 26 cases and the daily case, in English, Swedish, German, French, Spanish, Italian, Portuguese, Dutch, Norwegian, Danish, Finnish, Polish, Turkish, Indonesian and Czech.
-• Pick your language in the settings. The game follows your phone to begin with.
-• Smaller fixes around the Market.
+• The whole game in 15 languages. Pick yours in the settings.
+• One more case: a fresh practice case when today's case is solved.
+• The first case in the Harbor is free, and so is yesterday's daily case.
+• A calendar of your daily cases, a hard mode and new ranks beyond Master Detective.
+• A shorter guide, bigger buttons and a clear answer when an accusation is wrong.
 ```
 
 **Keywords**
 ```
-detective,mystery,puzzle,logic,deduction,clues,pixel,cozy,daily,riddle,whodunit,investigate,case
+mystery,clue,logic,crime,cozy,deduction,riddle,daily,pixel,investigate,case,suspect,sleuth,solve
 ```
 
 **Support URL**
